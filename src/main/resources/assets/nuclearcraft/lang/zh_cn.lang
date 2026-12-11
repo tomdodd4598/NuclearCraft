@@ -31,12 +31,17 @@ tile.nuclearcraft.ingot_block2.nickel_oxide.name=氧化镍块
 tile.nuclearcraft.ingot_block2.cobalt_oxide.name=氧化钴块
 tile.nuclearcraft.ingot_block2.ruthenium_oxide.name=氧化钌块
 tile.nuclearcraft.ingot_block2.iridium_oxide.name=氧化铱块
+tile.nuclearcraft.ingot_block2.holmium.name=钬块
+tile.nuclearcraft.ingot_block2.dysprosium.name=镝块
+tile.nuclearcraft.ingot_block2.gadolinium.name=钆块
 
 tile.nuclearcraft.material_block.molybdenum.name=钼块
 tile.nuclearcraft.material_block.copper_oxide.name=氧化铜块
 tile.nuclearcraft.material_block.cobalt.name=钴块
 tile.nuclearcraft.material_block.nickel.name=镍块
 tile.nuclearcraft.material_block.platinum.name=铂块
+tile.nuclearcraft.material_block.soulless_sand.name=无魂沙
+tile.nuclearcraft.material_block.soulless_sandstone.name=无魂沙岩
 
 tile.nuclearcraft.fertile_isotope.uranium.name=铀-238 块
 tile.nuclearcraft.fertile_isotope.neptunium.name=镎-237 块
@@ -64,7 +69,7 @@ info.nuclearcraft.reflector.reflectivity.fixd=反射系数：%s
 info.nuclearcraft.reflector.efficiency.fixd=效率乘数：%s
 
 tile.nuclearcraft.nuclear_furnace.name=核熔炉
-tile.nuclearcraft.nuclear_furnace.desc=使用放射性元素的能量快速烧炼物品的熔炉。
+tile.nuclearcraft.nuclear_furnace.desc=使用铀锭、铀粉的能量快速烧炼物品的熔炉。
 
 tile.nuclearcraft.manufactory.name=小制造机
 tile.nuclearcraft.manufactory.desc=一个有用的小机器。
@@ -127,7 +132,11 @@ tile.nuclearcraft.electric_furnace.name=电熔炉
 tile.nuclearcraft.electric_furnace.desc=用能量烧炼物品。
 
 tile.nuclearcraft.machine_interface.name=机器控制界面
-tile.nuclearcraft.machine_interface.desc=凡是与这个方块相邻的机器都可以通过它实现自动化控制，但是只能接触一个机器。
+tile.nuclearcraft.machine_interface.desc=与这个方块相邻的一个机器可以通过它实现自动化控制。
+
+tile.nuclearcraft.distributor_buffer.name=分配器缓冲区
+tile.nuclearcraft.distributor_inlet.name=分配器输入口
+tile.nuclearcraft.distributor_outlet.name=分配器输出口
 
 tile.nuclearcraft.machine_frame.name=大型机器外壳
 tile.nuclearcraft.machine_glass.name=大型机器观察窗
@@ -154,15 +163,15 @@ info.nuclearcraft.sieve_assembly.fixd=筛网组件
 info.nuclearcraft.sieve_assembly.efficiency.fixd=效率乘数：%s
 
 tile.nuclearcraft.electrolyzer_controller.name=电解池控制器
-tile.nuclearcraft.electrolyzer_cathode_terminal.name=电解池阳极端子
-tile.nuclearcraft.electrolyzer_anode_terminal.name=电解池阴极端子
+tile.nuclearcraft.electrolyzer_cathode_terminal.name=电解池阴极端子
+tile.nuclearcraft.electrolyzer_anode_terminal.name=电解池阳极端子
 
-info.nuclearcraft.electrode.cathode.fixd=电解池阳极
-info.nuclearcraft.electrode.anode.fixd=电解池阴极
+info.nuclearcraft.electrode.cathode.fixd=电解池阴极
+info.nuclearcraft.electrode.anode.fixd=电解池阳极
 info.nuclearcraft.electrode.efficiency.fixd=效率乘数：%s
 info.nuclearcraft.electrode.fixd=电解池电极
-info.nuclearcraft.electrode.efficiency.cathode.fixd=阳极效率乘数：%s
-info.nuclearcraft.electrode.efficiency.anode.fixd=阴极效率乘数：%s
+info.nuclearcraft.electrode.efficiency.cathode.fixd=阴极效率乘数：%s
+info.nuclearcraft.electrode.efficiency.anode.fixd=阳极效率乘数：%s
 
 tile.nuclearcraft.distiller_controller.name=蒸馏器控制器
 tile.nuclearcraft.distiller_sieve_tray.name=蒸馏器筛板
@@ -173,6 +182,9 @@ tile.nuclearcraft.distiller_liquid_distributor.name=蒸馏器布液器
 tile.nuclearcraft.infiltrator_controller.name=渗透器控制器
 tile.nuclearcraft.infiltrator_pressure_chamber.name=渗透器高压室
 tile.nuclearcraft.infiltrator_heating_unit.name=渗透器加热装置
+
+tile.nuclearcraft.decay_pool_controller.name=衰变池控制器
+tile.nuclearcraft.decay_pool_container.name=衰变池贮存器
 
 tile.nuclearcraft.rtg_uranium.name=铀放射性热电发电机
 tile.nuclearcraft.rtg_plutonium.name=钚放射性热电发电机
@@ -198,7 +210,7 @@ tile.nuclearcraft.lithium_ion_battery_basic.name=基础锂离子电池块
 tile.nuclearcraft.lithium_ion_battery_advanced.name=高级锂离子电池块
 tile.nuclearcraft.lithium_ion_battery_du.name=贫铀锂离子电池块
 tile.nuclearcraft.lithium_ion_battery_elite.name=精英锂离子电池块
-tile.nuclearcraft.energy_storage.desc=右击查看当前存储的能量，手持多功能工具右击以调整该面的能量输入输出设定。潜行以已存在的锂离子电池块为基础放置另一个锂离子电池块以复制其侧面配置。
+tile.nuclearcraft.energy_storage.desc=右击查看当前存储的能量，手持多功能工具右击以调整该面的能量输入输出配置。潜行放置电池方块就会保留配置。
 
 tile.nuclearcraft.bin.name=通用垃圾桶
 tile.nuclearcraft.bin.desc=销毁物品、流体与能量。
@@ -217,7 +229,8 @@ tile.nuclearcraft.fission_source.californium.name=锎-252 裂变中子源
 
 info.nuclearcraft.fission_source.efficiency.fixd=效率乘数：%s
 
-tile.nuclearcraft.fission_shield.boron_silver.name=硼-银辐射中子防护屏
+tile.nuclearcraft.fission_shield.boron_silver.name=硼-银裂变中子防护屏
+tile.nuclearcraft.fission_shield.gadolinium_samarium.name=钆-钐裂变中子防护屏
 
 info.nuclearcraft.fission_shield.heat_per_flux.fixd=单位中子通量产热：%s
 info.nuclearcraft.fission_shield.efficiency.fixd=效率乘数：%s
@@ -226,6 +239,25 @@ tile.nuclearcraft.fission_computer_port.name=裂变电脑端口
 tile.nuclearcraft.fission_computer_port.desc=用于通过[OC]开放式电脑访问反应堆。
 
 tile.nuclearcraft.fission_irradiator_port.name=裂变辐照器端口
+
+tile.nuclearcraft.fission_chamber_port.name=裂变燃料室端口
+tile.nuclearcraft.fission_cooler_port.name=裂变气体冷却器端口
+tile.nuclearcraft.fission_cooler_port.oxygen.name=氧裂变气体冷却器端口
+tile.nuclearcraft.fission_cooler_port.hydrogen.name=氢裂变气体冷却器端口
+tile.nuclearcraft.fission_cooler_port.helium.name=氦裂变气体冷却器端口
+tile.nuclearcraft.fission_cooler_port.nitrogen.name=氮裂变气体冷却器端口
+tile.nuclearcraft.fission_cooler_port.fluorine.name=氟裂变气体冷却器端口
+tile.nuclearcraft.fission_cooler_port.methane.name=甲烷裂变气体冷却器端口
+tile.nuclearcraft.fission_cooler_port.carbon_dioxide.name=二氧化碳裂变气体冷却器端口
+tile.nuclearcraft.fission_cooler_port.carbon_monoxide.name=一氧化碳裂变气体冷却器端口
+tile.nuclearcraft.fission_cooler_port.ethene.name=乙烯裂变气体冷却器端口
+tile.nuclearcraft.fission_cooler_port.ethyne.name=乙炔裂变气体冷却器端口
+tile.nuclearcraft.fission_cooler_port.fluoromethane.name=氟甲烷裂变气体冷却器端口
+tile.nuclearcraft.fission_cooler_port.ammonia.name=氨裂变气体冷却器端口
+tile.nuclearcraft.fission_cooler_port.diborane.name=乙硼烷裂变气体冷却器端口
+tile.nuclearcraft.fission_cooler_port.sulfur_dioxide.name=二氧化硫裂变气体冷却器端口
+tile.nuclearcraft.fission_cooler_port.sulfur_trioxide.name=三氧化硫裂变气体冷却器端口
+tile.nuclearcraft.fission_cooler_port.sulfur_hexafluoride.name=六氟化硫裂变气体冷却器端口
 
 tile.nuclearcraft.fission_cell_port.name=裂变燃料单元端口
 
@@ -267,6 +299,28 @@ tile.nuclearcraft.fission_heater_port2.cryotheum.name=凛冰裂变冷却剂加�
 
 tile.nuclearcraft.fission_source_manager.name=裂变中子源管理器
 tile.nuclearcraft.fission_shield_manager.name=裂变中子防护屏管理器
+
+tile.nuclearcraft.pebble_fission_controller.name=球床裂变控制器
+tile.nuclearcraft.pebble_fission_chamber.name=裂变燃料室
+tile.nuclearcraft.pebble_fission_cooler.name=裂变气体冷却器
+tile.nuclearcraft.pebble_fission_cooler.oxygen.name=氧裂变气体冷却器
+tile.nuclearcraft.pebble_fission_cooler.hydrogen.name=氢裂变气体冷却器
+tile.nuclearcraft.pebble_fission_cooler.helium.name=氦裂变气体冷却器
+tile.nuclearcraft.pebble_fission_cooler.nitrogen.name=氮裂变气体冷却器
+tile.nuclearcraft.pebble_fission_cooler.fluorine.name=氟裂变气体冷却器
+tile.nuclearcraft.pebble_fission_cooler.methane.name=甲烷裂变气体冷却器
+tile.nuclearcraft.pebble_fission_cooler.carbon_dioxide.name=二氧化碳裂变气体冷却器
+tile.nuclearcraft.pebble_fission_cooler.carbon_monoxide.name=一氧化碳裂变气体冷却器
+tile.nuclearcraft.pebble_fission_cooler.ethene.name=乙烯裂变气体冷却器
+tile.nuclearcraft.pebble_fission_cooler.ethyne.name=乙炔裂变气体冷却器
+tile.nuclearcraft.pebble_fission_cooler.fluoromethane.name=氟甲烷裂变气体冷却器
+tile.nuclearcraft.pebble_fission_cooler.ammonia.name=氨裂变气体冷却器
+tile.nuclearcraft.pebble_fission_cooler.diborane.name=乙硼烷裂变气体冷却器
+tile.nuclearcraft.pebble_fission_cooler.sulfur_dioxide.name=二氧化硫裂变气体冷却器
+tile.nuclearcraft.pebble_fission_cooler.sulfur_trioxide.name=三氧化硫裂变气体冷却器
+tile.nuclearcraft.pebble_fission_cooler.sulfur_hexafluoride.name=六氟化硫裂变气体冷却器
+
+tile.nuclearcraft.pebble_fission_cooler.cooling_rate=冷却速率：
 
 tile.nuclearcraft.solid_fission_controller.name=固态燃料裂变控制器
 tile.nuclearcraft.solid_fission_cell.name=裂变燃料单元
@@ -373,16 +427,16 @@ tile.nuclearcraft.turbine_controller.desc=涡轮机的心脏——某面墙壁�
 tile.nuclearcraft.turbine_casing.name=涡轮机外壳
 tile.nuclearcraft.turbine_glass.name=涡轮机观察窗
 tile.nuclearcraft.turbine_rotor_shaft.name=涡轮机转子轴
-tile.nuclearcraft.turbine_rotor_shaft.desc=将转子叶片连接到发电机以将产生的动能转换为电能。必须以涡轮机的中心为轴放置。
+tile.nuclearcraft.turbine_rotor_shaft.desc=将转子叶片连接到发电机以将产生的动能转换为电能。必须以涡轮机的中心为轴呈长方体放置。
 tile.nuclearcraft.turbine_rotor_blade_steel.name=钢涡轮机转子叶片
 tile.nuclearcraft.turbine_rotor_blade_extreme.name=极限合金涡轮机转子叶片
 tile.nuclearcraft.turbine_rotor_blade_sic_sic_cmc.name=碳化硅陶瓷基复合材料涡轮机转子叶片
 tile.nuclearcraft.turbine_rotor_blade_efficiency.fixd=效率乘数：%s
 tile.nuclearcraft.turbine_rotor_blade_expansion.fixd=膨胀系数：%s
-tile.nuclearcraft.turbine_rotor_blade.desc=用于将流体的能量转换为转子轴的旋转动能。膨胀系数一定大于 1，因此每当液体通过一个转子叶片组时体积都会增大。必须放置在从转子轴到所对墙壁间的全部位置，并且每组转子叶片都必须相同。每个转子叶片最多能处理 %s 的液体。
+tile.nuclearcraft.turbine_rotor_blade.desc=用于将流体的能量转换为转子轴的旋转动能。膨胀系数一定大于 1，因此每当流体通过一个转子叶片组时体积都会增大。每组必须于四个方向上放置在从转子轴到所对墙壁间的全部位置，并且一组当中转子叶片必须相同。每个转子叶片最多能处理 %s 的流体。
 tile.nuclearcraft.turbine_rotor_stator.name=标准涡轮机转子定子
 tile.nuclearcraft.turbine_rotor_stator_expansion.fixd=膨胀系数：%s
-tile.nuclearcraft.turbine_rotor_stator.desc=用于增加经过的流体的密度，也即通过压低转子叶片产生的过高膨胀系数来提升涡轮机的效率。必须放置在从转子轴到所对墙壁间的全部位置。
+tile.nuclearcraft.turbine_rotor_stator.desc=用于增加经过的流体的密度，也即通过压低转子叶片产生的过高膨胀系数来提升涡轮机的效率。每组必须于四个方向上放置在从转子轴到所对墙壁间的全部位置。
 tile.nuclearcraft.turbine_rotor_bearing.name=涡轮机转子轴承
 tile.nuclearcraft.turbine_rotor_bearing.desc=将转子轴连接到墙壁和发电机。必须覆盖轴两端的全部区域。线圈皆必须与转子轴承位于同一面墙壁，并且在涡轮机的两端转子轴承都应当连接着至少与转子轴承数量相同的线圈以避免对效率产生负作用。线圈必须直接或间接（通过其他线圈或连接器）连接到转子轴承上。
 tile.nuclearcraft.turbine_dynamo_coil.magnesium.name=镁涡轮机发电机线圈
@@ -416,8 +470,8 @@ tile.nuclearcraft.nitrogen_collector_dense.name=致密氮收集器
 tile.nuclearcraft.nitrogen_collector.desc=持续产出 %s 的氮。
 
 tile.nuclearcraft.radiation_scrubber.name=辐射净化仪
-tile.nuclearcraft.radiation_scrubber.desc=减少其所在区块的辐射量。其效用取决于附近的空方块数量。最多以 %2$s 的效率移除其所在区块中 %1$s 的辐射。该区块中所有有效辐射净化仪产生的效用能够线性地叠加。效率与能耗取决于辐射净化剂的使用量。
-tile.nuclearcraft.radiation_scrubber_non_linear.desc=减少其所在区块的辐射量。其效用取决于附近的空方块数量。单独使用时，最多以 %2$s 的效率移除其所在区块中 %1$s 的辐射，尽管区块中所有辐射净化仪的效果都会非线性地叠加起来，而一开始的效率只会线性地叠加，但是最终会呈指数级增长，具体效率取决于净化仪的数量。效率与能耗取决于辐射净化剂的使用量。
+tile.nuclearcraft.radiation_scrubber.desc=减少其所在区块的辐射量。其效用取决于附近的空方块数量。最多以 %2$s 的效率移除其所在区块中 %1$s 的辐射。该区块中所有有效辐射净化仪产生的效用能够线性地叠加。效率与能耗取决于使用的辐射净化剂。
+tile.nuclearcraft.radiation_scrubber_non_linear.desc=减少其所在区块的辐射量。其效用取决于附近的空方块数量。单独使用时，最多以 %2$s 的效率移除其所在区块中 %1$s 的辐射，而区块中有多台辐射净化仪时效果则会非线性地叠加起来。区块的辐射量只会近似线性地下降，但是最终会呈双指数级降低，具体效率取决于净化仪的数量。效率与能耗取决于使用的辐射净化剂。
 nuclearcraft.one_hundred_percent=100%
 
 tile.nuclearcraft.geiger_block.name=盖革计数器方块
@@ -448,15 +502,15 @@ tile.nuclearcraft.quantum_computer_gate_single.z.desc=绕布洛赫球 Z 轴旋�
 tile.nuclearcraft.quantum_computer_gate_single.h.name=量子计算机阿达马门
 tile.nuclearcraft.quantum_computer_gate_single.h.desc=对目标量子位应用阿达马变换。
 tile.nuclearcraft.quantum_computer_gate_single.s.name=量子计算机 S 门
-tile.nuclearcraft.quantum_computer_gate_single.s.desc=将目标量子位的相位移动 90 度。
-tile.nuclearcraft.quantum_computer_gate_single.sdg.name=量子计算机 S 非门
-tile.nuclearcraft.quantum_computer_gate_single.sdg.desc=将目标量子位的相位移动 270 度。
+tile.nuclearcraft.quantum_computer_gate_single.s.desc=将目标量子位为 1 的分量的相位移动 90 度。
+tile.nuclearcraft.quantum_computer_gate_single.sdg.name=量子计算机 S 逆门
+tile.nuclearcraft.quantum_computer_gate_single.sdg.desc=将目标量子位为 1 的分量的相位移动 270 度。
 tile.nuclearcraft.quantum_computer_gate_single.t.name=量子计算机 T 门
-tile.nuclearcraft.quantum_computer_gate_single.t.desc=将目标量子位的相位移动 45 度。
-tile.nuclearcraft.quantum_computer_gate_single.tdg.name=量子计算机 T 非门
-tile.nuclearcraft.quantum_computer_gate_single.tdg.desc=将目标量子位的相位移动 315 度。
+tile.nuclearcraft.quantum_computer_gate_single.t.desc=将目标量子位为 1 的分量的相位移动 45 度。
+tile.nuclearcraft.quantum_computer_gate_single.tdg.name=量子计算机 T 逆门
+tile.nuclearcraft.quantum_computer_gate_single.tdg.desc=将目标量子位为 1 的分量的相位移动 315 度。
 tile.nuclearcraft.quantum_computer_gate_single.p.name=量子计算机相位门
-tile.nuclearcraft.quantum_computer_gate_single.p.desc=将目标量子位的相位移动一个可设定的角度。
+tile.nuclearcraft.quantum_computer_gate_single.p.desc=将目标量子位为 1 的分量的相位移动一个可设定的角度。
 tile.nuclearcraft.quantum_computer_gate_single.rx.name=量子计算机 X-旋转门
 tile.nuclearcraft.quantum_computer_gate_single.rx.desc=绕空间 X 轴旋转目标量子位。
 tile.nuclearcraft.quantum_computer_gate_single.ry.name=量子计算机 Y-旋转门
@@ -473,15 +527,15 @@ tile.nuclearcraft.quantum_computer_gate_control.cz.desc=在控制下绕布洛赫
 tile.nuclearcraft.quantum_computer_gate_control.ch.name=受控量子计算机阿达马门
 tile.nuclearcraft.quantum_computer_gate_control.ch.desc=在控制下对目标量子位应用阿达马变换。
 tile.nuclearcraft.quantum_computer_gate_control.cs.name=受控量子计算机 S 门
-tile.nuclearcraft.quantum_computer_gate_control.cs.desc=在控制下将目标量子位的相位移动 90 度。
-tile.nuclearcraft.quantum_computer_gate_control.csdg.name=受控量子计算机 S 非门
-tile.nuclearcraft.quantum_computer_gate_control.csdg.desc=在控制下将目标量子位的相位移动 270 度。
+tile.nuclearcraft.quantum_computer_gate_control.cs.desc=在控制下将目标量子位为 1 的分量的相位移动 90 度。
+tile.nuclearcraft.quantum_computer_gate_control.csdg.name=受控量子计算机 S 逆门
+tile.nuclearcraft.quantum_computer_gate_control.csdg.desc=在控制下将目标量子位为 1 的分量的相位移动 270 度。
 tile.nuclearcraft.quantum_computer_gate_control.ct.name=受控量子计算机 T 门
-tile.nuclearcraft.quantum_computer_gate_control.ct.desc=在控制下将目标量子位的相位移动 45 度。
-tile.nuclearcraft.quantum_computer_gate_control.ctdg.name=受控量子计算机 T 非门
-tile.nuclearcraft.quantum_computer_gate_control.ctdg.desc=在控制下将目标量子位的相位移动 315 度。
+tile.nuclearcraft.quantum_computer_gate_control.ct.desc=在控制下将目标量子位为 1 的分量的相位移动 45 度。
+tile.nuclearcraft.quantum_computer_gate_control.ctdg.name=受控量子计算机 T 逆门
+tile.nuclearcraft.quantum_computer_gate_control.ctdg.desc=在控制下将目标量子位为 1 的分量的相位移动 315 度。
 tile.nuclearcraft.quantum_computer_gate_control.cp.name=受控量子计算机相位门
-tile.nuclearcraft.quantum_computer_gate_control.cp.desc=在控制下将目标量子位的相位移动一个可设定的角度。
+tile.nuclearcraft.quantum_computer_gate_control.cp.desc=在控制下将目标量子位为 1 的分量的相位移动一个可设定的角度。
 tile.nuclearcraft.quantum_computer_gate_control.crx.name=受控量子计算机 X-旋转门
 tile.nuclearcraft.quantum_computer_gate_control.crx.desc=在控制下绕空间 X 轴旋转目标量子位。
 tile.nuclearcraft.quantum_computer_gate_control.cry.name=受控量子计算机 Y-旋转门
@@ -499,8 +553,8 @@ tile.nuclearcraft.quantum_computer_port.name=量子计算机端口
 
 tile.nuclearcraft.quantum_computer_code_generator.qasm.name=量子计算机 QASM 代码生成器
 tile.nuclearcraft.quantum_computer_code_generator.qasm.desc=用于生成兼容 IBM Q 的 QASM 代码。
-tile.nuclearcraft.quantum_computer_code_generator.qiskit.name=量子计算机 QISKit 代码生成器
-tile.nuclearcraft.quantum_computer_code_generator.qiskit.desc=用于生成兼容 IBM Q 的 QISKit 代码。
+tile.nuclearcraft.quantum_computer_code_generator.qiskit.name=量子计算机 Qiskit 代码生成器
+tile.nuclearcraft.quantum_computer_code_generator.qiskit.desc=用于生成兼容 IBM Q 的 Qiskit 代码。
 
 tile.nuclearcraft.fluid_oxygen.name=氧
 fluid.oxygen=氧
@@ -599,14 +653,23 @@ fluid.tough=熔融高强合金
 tile.nuclearcraft.fluid_hard_carbon.name=熔融硬碳
 fluid.hard_carbon=熔融硬碳
 
+tile.nuclearcraft.fluid_hastelloy.name=熔融哈司镍基合金
+fluid.hastelloy=熔融哈司镍基合金锭
+
+tile.nuclearcraft.fluid_nichrome.name=熔融镍铬合金
+fluid.nichrome=熔融镍铬合金
+
 tile.nuclearcraft.fluid_coal.name=液态煤炭
 fluid.coal=液态煤炭
+
+tile.nuclearcraft.fluid_nitrogen.name=氮
+fluid.nitrogen=氮
 
 tile.nuclearcraft.fluid_fluorine.name=氟
 fluid.fluorine=氟
 
-tile.nuclearcraft.fluid_nitrogen.name=氮
-fluid.nitrogen=氮
+tile.nuclearcraft.fluid_methane.name=甲烷
+fluid.methane=甲烷
 
 tile.nuclearcraft.fluid_fluoromethane.name=氟甲烷
 fluid.fluoromethane=氟甲烷
@@ -647,11 +710,11 @@ fluid.boric_acid=硼酸
 tile.nuclearcraft.fluid_diborane.name=乙硼烷
 fluid.diborane=乙硼烷
 
-tile.nuclearcraft.fluid_radaway.name=抗辐宁流体
-fluid.radaway=抗辐宁流体
+tile.nuclearcraft.fluid_radaway.name=消辐宁流体
+fluid.radaway=消辐宁流体
 
-tile.nuclearcraft.fluid_radaway_slow.name=缓效抗辐宁流体
-fluid.radaway_slow=缓效抗辐宁流体
+tile.nuclearcraft.fluid_radaway_slow.name=缓效消辐宁流体
+fluid.radaway_slow=缓效消辐宁流体
 
 tile.nuclearcraft.fluid_redstone_ethanol.name=注红石乙醇
 fluid.redstone_ethanol=注红石乙醇
@@ -674,11 +737,35 @@ fluid.boron_nitride_solution=氮化硼溶液
 tile.nuclearcraft.fluid_sulfur.name=熔融硫
 fluid.sulfur=熔融硫
 
+tile.nuclearcraft.fluid_barium.name=熔融钡
+fluid.barium=熔融钡
+
+tile.nuclearcraft.fluid_nickel.name=熔融镍
+fluid.nickel=熔融镍
+
+tile.nuclearcraft.fluid_palladium.name=熔融钯
+fluid.palladium=熔融钯
+
+tile.nuclearcraft.fluid_chromium.name=熔融铬
+fluid.chromium=熔融铬
+
+tile.nuclearcraft.fluid_holmium.name=熔融钬
+fluid.holmium=熔融钬
+
+tile.nuclearcraft.fluid_dysprosium.name=熔融镝
+fluid.dysprosium=熔融镝
+
+tile.nuclearcraft.fluid_gadolinium.name=熔融钆
+fluid.gadolinium=熔融钆
+
 tile.nuclearcraft.fluid_sulfur_dioxide.name=二氧化硫
 fluid.sulfur_dioxide=二氧化硫
 
 tile.nuclearcraft.fluid_sulfur_trioxide.name=三氧化硫
 fluid.sulfur_trioxide=三氧化硫
+
+tile.nuclearcraft.fluid_sulfur_hexafluoride.name=六氟化硫
+fluid.sulfur_hexafluoride=六氟化硫
 
 tile.nuclearcraft.fluid_tetrafluoroethene.name=四氟乙烯
 fluid.tetrafluoroethene=四氟乙烯
@@ -691,6 +778,9 @@ fluid.depleted_hydrogen_sulfide=枯竭硫化氢
 
 tile.nuclearcraft.fluid_sulfuric_acid.name=硫酸
 fluid.sulfuric_acid=硫酸
+
+tile.nuclearcraft.fluid_orthosilicic_acid.name=原硅酸
+fluid.orthosilicic_acid=原硅酸
 
 tile.nuclearcraft.fluid_fluorite_water.name=氟石溶液
 fluid.fluorite_water=氟石溶液
@@ -707,6 +797,102 @@ fluid.oxygen_difluoride=二氟化氧
 tile.nuclearcraft.fluid_corium.name=堆芯熔融物
 tile.nuclearcraft.fluid_corium.desc=裂变反应堆熔毁时流出的毒性熔融物，主要成分是燃料与反应堆的部件。
 fluid.corium=堆芯熔融物
+
+tile.nuclearcraft.fluid_oxygen_hot.name=热氧
+fluid.oxygen_hot=热氧
+
+tile.nuclearcraft.fluid_hydrogen_hot.name=热氢
+fluid.hydrogen_hot=热氢
+
+tile.nuclearcraft.fluid_helium_hot.name=热氦
+fluid.helium_hot=热氦
+
+tile.nuclearcraft.fluid_nitrogen_hot.name=热氮
+fluid.nitrogen_hot=热氮
+
+tile.nuclearcraft.fluid_fluorine_hot.name=热氟
+fluid.fluorine_hot=热氟
+
+tile.nuclearcraft.fluid_methane_hot.name=热甲烷
+fluid.methane_hot=热甲烷
+
+tile.nuclearcraft.fluid_carbon_dioxide_hot.name=热二氧化碳
+fluid.carbon_dioxide_hot=热二氧化碳
+
+tile.nuclearcraft.fluid_carbon_monoxide_hot.name=热一氧化碳
+fluid.carbon_monoxide_hot=热一氧化碳
+
+tile.nuclearcraft.fluid_ethene_hot.name=热乙烯
+fluid.ethene_hot=热乙烯
+
+tile.nuclearcraft.fluid_ethyne_hot.name=热乙炔
+fluid.ethyne_hot=热乙炔
+
+tile.nuclearcraft.fluid_fluoromethane_hot.name=热氟甲烷
+fluid.fluoromethane_hot=热氟甲烷
+
+tile.nuclearcraft.fluid_ammonia_hot.name=热氨
+fluid.ammonia_hot=热氨
+
+tile.nuclearcraft.fluid_diborane_hot.name=热乙硼烷
+fluid.diborane_hot=热乙硼烷
+
+tile.nuclearcraft.fluid_sulfur_dioxide_hot.name=热二氧化硫
+fluid.sulfur_dioxide_hot=热二氧化硫
+
+tile.nuclearcraft.fluid_sulfur_trioxide_hot.name=热三氧化硫
+fluid.sulfur_trioxide_hot=热三氧化硫
+
+tile.nuclearcraft.fluid_sulfur_hexafluoride_hot.name=热六氟化硫
+fluid.sulfur_hexafluoride_hot=热六氟化硫
+
+tile.nuclearcraft.fluid_oxygen_exhaust.name=废氧
+fluid.oxygen_exhaust=废氧
+
+tile.nuclearcraft.fluid_hydrogen_exhaust.name=废氢
+fluid.hydrogen_exhaust=废氢
+
+tile.nuclearcraft.fluid_helium_exhaust.name=废氦
+fluid.helium_exhaust=废氦
+
+tile.nuclearcraft.fluid_nitrogen_exhaust.name=废氮
+fluid.nitrogen_exhaust=废氮
+
+tile.nuclearcraft.fluid_fluorine_exhaust.name=废氟
+fluid.fluorine_exhaust=废氟
+
+tile.nuclearcraft.fluid_methane_exhaust.name=废甲烷
+fluid.methane_exhaust=废甲烷
+
+tile.nuclearcraft.fluid_carbon_dioxide_exhaust.name=废二氧化碳
+fluid.carbon_dioxide_exhaust=废二氧化碳
+
+tile.nuclearcraft.fluid_carbon_monoxide_exhaust.name=废一氧化碳
+fluid.carbon_monoxide_exhaust=废一氧化碳
+
+tile.nuclearcraft.fluid_ethene_exhaust.name=废乙烯
+fluid.ethene_exhaust=废乙烯
+
+tile.nuclearcraft.fluid_ethyne_exhaust.name=废乙炔
+fluid.ethyne_exhaust=废乙炔
+
+tile.nuclearcraft.fluid_fluoromethane_exhaust.name=废氟甲烷
+fluid.fluoromethane_exhaust=废氟甲烷
+
+tile.nuclearcraft.fluid_ammonia_exhaust.name=废氨
+fluid.ammonia_exhaust=废氨
+
+tile.nuclearcraft.fluid_diborane_exhaust.name=废乙硼烷
+fluid.diborane_exhaust=废乙硼烷
+
+tile.nuclearcraft.fluid_sulfur_dioxide_exhaust.name=废二氧化硫
+fluid.sulfur_dioxide_exhaust=废二氧化硫
+
+tile.nuclearcraft.fluid_sulfur_trioxide_exhaust.name=废三氧化硫
+fluid.sulfur_trioxide_exhaust=废三氧化硫
+
+tile.nuclearcraft.fluid_sulfur_hexafluoride_exhaust.name=废六氟化硫
+fluid.sulfur_hexafluoride_exhaust=废六氟化硫
 
 tile.nuclearcraft.fluid_ice.name=碎冰
 fluid.ice=碎冰
@@ -741,8 +927,8 @@ fluid.hydrated_gelatin=水合明胶
 tile.nuclearcraft.fluid_milk.name=牛奶
 fluid.milk=牛奶
 
-tile.nuclearcraft.fluid_marshmallow.name=溶糖丝
-fluid.marshmallow=溶糖丝
+tile.nuclearcraft.fluid_marshmallow.name=液体棉花糖
+fluid.marshmallow=液体棉花糖
 
 tile.nuclearcraft.fluid_carbon_dioxide.name=二氧化碳
 fluid.carbon_dioxide=二氧化碳
@@ -811,11 +997,41 @@ fluid.sodium_hydroquinone_solution=对苯二酚钠溶液
 tile.nuclearcraft.fluid_potassium_hydroquinone_solution.name=对苯二酚钾溶液
 fluid.potassium_hydroquinone_solution=对苯二酚钾溶液
 
+tile.nuclearcraft.fluid_dysprholminite_water.name=镝钬矿浆
+fluid.dysprholminite_water=镝钬矿浆
+
+tile.nuclearcraft.fluid_hodybeso_solution.name=五硫酸钬镝二铍溶液
+fluid.hodybeso_solution=五硫酸钬镝二铍溶液
+
 tile.nuclearcraft.fluid_naoh.name=熔融氢氧化钠
 fluid.naoh=熔融氢氧化钠
 
 tile.nuclearcraft.fluid_koh.name=熔融氢氧化钾
 fluid.koh=熔融氢氧化钾
+
+tile.nuclearcraft.fluid_barium_sulfide.name=熔融硫化钡
+fluid.barium_sulfide=熔融硫化钡
+
+tile.nuclearcraft.fluid_aluminum_sulfide.name=熔融硫化铝
+fluid.aluminum_sulfide=熔融硫化铝
+
+tile.nuclearcraft.fluid_nickel_sulfide.name=熔融硫化镍
+fluid.nickel_sulfide=熔融硫化镍
+
+tile.nuclearcraft.fluid_barium_oxide.name=熔融氧化钡
+fluid.barium_oxide=熔融氧化钡
+
+tile.nuclearcraft.fluid_nickel_oxide.name=熔融氧化镍
+fluid.nickel_oxide=熔融氧化镍
+
+tile.nuclearcraft.fluid_bacro_nio.name=熔融钡-镍铬合金混合物
+fluid.bacro_nio=熔融钡-镍铬合金混合物
+
+tile.nuclearcraft.fluid_bacro.name=熔融亚铬酸钡
+fluid.bacro=熔融亚铬酸钡
+
+tile.nuclearcraft.fluid_baalo.name=熔融铝酸钡
+fluid.baalo=熔融铝酸钡
 
 tile.nuclearcraft.fluid_dfdps.name=熔融二氟二苯砜
 fluid.dfdps=熔融二氟二苯砜
@@ -847,6 +1063,12 @@ fluid.bas=熔融砷化硼
 tile.nuclearcraft.fluid_sic_vapor.name=碳化硅蒸汽
 fluid.sic_vapor=碳化硅蒸汽
 
+tile.nuclearcraft.fluid_fso_vapor.name=硫酸盐氟化物蒸汽
+fluid.fso_vapor=硫酸盐氟化物蒸汽
+
+tile.nuclearcraft.fluid_hodybef_vapor.name=十二氟化钬镝二铍蒸汽
+fluid.hodybef_vapor=十二氟化钬镝二铍蒸汽
+
 tile.nuclearcraft.fluid_zirconium.name=熔融锆
 fluid.zirconium=熔融锆
 
@@ -876,6 +1098,16 @@ fluid.promethium_147=熔融钷-147
 
 tile.nuclearcraft.fluid_europium_155.name=熔融铕-155
 fluid.europium_155=熔融铕-155
+
+tile.nuclearcraft.fluid_soul.name=浓缩灵魂
+fluid.soul=浓缩灵魂
+
+tile.nuclearcraft.fluid_mysterious_soul.name=迷之灵魂
+fluid.mysterious_soul=迷之灵魂
+# 1.12.2 是“迷之”不是“谜之”
+
+tile.nuclearcraft.fluid_roentgen_josh.name=咖喱炖伦琴
+fluid.roentgen_josh=咖喱炖伦琴
 
 tile.nuclearcraft.fluid_thorium.name=熔融钍
 fluid.thorium=熔融钍
@@ -979,10 +1211,10 @@ fluid.californium_252_za=熔融锎-252-锆合金
 
 tile.nuclearcraft.fluid_tbu.name=熔融钍增殖铀
 fluid.tbu=熔融钍增殖铀
-tile.nuclearcraft.fluid_tbu_fluoride.name=熔融钍增殖铀 氟化物
-fluid.tbu_fluoride=熔融钍增殖铀 氟化物
-tile.nuclearcraft.fluid_tbu_fluoride_flibe.name=熔融钍增殖铀 氟化物燃料氟锂铍盐溶液
-fluid.tbu_fluoride_flibe=熔融钍增殖铀 氟化物燃料氟锂铍盐溶液
+tile.nuclearcraft.fluid_tbu_fluoride.name=熔融钍增殖铀氟化物
+fluid.tbu_fluoride=熔融钍增殖铀氟化物
+tile.nuclearcraft.fluid_tbu_fluoride_flibe.name=熔融钍增殖铀氟化物燃料氟锂铍盐溶液
+fluid.tbu_fluoride_flibe=熔融钍增殖铀氟化物燃料氟锂铍盐溶液
 tile.nuclearcraft.fluid_tbu_za.name=熔融钍增殖铀-锆合金
 fluid.tbu_za=熔融钍增殖铀-锆合金
 
@@ -1080,8 +1312,8 @@ tile.nuclearcraft.fluid_mix_239.name=熔融混合燃料-239
 fluid.mix_239=熔融混合燃料-239
 tile.nuclearcraft.fluid_mix_239_fluoride.name=熔融混合燃料氟化物-239
 fluid.mix_239_fluoride=熔融混合燃料氟化物-239
-tile.nuclearcraft.fluid_mix_239_fluoride_flibe.name=熔融混合燃料氟化物-239
-fluid.mix_239_fluoride_flibe=熔融混合燃料氟化物-239
+tile.nuclearcraft.fluid_mix_239_fluoride_flibe.name=熔融混合燃料氟化物-239 氟锂铍盐溶液
+fluid.mix_239_fluoride_flibe=熔融混合燃料氟化物-239 氟锂铍盐溶液
 tile.nuclearcraft.fluid_mix_239_za.name=熔融混合燃料锆合金-239
 fluid.mix_239_za=熔融混合燃料锆合金-239
 
@@ -1089,8 +1321,8 @@ tile.nuclearcraft.fluid_mix_241.name=熔融混合燃料-241
 fluid.mix_241=熔融混合燃料-241
 tile.nuclearcraft.fluid_mix_241_fluoride.name=熔融混合燃料氟化物-241
 fluid.mix_241_fluoride=熔融混合燃料氟化物-241
-tile.nuclearcraft.fluid_mix_241_fluoride_flibe.name=熔融混合燃料氟化物-241
-fluid.mix_241_fluoride_flibe=熔融混合燃料氟化物-241
+tile.nuclearcraft.fluid_mix_241_fluoride_flibe.name=熔融混合燃料氟化物-241 氟锂铍盐溶液
+fluid.mix_241_fluoride_flibe=熔融混合燃料氟化物-241 氟锂铍盐溶液
 tile.nuclearcraft.fluid_mix_241_za.name=熔融混合燃料锆合金-241
 fluid.mix_241_za=熔融混合燃料锆合金-241
 
@@ -1222,10 +1454,10 @@ fluid.hecf_251_za=熔融高浓缩锎-251-锆合金
 
 tile.nuclearcraft.fluid_depleted_tbu.name=熔融枯竭钍增殖铀燃料
 fluid.depleted_tbu=熔融枯竭钍增殖铀燃料
-tile.nuclearcraft.fluid_depleted_tbu_fluoride.name=熔融枯竭钍增殖铀 氟化物
-fluid.depleted_tbu_fluoride=熔融枯竭钍增殖铀 氟化物
-tile.nuclearcraft.fluid_depleted_tbu_fluoride_flibe.name=熔融枯竭钍增殖铀 氟化物燃料氟锂铍盐溶液
-fluid.depleted_tbu_fluoride_flibe=熔融枯竭钍增殖铀 氟化物燃料氟锂铍盐溶液
+tile.nuclearcraft.fluid_depleted_tbu_fluoride.name=熔融枯竭钍增殖铀氟化物
+fluid.depleted_tbu_fluoride=熔融枯竭钍增殖铀氟化物
+tile.nuclearcraft.fluid_depleted_tbu_fluoride_flibe.name=熔融枯竭钍增殖铀氟化物燃料氟锂铍盐溶液
+fluid.depleted_tbu_fluoride_flibe=熔融枯竭钍增殖铀氟化物燃料氟锂铍盐溶液
 tile.nuclearcraft.fluid_depleted_tbu_za.name=熔融枯竭钍增殖铀-锆合金
 fluid.depleted_tbu_za=熔融枯竭钍增殖铀-锆合金
 
@@ -1323,8 +1555,8 @@ tile.nuclearcraft.fluid_depleted_mix_239.name=熔融枯竭混合燃料-239
 fluid.depleted_mix_239=熔融枯竭混合燃料-239
 tile.nuclearcraft.fluid_depleted_mix_239_fluoride.name=熔融枯竭混合燃料氟化物-239
 fluid.depleted_mix_239_fluoride=熔融枯竭混合燃料氟化物-239
-tile.nuclearcraft.fluid_depleted_mix_239_fluoride_flibe.name=熔融枯竭混合燃料氟化物-239
-fluid.depleted_mix_239_fluoride_flibe=熔融枯竭混合燃料氟化物-239
+tile.nuclearcraft.fluid_depleted_mix_239_fluoride_flibe.name=熔融枯竭混合燃料氟化物-239 氟锂铍盐溶液
+fluid.depleted_mix_239_fluoride_flibe=熔融枯竭混合燃料氟化物-239 氟锂铍盐溶液
 tile.nuclearcraft.fluid_depleted_mix_239_za.name=熔融枯竭混合燃料锆合金-239
 fluid.depleted_mix_239_za=熔融枯竭混合燃料锆合金-239
 
@@ -1332,8 +1564,8 @@ tile.nuclearcraft.fluid_depleted_mix_241.name=熔融枯竭混合燃料-241
 fluid.depleted_mix_241=熔融枯竭混合燃料-241
 tile.nuclearcraft.fluid_depleted_mix_241_fluoride.name=熔融枯竭混合燃料氟化物-241
 fluid.depleted_mix_241_fluoride=熔融枯竭混合燃料氟化物-241
-tile.nuclearcraft.fluid_depleted_mix_241_fluoride_flibe.name=熔融枯竭混合燃料氟化物-241
-fluid.depleted_mix_241_fluoride_flibe=熔融枯竭混合燃料氟化物-241
+tile.nuclearcraft.fluid_depleted_mix_241_fluoride_flibe.name=熔融枯竭混合燃料氟化物-241 氟锂铍盐溶液
+fluid.depleted_mix_241_fluoride_flibe=熔融枯竭混合燃料氟化物-241 氟锂铍盐溶液
 tile.nuclearcraft.fluid_depleted_mix_241_za.name=熔融枯竭混合燃料锆合金-241
 fluid.depleted_mix_241_za=熔融枯竭混合燃料锆合金-241
 
@@ -1491,12 +1723,13 @@ fluid.obsidian_nak=共晶钠钾-黑曜石混合物
 tile.nuclearcraft.fluid_obsidian_nak_hot.name=热共晶钠钾-黑曜石混合物
 fluid.obsidian_nak_hot=热共晶钠钾-黑曜石混合物
 
-tile.nuclearcraft.fluid_nether_brick.name=熔融地狱岩
-fluid.nether_brick=熔融地狱岩
-tile.nuclearcraft.fluid_nether_brick_nak.name=共晶钠钾-地狱岩混合物
-fluid.nether_brick_nak=共晶钠钾-地狱岩混合物
-tile.nuclearcraft.fluid_nether_brick_nak_hot.name=热共晶钠钾-地狱岩混合物
-fluid.nether_brick_nak_hot=热共晶钠钾-地狱岩混合物
+tile.nuclearcraft.fluid_nether_brick.name=熔融地狱砖
+fluid.nether_brick=熔融地狱砖
+tile.nuclearcraft.fluid_nether_brick_nak.name=共晶钠钾-地狱砖混合物
+fluid.nether_brick_nak=共晶钠钾-地狱砖混合物
+tile.nuclearcraft.fluid_nether_brick_nak_hot.name=热共晶钠钾-地狱砖混合物
+fluid.nether_brick_nak_hot=热共晶钠钾-地狱砖混合物
+# 1.12.2 使用“地狱砖”而非“下界砖”
 
 tile.nuclearcraft.fluid_glowstone.name=熔融荧石
 fluid.glowstone=熔融荧石
@@ -1700,6 +1933,9 @@ item.nuclearcraft.ingot2.nickel_oxide.name=氧化镍锭
 item.nuclearcraft.ingot2.cobalt_oxide.name=氧化钴锭
 item.nuclearcraft.ingot2.ruthenium_oxide.name=氧化钌锭
 item.nuclearcraft.ingot2.iridium_oxide.name=氧化铱锭
+item.nuclearcraft.ingot2.holmium.name=钬锭
+item.nuclearcraft.ingot2.dysprosium.name=镝锭
+item.nuclearcraft.ingot2.gadolinium.name=钆锭
 
 item.nuclearcraft.dust.copper.name=铜粉
 item.nuclearcraft.dust.tin.name=锡粉
@@ -1728,6 +1964,9 @@ item.nuclearcraft.dust2.nickel_oxide.name=氧化镍粉
 item.nuclearcraft.dust2.cobalt_oxide.name=氧化钴粉
 item.nuclearcraft.dust2.ruthenium_oxide.name=氧化钌粉
 item.nuclearcraft.dust2.iridium_oxide.name=氧化铱粉
+item.nuclearcraft.dust2.holmium.name=钬粉
+item.nuclearcraft.dust2.dysprosium.name=镝粉
+item.nuclearcraft.dust2.gadolinium.name=钆粉
 
 item.nuclearcraft.gem.rhodochrosite.name=菱锰
 #item.nuclearcraft.gem.rhodochrosite.desc=挖掘红石矿石时掉落。
@@ -1755,12 +1994,15 @@ item.nuclearcraft.gem_dust.villiaumite.name=氟盐粉末
 item.nuclearcraft.gem_dust.carobbiite.name=方氟钾石粉末
 item.nuclearcraft.gem_dust.arsenic.name=砷粉末
 item.nuclearcraft.gem_dust.end_stone.name=末地石粉末
+item.nuclearcraft.gem_dust.barite.name=重晶石粉末
+item.nuclearcraft.gem_dust.nichromite.name=镍铬铁矿粉末
+item.nuclearcraft.gem_dust.dysprholminite.name=镝钬矿粉末
 
 item.nuclearcraft.alloy.bronze.name=青铜锭
 item.nuclearcraft.alloy.tough.name=高强合金锭
 item.nuclearcraft.alloy.hard_carbon.name=硬碳锭
 item.nuclearcraft.alloy.magnesium_diboride.name=二硼化镁锭
-item.nuclearcraft.alloy.lithium_manganese_dioxide.name=锂二氧化锰锭
+item.nuclearcraft.alloy.lithium_manganese_dioxide.name=锰酸锂锭
 item.nuclearcraft.alloy.steel.name=钢锭
 item.nuclearcraft.alloy.ferroboron.name=硼铁合金锭
 item.nuclearcraft.alloy.shibuichi.name=胧银合金锭
@@ -1775,6 +2017,7 @@ item.nuclearcraft.alloy.sic_sic_cmc.name=碳化硅陶瓷基复合材料锭
 item.nuclearcraft.alloy.hsla_steel.name=高强度低合金钢锭
 item.nuclearcraft.alloy.zirconium_molybdenum.name=锆钼合金锭
 item.nuclearcraft.alloy.hastelloy.name=哈司镍基合金锭
+item.nuclearcraft.alloy.samarium.name=钐锭
 
 item.nuclearcraft.compound.calcium_sulfate.name=硫酸钙
 item.nuclearcraft.compound.crystal_binder.name=晶体粘合剂
@@ -1791,9 +2034,11 @@ item.nuclearcraft.compound.alugentum.name=银铝粉
 item.nuclearcraft.compound.ammonium_sulfate.name=硫酸铵
 item.nuclearcraft.compound.ammonium_bisulfate.name=硫酸氢铵
 item.nuclearcraft.compound.ammonium_persulfate.name=过硫酸铵
-item.nuclearcraft.compound.hydroquinone.name=对二苯酚
-item.nuclearcraft.compound.sodium_hydroquinone.name=对二苯酚钠
-item.nuclearcraft.compound.potassium_hydroquinone.name=对二苯酚钾
+item.nuclearcraft.compound.hydroquinone.name=对苯二酚
+item.nuclearcraft.compound.sodium_hydroquinone.name=对苯二酚钠
+item.nuclearcraft.compound.potassium_hydroquinone.name=对苯二酚钾
+item.nuclearcraft.compound.barium_sulfide.name=硫化钡
+item.nuclearcraft.compound.silica.name=二氧化硅
 
 item.nuclearcraft.part.plate_basic.name=基础板
 item.nuclearcraft.part.plate_advanced.name=高级板
@@ -1819,6 +2064,8 @@ item.nuclearcraft.part.zirfon.name=锆砜
 item.nuclearcraft.part.polytetrafluoroethene.name=聚四氟乙烯
 item.nuclearcraft.part.polydimethylsilylene.name=聚二甲基硅烯
 item.nuclearcraft.part.polymethylsilylene_methylene.name=甲基硅烯-甲烯共聚物
+item.nuclearcraft.part.empty_cooler.name=空气体冷却器
+item.nuclearcraft.part.empty_cooler_port.name=空气体冷却器端口
 
 item.nuclearcraft.upgrade.speed.name=速度升级
 item.nuclearcraft.upgrade.speed_desc=以消耗更多能量为代价提高机器的处理速度。可堆叠——每个速度升级都会%s速度，并%s能量消耗。
@@ -1980,9 +2227,9 @@ item.nuclearcraft.pellet_plutonium.lep_241_c.name=低浓缩钚-241 燃料碳化�
 item.nuclearcraft.pellet_plutonium.hep_241.name=高浓缩钚-241 燃料
 item.nuclearcraft.pellet_plutonium.hep_241_c.name=高浓缩钚-241 燃料碳化物
 
-item.nuclearcraft.pellet_mixed.mix_239.name=混合物-239 
+item.nuclearcraft.pellet_mixed.mix_239.name=混合物-239
 item.nuclearcraft.pellet_mixed.mix_239_c.name=混合物-239 碳化物
-item.nuclearcraft.pellet_mixed.mix_241.name=混合物-241 
+item.nuclearcraft.pellet_mixed.mix_241.name=混合物-241
 item.nuclearcraft.pellet_mixed.mix_241_c.name=混合物-241 碳化物
 
 item.nuclearcraft.pellet_americium.lea_242.name=低浓缩镅-242 燃料
@@ -2139,8 +2386,9 @@ info.nuclearcraft.fission_fuel.base_time.desc=基础衰竭时间：%s
 info.nuclearcraft.fission_fuel.base_heat.desc=基础产热：%s
 info.nuclearcraft.fission_fuel.base_efficiency.desc=效率乘数：%s
 info.nuclearcraft.fission_fuel.criticality.desc=临界系数：%s
+info.nuclearcraft.fission_fuel.intrinsic_flux.desc=内禀通量：%s
 info.nuclearcraft.fission_fuel.decay_factor.desc=衰变系数：%s
-info.nuclearcraft.fission_fuel.self_priming.desc=强中子射源！
+info.nuclearcraft.fission_fuel.self_priming.desc=会自行启动！
 
 item.nuclearcraft.depleted_fuel_thorium.tbu_tr.name=枯竭钍增殖铀 TRISO 燃料颗粒
 item.nuclearcraft.depleted_fuel_thorium.tbu_ox.name=枯竭钍增殖铀 氧化物燃料丸
@@ -2333,11 +2581,11 @@ item.nuclearcraft.multitool.name=多功能工具
 info.nuclearcraft.multitool.clear_info=清除了多功能工具中的信息
 
 info.nuclearcraft.multitool.save_processor_config=将%s的配置存入了多功能工具
-info.nuclearcraft.multitool.load_processor_config=将%s的配置从多功能工具中加载
+info.nuclearcraft.multitool.load_processor_config=已加载%s的配置到多功能工具
 info.nuclearcraft.multitool.invalid_processor_config=多功能工具中%s的配置不能加载到%s
 
 info.nuclearcraft.multitool.save_component_info=将%s的信息存入了多功能工具
-info.nuclearcraft.multitool.load_component_info=将%s的信息从多功能工具中加载
+info.nuclearcraft.multitool.load_component_info=已从多功能工具中加载%s的信息到%s
 info.nuclearcraft.multitool.invalid_component_info=多功能工具中%s的信息不能加载到%s
 
 info.nuclearcraft.multitool.start_manager_listener_set=%s正在等待对接收方的设定……
@@ -2349,8 +2597,8 @@ info.nuclearcraft.multitool.no_connected_component_info=%s目前没有连接到�
 info.nuclearcraft.multitool.connected_component_info=%s目前连接到位于 [%3$d, %4$d, %5$d] 的%2$s
 
 info.nuclearcraft.multitool.quantum_computer.qubit_id=量子位 ID：%s
-info.nuclearcraft.multitool.quantum_computer.start_qubit_set=当前设定的量子位 ID 为 %s
-info.nuclearcraft.multitool.quantum_computer.start_qubit_list=已创建新的量子位 ID 列表，其首项为 %s！
+info.nuclearcraft.multitool.quantum_computer.start_qubit_set=已创建新的量子位 ID 集合，其首项为 %s
+info.nuclearcraft.multitool.quantum_computer.start_qubit_list=已创建新的量子位 ID 列表，其首项为 %s
 info.nuclearcraft.multitool.quantum_computer.remove_qubit=将量子位 ID %s 移出了多功能工具
 info.nuclearcraft.multitool.quantum_computer.add_qubit=将量子位 ID %s 存入了多功能工具
 
@@ -2378,7 +2626,7 @@ info.nuclearcraft.multitool.quantum_computer.finish_second_swap_list=%s现在所
 info.nuclearcraft.multitool.quantum_computer.control_swap_gate_info=%s当前交换量子位 %s 与 %s 的态，当前的控制位为 %s
 
 info.nuclearcraft.multitool.quantum_computer.controller.code_qasm_start=量子计算机正在进入 QASM 模式！门运算会记录下来，但不会在游戏中生效
-info.nuclearcraft.multitool.quantum_computer.controller.code_qiskit_start=量子计算机正在进入 QISKit 模式！门运算会记录下来，但不会在游戏中生效
+info.nuclearcraft.multitool.quantum_computer.controller.code_qiskit_start=量子计算机正在进入 Qiskit 模式！门运算会记录下来，但不会在游戏中生效
 info.nuclearcraft.multitool.quantum_computer.controller.code_too_many_qubits=由于目前量子位过多，量子计算机无法进入代码生成模式
 info.nuclearcraft.multitool.quantum_computer.controller.code_exit_too_many_qubits=由于目前量子位过多，量子计算机将退出代码生成模式
 info.nuclearcraft.multitool.quantum_computer.controller.code_exit_empty=量子计算机正在退出代码生成模式
@@ -2386,19 +2634,19 @@ info.nuclearcraft.multitool.quantum_computer.controller.code_exit_empty=量子�
 info.nuclearcraft.multitool.quantum_computer.controller.qasm_print=量子计算机正在退出 QASM 模式，生成的代码已保存至 %s。
 info.nuclearcraft.multitool.quantum_computer.controller.qasm_error=量子计算机正在退出 QASM 模式，尝试将生成的代码保存至 %s 时出错。
 info.nuclearcraft.multitool.quantum_computer.controller.qasm_exit_empty=量子计算机正在退出 QASM 模式。
-info.nuclearcraft.multitool.quantum_computer.controller.qiskit_print=量子计算机正在退出 QISKit 模式，生成的代码已保存至 %s。
-info.nuclearcraft.multitool.quantum_computer.controller.qiskit_error=量子计算机正在退出 QISKit 模式，尝试将生成的代码保存至 %s 时出错。
-info.nuclearcraft.multitool.quantum_computer.controller.qiskit_exit_empty=量子计算机正在退出 QISKit 模式。
+info.nuclearcraft.multitool.quantum_computer.controller.qiskit_print=量子计算机正在退出 Qiskit 模式，生成的代码已保存至 %s。
+info.nuclearcraft.multitool.quantum_computer.controller.qiskit_error=量子计算机正在退出 Qiskit 模式，尝试将生成的代码保存至 %s 时出错。
+info.nuclearcraft.multitool.quantum_computer.controller.qiskit_exit_empty=量子计算机正在退出 Qiskit 模式。
 
 item.nuclearcraft.geiger_counter.name=盖革计数器
-item.nuclearcraft.geiger_counter.desc=监测及显示玩家身上的辐射量。同样可以检测其他实体的辐射量。当不在快捷栏或饰品栏时不会显示 HUD。
+item.nuclearcraft.geiger_counter.desc=监测及显示玩家身上的辐射量。同样可以检测其他实体的辐射量。不在快捷栏或饰品栏时会静音。
 item.nuclearcraft.geiger_counter.rads=辐射量：
 
 item.nuclearcraft.rad_shielding.light.name=轻型辐射防护板
 item.nuclearcraft.rad_shielding.medium.name=中型辐射防护板
 item.nuclearcraft.rad_shielding.heavy.name=重型辐射防护板
 item.nuclearcraft.rad_shielding.desc=安装在盔甲上后玩家装备时会获得 %s 的辐射抗性。
-item.nuclearcraft.rad_shielding.desc_hardcore=安装在盔甲上后玩家装备时会获得 %s 的辐射抗性，安装在容器上时还能将其内部物品产生的辐射防护去 %s。
+item.nuclearcraft.rad_shielding.desc_hardcore=安装在盔甲上后玩家装备时会获得 %s 的辐射抗性，安装在容器上还能阻挡其内部物品产生的辐射。
 item.nuclearcraft.rad_shielding.not_hardcore=配置文件禁止了硬核容器！
 # 也可译作强化
 item.nuclearcraft.rad_shielding.failed_not_hardcore=没能成功安装防护板。配置文件禁止了硬核容器！
@@ -2410,18 +2658,18 @@ item.nuclearcraft.radiation_badge.desc=佩戴时，玩家每获得 %s 的辐射�
 item.nuclearcraft.radiation_badge.exposure=你的辐射徽章目前的辐射值已达
 item.nuclearcraft.radiation_badge.broken=你的辐射徽章彻底损坏了……
 
-item.nuclearcraft.radaway.name=抗辐宁
+item.nuclearcraft.radaway.name=消辐宁
 item.nuclearcraft.radaway.desc=以 %3$s 的速率移除 %1$s（%2$s）的辐射量。
-item.nuclearcraft.radaway_slow.name=缓效抗辐宁
+item.nuclearcraft.radaway_slow.name=缓效消辐宁
 item.nuclearcraft.radaway_slow.desc=以 %3$s 的速率移除 %1$s（%2$s）的辐射量。
-item.nuclearcraft.rad_x.name=降辐剂
+item.nuclearcraft.rad_x.name=抗辐宁
 item.nuclearcraft.rad_x.desc=增加 %s 的辐射抗性（%s 内）。效果可以叠加，但是持续时间也会变短。
 
 item.nuclearcraft.portable_ender_chest.name=便携末影箱
 item.nuclearcraft.portable_ender_chest.desc=可以在移动中使用的末影箱。
 
 item.nuclearcraft.dominos.name=达美乐大餐
-item.nuclearcraft.dominos.desc=Paul 的最爱——这顿盛宴能恢复 16 点饥饿值！
+item.nuclearcraft.dominos.desc=Paul 的最爱。
 # Paul 是作者的好友
 
 item.nuclearcraft.flour.name=面粉
@@ -2429,7 +2677,7 @@ item.nuclearcraft.graham_cracker.name=全麦饼干
 
 item.nuclearcraft.roasted_cocoa_beans.name=焙烤可可豆
 item.nuclearcraft.ground_cocoa_nibs.name=碎可可
-item.nuclearcraft.cocoa_butter.name=可可脂
+item.nuclearcraft.cocoa_butter.name=凝固可可脂
 item.nuclearcraft.cocoa_solids.name=可可粉
 item.nuclearcraft.unsweetened_chocolate.name=无糖巧克力
 item.nuclearcraft.dark_chocolate.name=黑巧克力
@@ -2439,9 +2687,19 @@ item.nuclearcraft.gelatin.name=明胶
 item.nuclearcraft.marshmallow.name=棉花糖
 item.nuclearcraft.marshmallow.desc=要是有了这好东西，许多文明就衰落不了了。
 
-item.nuclearcraft.smore.name=棉花糖巧克力夹心饼干
-item.nuclearcraft.moresmore.name=双层棉花糖巧克力夹心饼干
-item.nuclearcraft.foursmore.name=四层棉花糖巧克力夹心饼干
+item.nuclearcraft.smore.name=棉花糖巧克力夹心饼干锭
+item.nuclearcraft.moresmore.name=双层棉花糖巧克力夹心饼干锭
+item.nuclearcraft.foursmore.name=四层棉花糖巧克力夹心饼干锭
+
+item.nuclearcraft.pikelet.name=小圆饼
+item.nuclearcraft.pikelet.desc=薄款英式松饼，是吧？
+item.nuclearcraft.congress_tart.name=和会杏仁挞
+item.nuclearcraft.congress_tart.desc=伦敦办公室没卖这个的。
+item.nuclearcraft.ricecake.name=米饼
+item.nuclearcraft.fish_and_ricecake.name=鱼和米饼
+item.nuclearcraft.fish_and_ricecake.desc=早上八点他会吃鱼和米饼，十点他要吃鱼，十二点他要吃鱼和米饼，两点他会吃鱼，四点他锻炼之前，会吃鱼和米饼，他要锻炼，他会吃了鱼，完后回家，还要吃鱼和米饼，然后上床之前吃点鱼。
+item.nuclearcraft.fish_a_la_fred.name=Fred 氏鱼
+item.nuclearcraft.fish_a_la_fred.desc=那个不是盐啊！
 
 item.nuclearcraft.record_wanderer.name=音乐唱片
 item.nuclearcraft.record_wanderer.des0=Dion - The Wanderer
@@ -2457,6 +2715,7 @@ item.nuclearcraft.record_hyperspace.des0=Ur-Quan Masters - Hyperspace
 item.nuclearcraft.record_hyperspace.des1=制作：Riku Nuottajärvi
 
 entity.nuclearcraft.feral_ghoul.name=狂尸鬼
+entity.nuclearcraft.glowing_ghoul.name=发光尸鬼
 
 jei.nuclearcraft.chance_output=输出：%s-%s [平均：%s]
 
@@ -2464,7 +2723,7 @@ jei.nuclearcraft.base_process_time=基础处理时间：
 jei.nuclearcraft.base_process_power=基础功率：
 jei.nuclearcraft.base_process_radiation=基础辐射：
 
-jei.nuclearcraft.collector_production_rate=产量：
+jei.nuclearcraft.collector_production_rate=产出速率：
 
 jei.nuclearcraft.electrolyte=电解质：
 jei.nuclearcraft.electrolyte_efficiency=效率乘数：
@@ -2474,6 +2733,11 @@ jei.nuclearcraft.distiller_sieve_tray_count=筛板最小数量：
 jei.nuclearcraft.infiltrator_heating_factor=加热系数：
 
 jei.nuclearcraft.infiltrator_pressure_fluid_efficiency=效率乘数：
+
+jei.nuclearcraft.decay_pool_heating_required=加热量需求：
+
+jei.nuclearcraft.decay_pool_container_lifetime=平均寿命：
+jei.nuclearcraft.decay_pool_container_heat=产热：
 
 jei.nuclearcraft.irradiator_flux_required=总中子通量需求：
 jei.nuclearcraft.irradiator_heat_per_flux=单位中子通量产热：
@@ -2487,42 +2751,48 @@ jei.nuclearcraft.pebble_fuel_time=基础衰竭时间：
 jei.nuclearcraft.pebble_fuel_heat=基础产热：
 jei.nuclearcraft.pebble_fuel_efficiency=基础效率：
 jei.nuclearcraft.pebble_fuel_criticality=临界系数：
+jei.nuclearcraft.pebble_fuel_intrinsic_flux=内禀通量：
 jei.nuclearcraft.pebble_fuel_decay_factor=衰变系数：
 jei.nuclearcraft.pebble_fuel_radiation=基础衰竭辐射：
-jei.nuclearcraft.pebble_fuel_self_priming=强中子射源！
+jei.nuclearcraft.pebble_fuel_self_priming=会自行启动
 
 jei.nuclearcraft.solid_fuel_time=基础衰竭时间：
 jei.nuclearcraft.solid_fuel_heat=基础产热：
 jei.nuclearcraft.solid_fuel_efficiency=基础效率：
 jei.nuclearcraft.solid_fuel_criticality=临界系数：
+jei.nuclearcraft.solid_fuel_intrinsic_flux=内禀通量：
 jei.nuclearcraft.solid_fuel_decay_factor=衰变系数：
 jei.nuclearcraft.solid_fuel_radiation=基础衰竭辐射：
-jei.nuclearcraft.solid_fuel_self_priming=强中子射源！
+jei.nuclearcraft.solid_fuel_self_priming=会自行启动
 
-jei.nuclearcraft.fission_heating_required=加热量需求：
+jei.nuclearcraft.fission_heating_required=基础加热量需求：
 
 jei.nuclearcraft.salt_fuel_time=基础衰竭时间：
 jei.nuclearcraft.salt_fuel_heat=基础产热：
 jei.nuclearcraft.salt_fuel_efficiency=基础效率：
 jei.nuclearcraft.salt_fuel_criticality=临界系数：
+jei.nuclearcraft.salt_fuel_intrinsic_flux=内禀通量：
 jei.nuclearcraft.salt_fuel_decay_factor=衰变系数：
 jei.nuclearcraft.salt_fuel_radiation=基础衰竭辐射：
-jei.nuclearcraft.salt_fuel_self_priming=强中子射源！
+jei.nuclearcraft.salt_fuel_self_priming=会自行启动
 
 jei.nuclearcraft.fission_emergency_cooling_heating_required=加热量需求：
 
-jei.nuclearcraft.fusion_time=基础连续时间：
+jei.nuclearcraft.fusion_time=燃料组合基础时间：
 jei.nuclearcraft.fusion_heat=基础产热：
-jei.nuclearcraft.fusion_temp=可选温度（未完成：被 R 除）：
+jei.nuclearcraft.fusion_temp=最优温度（未完成：被 R 除）：
 
 jei.nuclearcraft.decay_gen_lifetime=平均寿命：
 jei.nuclearcraft.decay_gen_power=产能：
 jei.nuclearcraft.decay_gen_radiation=衰变辐射：
 
-jei.nuclearcraft.salt_fuel_time=处理时间：
+jei.nuclearcraft.salt_fuel_time=衰竭时间：
 jei.nuclearcraft.salt_fuel_heat=基础产热：
 
+jei.nuclearcraft.gas_cooler_rate=冷却速率：
+jei.nuclearcraft.gas_cooler_heating_required=基础加热量需求：
 jei.nuclearcraft.coolant_heater_rate=冷却速率：
+jei.nuclearcraft.coolant_heater_heating_required=基础加热量需求：
 
 jei.nuclearcraft.exchanger_fluid_temp_in=输入温度：
 jei.nuclearcraft.exchanger_fluid_temp_out=输出温度：
@@ -2546,8 +2816,8 @@ jei.nuclearcraft.turbine_expansion=流体膨胀系数：
 jei.nuclearcraft.turbine_spin_up_multiplier=旋转加速乘数：
 
 jei.nuclearcraft.scrubber_process_time=净化寿命：
-jei.nuclearcraft.scrubber_process_power=能量需求：
-jei.nuclearcraft.scrubber_process_efficiency=净化仪效率：
+jei.nuclearcraft.scrubber_process_power=功率需求：
+jei.nuclearcraft.scrubber_process_efficiency=效率乘数：
 
 itemGroup.nuclearcraft.main=核电工艺
 itemGroup.nuclearcraft.material=核电工艺丨材料
@@ -2564,11 +2834,11 @@ gui.nc.config.category.world_gen.tooltip=配置世界生成。
 gui.nc.config.ore_dims=矿物生成维度列表
 gui.nc.config.ore_dims.comment=矿物生成维度的 ID 白名单/黑名单。
 gui.nc.config.ore_dims_list_type=矿物生成白名单/黑名单
-gui.nc.config.ore_dims_list_type.comment=这个维度列表是一个白名单 (false) 还是一个黑名单 (true) ？
+gui.nc.config.ore_dims_list_type.comment=这个维度列表是一个白名单 (false) 还是一个黑名单 (true)？
 gui.nc.config.ore_gen=矿石生成
 gui.nc.config.ore_gen.comment=矿石会在世界中生成吗？顺序：铜，锡，铅，钍，铀，硼，锂，镁。
-gui.nc.config.ore_size=区块矿石量
-gui.nc.config.ore_size.comment=每区块矿石的平均生成量。顺序：铜，锡，铅，钍，铀，硼，锂，镁。
+gui.nc.config.ore_size=矿脉大小
+gui.nc.config.ore_size.comment=每条矿脉中矿石的平均生成量。顺序：铜，锡，铅，钍，铀，硼，锂，镁。
 gui.nc.config.ore_rate=生成率
 gui.nc.config.ore_rate.comment=矿石的生成率。顺序：铜，锡，铅，钍，铀，硼，锂，镁。
 gui.nc.config.ore_min_height=最低生成高度
@@ -2578,28 +2848,32 @@ gui.nc.config.ore_max_height.comment=矿石生成的最大高度。顺序：铜�
 gui.nc.config.ore_drops=启用额外掉落物
 gui.nc.config.ore_drops.comment=原版矿石会掉落额外掉落物吗？顺序：菱锰，铍粉，锆粉，氟石，硫磺，氟盐，方氟钾石。
 gui.nc.config.ore_hide_disabled=隐藏已禁用矿石
-gui.nc.config.ore_hide_disabled.comment=从矿词和 JEI 中移除禁用了的矿石吗？
+gui.nc.config.ore_hide_disabled.comment=从矿词和 JEI 中移除禁用过的矿石吗？
 gui.nc.config.ore_harvest_levels=矿石挖掘等级
 gui.nc.config.ore_harvest_levels.comment=要求的挖掘等级。顺序：铜，锡，铅，钍，铀，硼，锂，镁。
 
 gui.nc.config.wasteland_biome=生成辐射废土生物群系
 gui.nc.config.wasteland_biome.comment=辐射废土生物群系会在主世界中生成吗？
-gui.nc.config.wasteland_biome_weight=辐射废土生物群系生成率
-gui.nc.config.wasteland_biome_weight.comment=辐射废土生物群系的生成率——数值越高，生成率便越高。
+gui.nc.config.wasteland_biome_weight=辐射废土生物群系生成权重
+gui.nc.config.wasteland_biome_weight.comment=辐射废土生物群系的生成权重——数值越高，生成率便越高。
 
 gui.nc.config.wasteland_dimension_gen=启用辐射废土维度
 gui.nc.config.wasteland_dimension_gen.comment=辐射废土维度会生成吗？
 gui.nc.config.wasteland_dimension=辐射废土维度 ID
 gui.nc.config.wasteland_dimension.comment=设定辐射废土维度的 ID。
+gui.nc.config.wasteland_mapping_enabled=Wasteland Block Mapping Enabled
+gui.nc.config.wasteland_mapping_enabled.comment=Will blocks of newly populated chunks in the wasteland dimension be transformed?
+gui.nc.config.wasteland_mapping_chunks_per_tick=Wasteland Block Mapping Chunks Per Tick
+gui.nc.config.wasteland_mapping_chunks_per_tick.comment=The maximum number of queued populated chunks to process per tick. If set to zero, wasteland block mapping is disabled.
 
 gui.nc.config.mushroom_spread_rate=蘑菇传播速度
 gui.nc.config.mushroom_spread_rate.comment=核电工艺添加的蘑菇的传播速度——数值越高，速度便越快。
 gui.nc.config.mushroom_gen=生成蘑菇
-gui.nc.config.mushroom_gen.comment=地狱中会生成核电工艺添加的荧核菇吗？
+gui.nc.config.mushroom_gen.comment=地狱、辐射废土生物群系中会生成核电工艺添加的荧核菇吗？
 gui.nc.config.mushroom_gen_size=蘑菇生成数量
-gui.nc.config.mushroom_gen_size.comment=调整每次会生成的数量。
+gui.nc.config.mushroom_gen_size.comment=调整核电工艺加入的蘑菇每次会生成的最大数量。一般来讲这个数值要远高于蘑菇平均的生成数量。
 gui.nc.config.mushroom_gen_rate=蘑菇生成速率
-gui.nc.config.mushroom_gen_rate.comment=调整每次生成的频率。
+gui.nc.config.mushroom_gen_rate.comment=调整核电工艺加入的蘑菇生成的频率——数值越高，生成率便越高。
 
 gui.nc.config.category.processor=处理器配置
 gui.nc.config.category.processor.tooltip=配置与处理器相关的一些内容。
@@ -2612,27 +2886,27 @@ gui.nc.config.processor_time=基础处理时间
 gui.nc.config.processor_time.comment=每个处理器的基础处理时间（单位：t）。顺序：小制造机，分离器，衰变加速器，燃料再处理机，合金炉，流体注入器，熔化机，超冷却机，电解机，组合机，冷却器，压缩机，化学反应器，流体混合器，结晶器，溶解器，流体提取机，离心机，岩石粉碎机，电熔炉。
 gui.nc.config.processor_power=基础处理功率
 gui.nc.config.processor_power.comment=每个处理器消耗的基础处理功率（单位：RF/t）。顺序：小制造机，分离器，衰变加速器，燃料再处理机，合金炉，流体注入器，熔化机，超冷却机，电解机，组合机，冷却器，压缩机，化学反应器，流体混合器，结晶器，溶解器，流体提取机，离心机，岩石粉碎机，电熔炉。
-gui.nc.config.speed_upgrade_power_laws_fp=速度升级功率
-gui.nc.config.speed_upgrade_power_laws_fp.comment=速度升级的功率设定。顺序：处理器时间，处理器功率，产能器时间，产能器功率。
+gui.nc.config.speed_upgrade_power_laws_fp=速度升级幂律
+gui.nc.config.speed_upgrade_power_laws_fp.comment=速度升级的幂律设定。顺序：处理器时间，处理器功率，产能器时间，产能器功率。
 gui.nc.config.speed_upgrade_multipliers_fp=速度升级乘数
 gui.nc.config.speed_upgrade_multipliers_fp.comment=速度升级的基础乘数。顺序：处理器时间，处理器功率，产能器时间，产能器功率。
-gui.nc.config.energy_upgrade_power_laws_fp=能量升级速率
-gui.nc.config.energy_upgrade_power_laws_fp.comment=能量升级的功率设定。顺序：处理器功率，产能器时间。
+gui.nc.config.energy_upgrade_power_laws_fp=能量升级幂律
+gui.nc.config.energy_upgrade_power_laws_fp.comment=能量升级的幂律设定。顺序：处理器功率，产能器时间。
 gui.nc.config.energy_upgrade_multipliers_fp=能量升级乘数
 gui.nc.config.energy_upgrade_multipliers_fp.comment=能量升级的基础乘数。顺序：处理器功率，产能器时间。
 gui.nc.config.upgrade_stack_sizes=升级最大堆叠数量
 gui.nc.config.upgrade_stack_sizes.comment=升级的最大堆叠数量。顺序：速度，能量。
 
-gui.nc.config.rf_per_eu=[IC2]工业2 的 EU 与 RF 的转换率
-gui.nc.config.rf_per_eu.comment=[IC2]工业2 和[GTCEu]格雷科技：社区版的能量单位与红石通量的比值。
+gui.nc.config.rf_per_eu=[IC2]工业2 的 EU 与 RF 转换率
+gui.nc.config.rf_per_eu.comment=[IC2]工业2 和[GTCEu]格雷科技：社区版的能量单位 EU 对应的红石通量 RF 数。
 gui.nc.config.enable_ic2_eu=启用[IC2]工业2 的 EU 支持
-gui.nc.config.enable_ic2_eu.comment=如果设定为 (true) ，核电工艺的机器则可以接收或发出[IC2]工业2 的能量。
+gui.nc.config.enable_ic2_eu.comment=如果设定为 (true)，核电工艺的机器则可以接收或发出[IC2]工业2 的能量。
 gui.nc.config.enable_gtce_eu=启用[GTCEu]格雷科技：社区版的 EU 支持
-gui.nc.config.enable_gtce_eu.comment=如果设定为 (true) ，核电工艺的机器则可以接收或发出[GTCEu]格雷科技：社区版的 EU。
+gui.nc.config.enable_gtce_eu.comment=如果设定为 (true)，核电工艺的机器则可以接收或发出[GTCEu]格雷科技：社区版的 EU。
 gui.nc.config.enable_mek_gas=启用[Mek]通用机械的气体
-gui.nc.config.enable_mek_gas.comment=如果设定为 (true) ，核电工艺的机器则可以接收或发出[Mek]通用机械的气体。
+gui.nc.config.enable_mek_gas.comment=如果设定为 (true)，核电工艺的机器则可以接收或发出[Mek]通用机械的气体。
 gui.nc.config.enable_fluid_recipe_expansion=启用包容流体配方
-gui.nc.config.enable_fluid_recipe_expansion.comment=如果设定为 (true) ，各配方指定的流体原料会包含对应模组的有关流体。顺序：[Mek]通用机械，[TR]科技复兴。
+gui.nc.config.enable_fluid_recipe_expansion.comment=如果设定为 (true)，各配方指定的流体原料会包含对应模组的有关流体。顺序：[Mek]通用机械，[TR]科技复兴。
 gui.nc.config.machine_update_rate=机器更新
 gui.nc.config.machine_update_rate.comment=机器更新的时间（单位：t），用于包括多方块与 GUI 更新在内的多种情况。
 gui.nc.config.processor_passive_rate=被动产出速度
@@ -2649,19 +2923,19 @@ gui.nc.config.rock_crusher_alternate=岩石粉碎机其他配方
 gui.nc.config.rock_crusher_alternate.comment=使用另一套只产出核电工艺的粉的岩石粉碎机的配方来替代默认的吗？
 
 gui.nc.config.default_processor_recipes_global=全局：注册默认配方
-gui.nc.config.default_processor_recipes_global.comment=如果设定为 (false) ，所有处理器的默认配方全部禁用，无视针对具体机器的配置。
+gui.nc.config.default_processor_recipes_global.comment=如果设定为 (false)，所有处理器的默认配方全部禁用，无视针对具体机器的配置。
 gui.nc.config.default_processor_recipes=注册默认配方
-gui.nc.config.default_processor_recipes.comment=如果设定为 (true) ，会注册核电工艺对应机器的配方。顺序：小制造机，分离器，衰变加速器，燃料再处理机，合金炉，流体注入器，熔化机，超冷却机，电解机，组合机，冷却器，压缩机，化学反应器，流体混合器，结晶器，溶解器，流体提取机，离心机，岩石粉碎机，电熔炉。
+gui.nc.config.default_processor_recipes.comment=如果设定为 (true)，会注册核电工艺对应机器的配方。顺序：小制造机，分离器，衰变加速器，燃料再处理机，合金炉，流体注入器，熔化机，超冷却机，电解机，组合机，冷却器，压缩机，化学反应器，流体混合器，结晶器，溶解器，流体提取机，离心机，岩石粉碎机，电熔炉。
 gui.nc.config.gtce_recipe_integration_global=全局：注册[GTCEu]格雷科技：社区版的配方
-gui.nc.config.gtce_recipe_integration_global.comment=如果设定为 (false) ，所有面向[GTCEu]格雷科技：社区版的配方集成全部禁用，无视针对具体机器的配置。
+gui.nc.config.gtce_recipe_integration_global.comment=如果设定为 (false)，所有面向[GTCEu]格雷科技：社区版的配方集成全部禁用，无视针对具体机器的配置。
 gui.nc.config.gtce_recipe_integration=注册[GTCEu]格雷科技：社区版的配方
-gui.nc.config.gtce_recipe_integration.comment=如果设定为 (true) ，核电工艺的相关配方也会被加入至对应的机器里。顺序：小制造机，分离器，衰变加速器，燃料再处理机，合金炉，流体注入器，熔化机，超冷却机，电解机，组合机，冷却器，压缩机，化学反应器，流体混合器，结晶器，溶解器，流体提取机，离心机，岩石粉碎机，电熔炉。
-gui.nc.config.gtce_recipe_logging=[GTCEu]格雷科技：社区版配方添加
-gui.nc.config.gtce_recipe_logging.comment=添加[GTCEu]格雷科技：社区版的附加配方吗？
+gui.nc.config.gtce_recipe_integration.comment=如果设定为 (true)，核电工艺的相关配方也会被加入至对应的机器里。顺序：小制造机，分离器，衰变加速器，燃料再处理机，合金炉，流体注入器，熔化机，超冷却机，电解机，组合机，冷却器，压缩机，化学反应器，流体混合器，结晶器，溶解器，流体提取机，离心机，岩石粉碎机，电熔炉。
+gui.nc.config.gtce_recipe_logging=[GTCEu]格雷科技：社区版配方添加日志
+gui.nc.config.gtce_recipe_logging.comment=注册[GTCEu]格雷科技：社区版的附加配方时，记录日志吗？
 gui.nc.config.smart_processor_input=机器智能自动输入
-gui.nc.config.smart_processor_input.comment=一个机器的输入是否会同时以内部已经有的物品以及有效的配方做决定？
+gui.nc.config.smart_processor_input.comment=对机器的输入，是否会以内部已有物、以有效的配方共同决定？
 gui.nc.config.factor_recipes=因数配方
-gui.nc.config.factor_recipes.comment=如果设定为 (true) ，各配方原料的数量会除以最大公因数。配方其他参数如处理时间等会适当改变。
+gui.nc.config.factor_recipes.comment=如果设定为 (true)，各配方原料的数量会除以最大公因数。配方其他参数如处理时间等会适当改变。
 gui.nc.config.processor_particles=处理粒子效果
 gui.nc.config.processor_particles.comment=机器会在处理时散发出粒子效果吗？
 
@@ -2673,26 +2947,26 @@ gui.nc.config.rtg_power.comment=放射性热电发电机的产能（单位：RF/
 gui.nc.config.solar_power=太阳能电池板产能
 gui.nc.config.solar_power.comment=太阳能电池板的产能（单位：RF/t）。顺序：基础，高级，贫铀，精英。
 gui.nc.config.decay_lifetime=衰变产能器平均寿命
-gui.nc.config.decay_lifetime.comment=与衰变产能器接触的放射性方块的平均寿命。顺序：钍，铀，铀-238，镎-237，钚-242，镅-243，锔-246，锫-247，锎-252。
+gui.nc.config.decay_lifetime.comment=与衰变产能器接触的放射性方块的平均寿命（单位：t）。顺序：钍，铀，铀-238，镎-237，钚-242，镅-243，锔-246，锫-247，锎-252。
 gui.nc.config.decay_power=衰变产能器产能
-gui.nc.config.decay_power.comment=与衰变产能器接触的放射性方块的产能。顺序：钍，铀，铀-238，镎-237，钚-242，镅-243，锔-246，锫-247，锎-252。
+gui.nc.config.decay_power.comment=与衰变产能器接触的放射性方块的产能（单位：RF/t）。顺序：钍，铀，铀-238，镎-237，钚-242，镅-243，锔-246，锫-247，锎-252。
 gui.nc.config.generator_rf_per_eu=RF 与 EU 的转换率
-gui.nc.config.generator_rf_per_eu.comment=产能时 RF 与 EU 的转换率。
+gui.nc.config.generator_rf_per_eu.comment=产能时输出单位 EU 所需的 RF 数。
 
 gui.nc.config.category.energy_storage=储能配置
 gui.nc.config.category.energy_storage.tooltip=配置对能量的储存。
 
-gui.nc.config.battery_block_capacity=电容方块容量
+gui.nc.config.battery_block_capacity=电池方块容量
 gui.nc.config.battery_block_capacity.comment=最大的电量储存（单位：RF）。顺序：[基础，高级，贫铀，精英]伏打电堆，[基础，高级，贫铀，精英]锂离子电池块。
-gui.nc.config.battery_block_max_transfer=电容方块传输速率
+gui.nc.config.battery_block_max_transfer=电池方块传输速率
 gui.nc.config.battery_block_max_transfer.comment=最大的电量传输速率（单位：RF/t）。顺序：[基础，高级，贫铀，精英]伏打电堆，[基础，高级，贫铀，精英]锂离子电池块。
-gui.nc.config.battery_block_energy_tier=电容方块能量等级
+gui.nc.config.battery_block_energy_tier=电池方块能量等级
 gui.nc.config.battery_block_energy_tier.comment=[IC2]工业2 或[GTCEu]格雷科技：社区版的 EU 能量等级。顺序：[基础，高级，贫铀，精英]伏打电堆，[基础，高级，贫铀，精英]锂离子电池块。
-gui.nc.config.battery_item_capacity=电容方块容量
+gui.nc.config.battery_item_capacity=电池物品容量
 gui.nc.config.battery_item_capacity.comment=最大的电量储存（单位：RF）。顺序：锂离子电池。
-gui.nc.config.battery_item_max_transfer=电容方块传输速率
+gui.nc.config.battery_item_max_transfer=电池物品传输速率
 gui.nc.config.battery_item_max_transfer.comment=最大的电量传输速率（单位：RF/t）。顺序：锂离子电池。
-gui.nc.config.battery_item_energy_tier=电容物品能量等级
+gui.nc.config.battery_item_energy_tier=电池物品能量等级
 gui.nc.config.battery_item_energy_tier.comment=[IC2]工业2 或[GTCEu]格雷科技：社区版的 EU 能量等级。顺序：锂离子电池。
 
 gui.nc.config.category.machine=大型机器配置
@@ -2713,10 +2987,10 @@ gui.nc.config.machine_electrolyzer_time=电解池处理时间
 gui.nc.config.machine_electrolyzer_time.comment=电解池处理的基础时间（单位：t）。
 gui.nc.config.machine_electrolyzer_power=电解池处理功率
 gui.nc.config.machine_electrolyzer_power.comment=电解消耗的基础功率（单位：RF/t）。
-gui.nc.config.machine_cathode_efficiency=阳极效率乘数
-gui.nc.config.machine_cathode_efficiency.comment=阳极材料和对应效率的列表。格式：'材料前缀@效率'。
-gui.nc.config.machine_anode_efficiency=阴极效率乘数
-gui.nc.config.machine_anode_efficiency.comment=阴极材料和对应效率的列表。格式：'材料前缀@效率'。
+gui.nc.config.machine_cathode_efficiency=阴极效率乘数
+gui.nc.config.machine_cathode_efficiency.comment=阴极材料和对应效率的列表。格式：'材料后缀@效率'。
+gui.nc.config.machine_anode_efficiency=阳极效率乘数
+gui.nc.config.machine_anode_efficiency.comment=阳极材料和对应效率的列表。格式：'材料后缀@效率'。
 gui.nc.config.machine_electrolyzer_sound_volume=电解池音量
 gui.nc.config.machine_electrolyzer_sound_volume.comment=调整电解池音量大小。
 
@@ -2744,7 +3018,7 @@ gui.nc.config.fission_min_size.comment=裂变结构的最小边长。
 gui.nc.config.fission_max_size=最大结构边长
 gui.nc.config.fission_max_size.comment=裂变结构的最大边长。
 gui.nc.config.fission_fuel_time_multiplier=燃料时间乘数
-gui.nc.config.fission_fuel_time_multiplier.comment=调整裂变反应堆中燃料枯竭的速率。
+gui.nc.config.fission_fuel_time_multiplier.comment=调整裂变反应堆中燃料枯竭的时间。
 gui.nc.config.fission_fuel_heat_multiplier=产热乘数
 gui.nc.config.fission_fuel_heat_multiplier.comment=调整裂变反应堆中燃料产热的速率。
 gui.nc.config.fission_fuel_efficiency_multiplier=效率乘数
@@ -2753,16 +3027,26 @@ gui.nc.config.fission_fuel_radiation_multiplier=辐射乘数
 gui.nc.config.fission_fuel_radiation_multiplier.comment=调整裂变反应堆中燃料的辐射等级。
 gui.nc.config.fission_source_efficiency=中子源效率
 gui.nc.config.fission_source_efficiency.comment=该种中子源的效率乘数。顺序：镭-铍，钋-铍，锎-252。
+gui.nc.config.fission_cooler_cooling_rate=气体冷却器冷却速率
+gui.nc.config.fission_cooler_cooling_rate.comment=每种有效的气体冷却器消除的热量（单位：H/t）。顺序：氧，氢，氦，氮，氟，甲烷，二氧化碳，一氧化碳，乙烯，乙炔，氟甲烷，氨，乙硼烷，二氧化硫，三氧化硫，六氟化硫。
+gui.nc.config.fission_cooler_rule=气体冷却器摆放规则
+gui.nc.config.fission_cooler_rule.comment=供解析的摆放规则，对该种气体冷却器起效。顺序：氧，氢，氦，氮，氟，甲烷，二氧化碳，一氧化碳，乙烯，乙炔，氟甲烷，氨，乙硼烷，二氧化硫，三氧化硫，六氟化硫。
 gui.nc.config.fission_sink_cooling_rate=散热器冷却速率
 gui.nc.config.fission_sink_cooling_rate.comment=每种有效的散热器消除的热量（单位：H/t）。顺序：水，铁，红石，石英，黑曜石，地狱砖，荧石，青金石，金，海晶石，史莱姆，末地石，紫珀，钻石，绿宝石，铜，锡，铅，硼，锂，镁，锰，铝，银，氟石，氟盐，方氟钾石，砷，液氮，液氦，末影，凛冰。
-gui.nc.config.fission_sink_rule=散热器的摆放规则
+gui.nc.config.fission_sink_rule=散热器摆放规则
 gui.nc.config.fission_sink_rule.comment=供解析的摆放规则，对该种散热器起效。顺序：水，铁，红石，石英，黑曜石，地狱砖，荧石，青金石，金，海晶石，史莱姆，末地石，紫珀，钻石，绿宝石，铜，锡，铅，硼，锂，镁，锰，铝，银，氟石，氟盐，方氟钾石，砷，液氮，液氦，末影，凛冰。
 gui.nc.config.fission_heater_cooling_rate=冷却剂加热器冷却速率
 gui.nc.config.fission_heater_cooling_rate.comment=每种起效的冷却剂加热器消除的热量（单位：H/t）。顺序：标准，铁，红石，石英，黑曜石，地狱砖，荧石，青金石，金，海晶石，史莱姆，末地石，紫珀，钻石，绿宝石，铜，锡，铅，硼，锂，镁，锰，铝，银，氟石，氟盐，方氟钾石，砷，液氮，液氦，末影，凛冰。
-gui.nc.config.fission_heater_rule=冷却剂加热器的摆放规则
+gui.nc.config.fission_heater_rule=冷却剂加热器摆放规则
 gui.nc.config.fission_heater_rule.comment=供解析的摆放规则，对该种冷却剂加热器起效。顺序：标准，铁，红石，石英，黑曜石，地狱砖，荧石，青金石，金，海晶石，史莱姆，末地石，紫珀，钻石，绿宝石，铜，锡，铅，硼，锂，镁，锰，铝，银，氟石，氟盐，方氟钾石，砷，液氮，液氦，末影，凛冰。
-gui.nc.config.fission_moderator_flux_factor=减速剂流量系数
-gui.nc.config.fission_moderator_flux_factor.comment=每种减速剂的中子流量系数。顺序：石墨，铍，重水。
+gui.nc.config.fission_chamber_intrinsic_flux_efficiency=燃料室内禀通量效率乘数
+gui.nc.config.fission_chamber_intrinsic_flux_efficiency.comment=每种燃料室对于非零内禀通量的效率乘数。
+gui.nc.config.fission_cell_intrinsic_flux_efficiency=单元内禀通量效率乘数
+gui.nc.config.fission_cell_intrinsic_flux_efficiency.comment=每种燃料单元对于非零内禀通量的效率乘数。
+gui.nc.config.fission_vessel_intrinsic_flux_efficiency=容器内禀通量效率乘数
+gui.nc.config.fission_vessel_intrinsic_flux_efficiency.comment=每种燃料容器对于非零内禀通量的效率乘数。
+gui.nc.config.fission_moderator_flux_factor=减速剂通量系数
+gui.nc.config.fission_moderator_flux_factor.comment=每种减速剂的中子通量系数。顺序：石墨，铍，重水。
 gui.nc.config.fission_moderator_efficiency=减速剂效率乘数
 gui.nc.config.fission_moderator_efficiency.comment=每种减速剂的效率乘数。顺序：石墨，铍，重水。
 gui.nc.config.fission_reflector_efficiency=反射器效率乘数
@@ -2770,9 +3054,9 @@ gui.nc.config.fission_reflector_efficiency.comment=每种中子反射器的效�
 gui.nc.config.fission_reflector_reflectivity=反射器反射系数
 gui.nc.config.fission_reflector_reflectivity.comment=每种中子反射器的反射系数。顺序：铍-碳，铅-钢。
 gui.nc.config.fission_shield_heat_per_flux=中子防护屏单位中子通量产热
-gui.nc.config.fission_shield_heat_per_flux.comment=每种中子防护屏单位通量的产热。顺序：硼-银。
+gui.nc.config.fission_shield_heat_per_flux.comment=每种中子防护屏单位通量的产热。顺序：硼-银，钆-钐。
 gui.nc.config.fission_shield_efficiency=中子防护屏效率乘数
-gui.nc.config.fission_shield_efficiency.comment=每种中子防护屏的效率乘数。顺序：硼-银。
+gui.nc.config.fission_shield_efficiency.comment=每种中子防护屏的效率乘数。顺序：硼-银，钆-钐。
 gui.nc.config.fission_irradiator_heat_per_flux=辐照单位中子通量产热
 gui.nc.config.fission_irradiator_heat_per_flux.comment=每种辐照器配方原料单位通量的产热。顺序：钍，镤浓缩钍，铋。
 gui.nc.config.fission_irradiator_efficiency=辐照效率乘数
@@ -2780,9 +3064,15 @@ gui.nc.config.fission_irradiator_efficiency.comment=每种辐照器配方原料�
 gui.nc.config.fission_cooling_efficiency_leniency=冷却容差系数
 gui.nc.config.fission_cooling_efficiency_leniency.comment=决定集群从何时开始受到过冷对效率的负作用，以实际与理想冷却速率的容差表示。
 gui.nc.config.fission_sparsity_penalty_params=稀疏效率参数
-gui.nc.config.fission_sparsity_penalty_params.comment=用于稀疏效率乘数。第一项决定该乘数的最小值，第二项决定从有多少个起效部件开始不造成负作用。
-gui.nc.config.fission_heating_coolant_heat_mult=固态燃料反应堆钠钾加热乘数
-gui.nc.config.fission_heating_coolant_heat_mult.comment=调整钠钾冷却剂冷却固态燃料反应堆时吸收的热量（单位：H/mB）。
+gui.nc.config.fission_sparsity_penalty_params.comment=用于稀疏效率系数。第一项决定该乘数的最小值，第二项决定从有多大比例的起效部件开始，不造成负作用。
+gui.nc.config.fission_cooler_coolant_heat_per_mb=[PBR]球床反应堆气体冷却剂 H/mB
+gui.nc.config.fission_cooler_coolant_heat_per_mb.comment=设置气体冷却剂冷却球床反应堆时吸收的热量（单位：H/mB）。
+gui.nc.config.fission_heater_coolant_heat_per_mb=[MSR]熔盐反应堆钠钾冷却剂 H/mB
+gui.nc.config.fission_heater_coolant_heat_per_mb.comment=设置钠钾冷却剂冷却熔盐反应堆时吸收的热量（单位：H/mB）。
+gui.nc.config.fission_heating_gas_coolant_heat_mult=[SFR]固态燃料反应堆气体加热乘数
+gui.nc.config.fission_heating_gas_coolant_heat_mult.comment=调整气体冷却剂冷却固态燃料反应堆时吸收的热量（单位：H/mB）。
+gui.nc.config.fission_heating_nak_coolant_heat_mult=[SFR]固态燃料反应堆钠钾加热乘数
+gui.nc.config.fission_heating_nak_coolant_heat_mult.comment=调整钠钾冷却剂冷却固态燃料反应堆时吸收的热量（单位：H/mB）。
 
 gui.nc.config.fission_decay_mechanics=启用衰变机制
 gui.nc.config.fission_decay_mechanics.comment=是否为裂变启用各项衰变机制？
@@ -2821,13 +3111,15 @@ gui.nc.config.fission_thorium_efficiency=钍燃料基础效率
 gui.nc.config.fission_thorium_efficiency.comment=燃料的基础效率。顺序：TBU-TRISO, TBU-OX, TBU-NI, TBU-ZA, TBU-F4.
 gui.nc.config.fission_thorium_criticality=钍燃料临界系数
 gui.nc.config.fission_thorium_criticality.comment=燃料的临界系数。顺序：TBU-TRISO, TBU-OX, TBU-NI, TBU-ZA, TBU-F4.
+gui.nc.config.fission_thorium_intrinsic_flux=钍燃料内禀通量
+gui.nc.config.fission_thorium_intrinsic_flux.comment=燃料的内禀通量。顺序：TBU-TRISO, TBU-OX, TBU-NI, TBU-ZA, TBU-F4.
 gui.nc.config.fission_thorium_decay_factor=钍燃料衰变系数
 gui.nc.config.fission_thorium_decay_factor.comment=燃料的衰变系数。顺序：TBU-TRISO, TBU-OX, TBU-NI, TBU-ZA, TBU-F4.
-gui.nc.config.fission_thorium_self_priming=钍燃料强中子射源
+gui.nc.config.fission_thorium_self_priming=钍燃料自启动
 gui.nc.config.fission_thorium_self_priming.comment=燃料会不会激发自己？顺序：TBU-TRISO, TBU-OX, TBU-NI, TBU-ZA, TBU-F4.
 gui.nc.config.fission_thorium_radiation=钍燃料辐射
 gui.nc.config.fission_thorium_radiation.comment=处理燃料时产生的辐射。顺序：TBU-TRISO, TBU-OX, TBU-NI, TBU-ZA, TBU-F4.
-##### 燃料
+
 gui.nc.config.fission_uranium_fuel_time=铀燃料衰竭时间
 gui.nc.config.fission_uranium_fuel_time.comment=燃料的基础可用时间（单位：t）。顺序：LEU-233-TRISO, LEU-233-OX, LEU-233-NI, LEU-233-ZA, LEU-233-F4, HEU-233-TRISO, HEU-233-OX, HEU-233-NI, HEU-233-ZA, HEU-233-F4, LEU-235-TRISO, LEU-235-OX, LEU-235-NI, LEU-235-ZA, LEU-235-F4, HEU-235-TRISO, HEU-235-OX, HEU-235-NI, HEU-235-ZA, HEU-235-F4.
 gui.nc.config.fission_uranium_heat_generation=铀燃料产热
@@ -2836,9 +3128,11 @@ gui.nc.config.fission_uranium_efficiency=铀燃料基础效率
 gui.nc.config.fission_uranium_efficiency.comment=燃料的基础效率。顺序：LEU-233-TRISO, LEU-233-OX, LEU-233-NI, LEU-233-ZA, LEU-233-F4, HEU-233-TRISO, HEU-233-OX, HEU-233-NI, HEU-233-ZA, HEU-233-F4, LEU-235-TRISO, LEU-235-OX, LEU-235-NI, LEU-235-ZA, LEU-235-F4, HEU-235-TRISO, HEU-235-OX, HEU-235-NI, HEU-235-ZA, HEU-235-F4.
 gui.nc.config.fission_uranium_criticality=铀燃料临界系数
 gui.nc.config.fission_uranium_criticality.comment=燃料的临界系数。顺序：LEU-233-TRISO, LEU-233-OX, LEU-233-NI, LEU-233-ZA, LEU-233-F4, HEU-233-TRISO, HEU-233-OX, HEU-233-NI, HEU-233-ZA, HEU-233-F4, LEU-235-TRISO, LEU-235-OX, LEU-235-NI, LEU-235-ZA, LEU-235-F4, HEU-235-TRISO, HEU-235-OX, HEU-235-NI, HEU-235-ZA, HEU-235-F4.
+gui.nc.config.fission_uranium_intrinsic_flux=铀燃料内禀通量
+gui.nc.config.fission_uranium_intrinsic_flux.comment=燃料的内禀通量。顺序：LEU-233-TRISO, LEU-233-OX, LEU-233-NI, LEU-233-ZA, LEU-233-F4, HEU-233-TRISO, HEU-233-OX, HEU-233-NI, HEU-233-ZA, HEU-233-F4, LEU-235-TRISO, LEU-235-OX, LEU-235-NI, LEU-235-ZA, LEU-235-F4, HEU-235-TRISO, HEU-235-OX, HEU-235-NI, HEU-235-ZA, HEU-235-F4.
 gui.nc.config.fission_uranium_decay_factor=铀燃料衰变系数
 gui.nc.config.fission_uranium_decay_factor.comment=燃料的衰变系数。顺序：LEU-233-TRISO, LEU-233-OX, LEU-233-NI, LEU-233-ZA, LEU-233-F4, HEU-233-TRISO, HEU-233-OX, HEU-233-NI, HEU-233-ZA, HEU-233-F4, LEU-235-TRISO, LEU-235-OX, LEU-235-NI, LEU-235-ZA, LEU-235-F4, HEU-235-TRISO, HEU-235-OX, HEU-235-NI, HEU-235-ZA, HEU-235-F4.
-gui.nc.config.fission_uranium_self_priming=铀燃料强中子射源
+gui.nc.config.fission_uranium_self_priming=铀燃料自启动
 gui.nc.config.fission_uranium_self_priming.comment=燃料会不会激发自己？顺序：LEU-233-TRISO, LEU-233-OX, LEU-233-NI, LEU-233-ZA, LEU-233-F4, HEU-233-TRISO, HEU-233-OX, HEU-233-NI, HEU-233-ZA, HEU-233-F4, LEU-235-TRISO, LEU-235-OX, LEU-235-NI, LEU-235-ZA, LEU-235-F4, HEU-235-TRISO, HEU-235-OX, HEU-235-NI, HEU-235-ZA, HEU-235-F4.
 gui.nc.config.fission_uranium_radiation=铀燃料辐射
 gui.nc.config.fission_uranium_radiation.comment=处理燃料时产生的辐射。顺序：LEU-233-TRISO, LEU-233-OX, LEU-233-NI, LEU-233-ZA, LEU-233-F4, HEU-233-TRISO, HEU-233-OX, HEU-233-NI, HEU-233-ZA, HEU-233-F4, LEU-235-TRISO, LEU-235-OX, LEU-235-NI, LEU-235-ZA, LEU-235-F4, HEU-235-TRISO, HEU-235-OX, HEU-235-NI, HEU-235-ZA, HEU-235-F4.
@@ -2851,9 +3145,11 @@ gui.nc.config.fission_neptunium_efficiency=镎燃料基础效率
 gui.nc.config.fission_neptunium_efficiency.comment=燃料的基础效率。顺序：LEN-236-TRISO, LEN-236-OX, LEN-236-NI, LEN-236-ZA, LEN-236-F4, HEN-236-TRISO, HEN-236-OX, HEN-236-NI, HEN-236-ZA, HEN-236-F4.
 gui.nc.config.fission_neptunium_criticality=镎燃料临界系数
 gui.nc.config.fission_neptunium_criticality.comment=燃料的临界系数。顺序：LEN-236-TRISO, LEN-236-OX, LEN-236-NI, LEN-236-ZA, LEN-236-F4, HEN-236-TRISO, HEN-236-OX, HEN-236-NI, HEN-236-ZA, HEN-236-F4.
+gui.nc.config.fission_neptunium_intrinsic_flux=镎燃料内禀通量
+gui.nc.config.fission_neptunium_intrinsic_flux.comment=燃料的内禀通量。顺序：LEN-236-TRISO, LEN-236-OX, LEN-236-NI, LEN-236-ZA, LEN-236-F4, HEN-236-TRISO, HEN-236-OX, HEN-236-NI, HEN-236-ZA, HEN-236-F4.
 gui.nc.config.fission_neptunium_decay_factor=镎燃料衰变系数
 gui.nc.config.fission_neptunium_decay_factor.comment=燃料的衰变系数。顺序：LEN-236-TRISO, LEN-236-OX, LEN-236-NI, LEN-236-ZA, LEN-236-F4, HEN-236-TRISO, HEN-236-OX, HEN-236-NI, HEN-236-ZA, HEN-236-F4.
-gui.nc.config.fission_neptunium_self_priming=镎燃料强中子射源
+gui.nc.config.fission_neptunium_self_priming=镎燃料自启动
 gui.nc.config.fission_neptunium_self_priming.comment=燃料会不会激发自己？顺序：LEN-236-TRISO, LEN-236-OX, LEN-236-NI, LEN-236-ZA, LEN-236-F4, HEN-236-TRISO, HEN-236-OX, HEN-236-NI, HEN-236-ZA, HEN-236-F4.
 gui.nc.config.fission_neptunium_radiation=镎燃料辐射
 gui.nc.config.fission_neptunium_radiation.comment=处理燃料时产生的辐射。顺序：LEN-236-TRISO, LEN-236-OX, LEN-236-NI, LEN-236-ZA, LEN-236-F4, HEN-236-TRISO, HEN-236-OX, HEN-236-NI, HEN-236-ZA, HEN-236-F4.
@@ -2866,9 +3162,11 @@ gui.nc.config.fission_plutonium_efficiency=钚燃料基础效率
 gui.nc.config.fission_plutonium_efficiency.comment=燃料的基础效率。顺序：LEP-239-TRISO, LEP-239-OX, LEP-239-NI, LEP-239-ZA, LEP-239-F4, HEP-239-TRISO, HEP-239-OX, HEP-239-NI, HEP-239-ZA, HEP-239-F4, LEP-241-TRISO, LEP-241-OX, LEP-241-NI, LEP-241-ZA, LEP-241-F4, HEP-241-TRISO, HEP-241-OX, HEP-241-NI, HEP-241-ZA, HEP-241-F4.
 gui.nc.config.fission_plutonium_criticality=钚燃料临界系数
 gui.nc.config.fission_plutonium_criticality.comment=燃料的临界系数。顺序：LEP-239-TRISO, LEP-239-OX, LEP-239-NI, LEP-239-ZA, LEP-239-F4, HEP-239-TRISO, HEP-239-OX, HEP-239-NI, HEP-239-ZA, HEP-239-F4, LEP-241-TRISO, LEP-241-OX, LEP-241-NI, LEP-241-ZA, LEP-241-F4, HEP-241-TRISO, HEP-241-OX, HEP-241-NI, HEP-241-ZA, HEP-241-F4.
+gui.nc.config.fission_plutonium_intrinsic_flux=钚燃料内禀通量
+gui.nc.config.fission_plutonium_intrinsic_flux.comment=燃料的内禀通量。顺序：LEP-239-TRISO, LEP-239-OX, LEP-239-NI, LEP-239-ZA, LEP-239-F4, HEP-239-TRISO, HEP-239-OX, HEP-239-NI, HEP-239-ZA, HEP-239-F4, LEP-241-TRISO, LEP-241-OX, LEP-241-NI, LEP-241-ZA, LEP-241-F4, HEP-241-TRISO, HEP-241-OX, HEP-241-NI, HEP-241-ZA, HEP-241-F4.
 gui.nc.config.fission_plutonium_decay_factor=钚燃料衰变系数
 gui.nc.config.fission_plutonium_decay_factor.comment=燃料的衰变系数。顺序：LEP-239-TRISO, LEP-239-OX, LEP-239-NI, LEP-239-ZA, LEP-239-F4, HEP-239-TRISO, HEP-239-OX, HEP-239-NI, HEP-239-ZA, HEP-239-F4, LEP-241-TRISO, LEP-241-OX, LEP-241-NI, LEP-241-ZA, LEP-241-F4, HEP-241-TRISO, HEP-241-OX, HEP-241-NI, HEP-241-ZA, HEP-241-F4.
-gui.nc.config.fission_plutonium_self_priming=钚燃料强中子射源
+gui.nc.config.fission_plutonium_self_priming=钚燃料自启动
 gui.nc.config.fission_plutonium_self_priming.comment=燃料会不会激发自己？顺序：LEP-239-TRISO, LEP-239-OX, LEP-239-NI, LEP-239-ZA, LEP-239-F4, HEP-239-TRISO, HEP-239-OX, HEP-239-NI, HEP-239-ZA, HEP-239-F4, LEP-241-TRISO, LEP-241-OX, LEP-241-NI, LEP-241-ZA, LEP-241-F4, HEP-241-TRISO, HEP-241-OX, HEP-241-NI, HEP-241-ZA, HEP-241-F4.
 gui.nc.config.fission_plutonium_radiation=钚燃料辐射
 gui.nc.config.fission_plutonium_radiation.comment=处理燃料时产生的辐射。顺序：LEP-239-TRISO, LEP-239-OX, LEP-239-NI, LEP-239-ZA, LEP-239-F4, HEP-239-TRISO, HEP-239-OX, HEP-239-NI, HEP-239-ZA, HEP-239-F4, LEP-241-TRISO, LEP-241-OX, LEP-241-NI, LEP-241-ZA, LEP-241-F4, HEP-241-TRISO, HEP-241-OX, HEP-241-NI, HEP-241-ZA, HEP-241-F4.
@@ -2881,9 +3179,11 @@ gui.nc.config.fission_mixed_efficiency=混合燃料基础效率
 gui.nc.config.fission_mixed_efficiency.comment=燃料的基础效率。顺序：MTRISO-239, MOX-239, MNI-239, MZA-239, MF4-239, MTRISO-241, MOX-241, MNI-241, MZA-241, MF4-241.
 gui.nc.config.fission_mixed_criticality=混合燃料临界系数
 gui.nc.config.fission_mixed_criticality.comment=燃料的临界系数。顺序：MTRISO-239, MOX-239, MNI-239, MZA-239, MF4-239, MTRISO-241, MOX-241, MNI-241, MZA-241, MF4-241.
+gui.nc.config.fission_mixed_intrinsic_flux=混合燃料内禀通量
+gui.nc.config.fission_mixed_intrinsic_flux.comment=燃料的内禀通量。顺序：MTRISO-239, MOX-239, MNI-239, MZA-239, MF4-239, MTRISO-241, MOX-241, MNI-241, MZA-241, MF4-241.
 gui.nc.config.fission_mixed_decay_factor=混合燃料衰变系数
 gui.nc.config.fission_mixed_decay_factor.comment=燃料的衰变系数。顺序：MTRISO-239, MOX-239, MNI-239, MZA-239, MF4-239, MTRISO-241, MOX-241, MNI-241, MZA-241, MF4-241.
-gui.nc.config.fission_mixed_self_priming=混合燃料强中子射源
+gui.nc.config.fission_mixed_self_priming=混合燃料自启动
 gui.nc.config.fission_mixed_self_priming.comment=燃料会不会激发自己？顺序：MTRISO-239, MOX-239, MNI-239, MZA-239, MF4-239, MTRISO-241, MOX-241, MNI-241, MZA-241, MF4-241.
 gui.nc.config.fission_mixed_radiation=混合燃料辐射
 gui.nc.config.fission_mixed_radiation.comment=处理燃料时产生的辐射。顺序：MTRISO-239, MOX-239, MNI-239, MZA-239, MF4-239, MTRISO-241, MOX-241, MNI-241, MZA-241, MF4-241.
@@ -2896,9 +3196,11 @@ gui.nc.config.fission_americium_efficiency=镅燃料基础效率
 gui.nc.config.fission_americium_efficiency.comment=燃料的基础效率。顺序：LEA-242-TRISO, LEA-242-OX, LEA-242-NI, LEA-242-ZA, LEA-242-F4, HEA-242-TRISO, HEA-242-OX, HEA-242-NI, HEA-242-ZA, HEA-242-F4.
 gui.nc.config.fission_americium_criticality=镅燃料临界系数
 gui.nc.config.fission_americium_criticality.comment=燃料的临界系数。顺序：LEA-242-TRISO, LEA-242-OX, LEA-242-NI, LEA-242-ZA, LEA-242-F4, HEA-242-TRISO, HEA-242-OX, HEA-242-NI, HEA-242-ZA, HEA-242-F4.
+gui.nc.config.fission_americium_intrinsic_flux=镅燃料内禀通量
+gui.nc.config.fission_americium_intrinsic_flux.comment=燃料的内禀通量。顺序：LEA-242-TRISO, LEA-242-OX, LEA-242-NI, LEA-242-ZA, LEA-242-F4, HEA-242-TRISO, HEA-242-OX, HEA-242-NI, HEA-242-ZA, HEA-242-F4.
 gui.nc.config.fission_americium_decay_factor=镅燃料衰变系数
 gui.nc.config.fission_americium_decay_factor.comment=燃料的衰变系数。顺序：LEA-242-TRISO, LEA-242-OX, LEA-242-NI, LEA-242-ZA, LEA-242-F4, HEA-242-TRISO, HEA-242-OX, HEA-242-NI, HEA-242-ZA, HEA-242-F4.
-gui.nc.config.fission_americium_self_priming=镅燃料强中子射源
+gui.nc.config.fission_americium_self_priming=镅燃料自启动
 gui.nc.config.fission_americium_self_priming.comment=燃料会不会激发自己？顺序：LEA-242-TRISO, LEA-242-OX, LEA-242-NI, LEA-242-ZA, LEA-242-F4, HEA-242-TRISO, HEA-242-OX, HEA-242-NI, HEA-242-ZA, HEA-242-F4.
 gui.nc.config.fission_americium_radiation=镅燃料辐射
 gui.nc.config.fission_americium_radiation.comment=处理燃料时产生的辐射。顺序：LEA-242-TRISO, LEA-242-OX, LEA-242-NI, LEA-242-ZA, LEA-242-F4, HEA-242-TRISO, HEA-242-OX, HEA-242-NI, HEA-242-ZA, HEA-242-F4.
@@ -2911,9 +3213,11 @@ gui.nc.config.fission_curium_efficiency=锔燃料基础效率
 gui.nc.config.fission_curium_efficiency.comment=燃料的基础效率。顺序：LECm-243-TRISO, LECm-243-OX, LECm-243-NI, LECm-243-ZA, LECm-243-F4, HECm-243-TRISO, HECm-243-OX, HECm-243-NI, HECm-243-ZA, HECm-243-F4, LECm-245-TRISO, LECm-245-OX, LECm-245-NI, LECm-245-ZA, LECm-245-F4, HECm-245-TRISO, HECm-245-OX, HECm-245-NI, HECm-245-ZA, HECm-245-F4, LECm-247-TRISO, LECm-247-OX, LECm-247-NI, LECm-247-ZA, LECm-247-F4, HECm-247-TRISO, HECm-247-OX, HECm-247-NI, HECm-247-ZA, HECm-247-F4.
 gui.nc.config.fission_curium_criticality=锔燃料临界系数
 gui.nc.config.fission_curium_criticality.comment=燃料的临界系数。顺序：LECm-243-TRISO, LECm-243-OX, LECm-243-NI, LECm-243-ZA, LECm-243-F4, HECm-243-TRISO, HECm-243-OX, HECm-243-NI, HECm-243-ZA, HECm-243-F4, LECm-245-TRISO, LECm-245-OX, LECm-245-NI, LECm-245-ZA, LECm-245-F4, HECm-245-TRISO, HECm-245-OX, HECm-245-NI, HECm-245-ZA, HECm-245-F4, LECm-247-TRISO, LECm-247-OX, LECm-247-NI, LECm-247-ZA, LECm-247-F4, HECm-247-TRISO, HECm-247-OX, HECm-247-NI, HECm-247-ZA, HECm-247-F4.
+gui.nc.config.fission_curium_intrinsic_flux=锔燃料内禀通量
+gui.nc.config.fission_curium_intrinsic_flux.comment=燃料的内禀通量。顺序：LECm-243-TRISO, LECm-243-OX, LECm-243-NI, LECm-243-ZA, LECm-243-F4, HECm-243-TRISO, HECm-243-OX, HECm-243-NI, HECm-243-ZA, HECm-243-F4, LECm-245-TRISO, LECm-245-OX, LECm-245-NI, LECm-245-ZA, LECm-245-F4, HECm-245-TRISO, HECm-245-OX, HECm-245-NI, HECm-245-ZA, HECm-245-F4, LECm-247-TRISO, LECm-247-OX, LECm-247-NI, LECm-247-ZA, LECm-247-F4, HECm-247-TRISO, HECm-247-OX, HECm-247-NI, HECm-247-ZA, HECm-247-F4.
 gui.nc.config.fission_curium_decay_factor=锔燃料衰变系数
 gui.nc.config.fission_curium_decay_factor.comment=燃料的衰变系数。顺序：LECm-243-TRISO, LECm-243-OX, LECm-243-NI, LECm-243-ZA, LECm-243-F4, HECm-243-TRISO, HECm-243-OX, HECm-243-NI, HECm-243-ZA, HECm-243-F4, LECm-245-TRISO, LECm-245-OX, LECm-245-NI, LECm-245-ZA, LECm-245-F4, HECm-245-TRISO, HECm-245-OX, HECm-245-NI, HECm-245-ZA, HECm-245-F4, LECm-247-TRISO, LECm-247-OX, LECm-247-NI, LECm-247-ZA, LECm-247-F4, HECm-247-TRISO, HECm-247-OX, HECm-247-NI, HECm-247-ZA, HECm-247-F4.
-gui.nc.config.fission_curium_self_priming=锔燃料强中子射源
+gui.nc.config.fission_curium_self_priming=锔燃料自启动
 gui.nc.config.fission_curium_self_priming.comment=燃料会不会激发自己？顺序：LECm-243-TRISO, LECm-243-OX, LECm-243-NI, LECm-243-ZA, LECm-243-F4, HECm-243-TRISO, HECm-243-OX, HECm-243-NI, HECm-243-ZA, HECm-243-F4, LECm-245-TRISO, LECm-245-OX, LECm-245-NI, LECm-245-ZA, LECm-245-F4, HECm-245-TRISO, HECm-245-OX, HECm-245-NI, HECm-245-ZA, HECm-245-F4, LECm-247-TRISO, LECm-247-OX, LECm-247-NI, LECm-247-ZA, LECm-247-F4, HECm-247-TRISO, HECm-247-OX, HECm-247-NI, HECm-247-ZA, HECm-247-F4.
 gui.nc.config.fission_curium_radiation=锔燃料辐射
 gui.nc.config.fission_curium_radiation.comment=处理燃料时产生的辐射。顺序：LECm-243-TRISO, LECm-243-OX, LECm-243-NI, LECm-243-ZA, LECm-243-F4, HECm-243-TRISO, HECm-243-OX, HECm-243-NI, HECm-243-ZA, HECm-243-F4, LECm-245-TRISO, LECm-245-OX, LECm-245-NI, LECm-245-ZA, LECm-245-F4, HECm-245-TRISO, HECm-245-OX, HECm-245-NI, HECm-245-ZA, HECm-245-F4, LECm-247-TRISO, LECm-247-OX, LECm-247-NI, LECm-247-ZA, LECm-247-F4, HECm-247-TRISO, HECm-247-OX, HECm-247-NI, HECm-247-ZA, HECm-247-F4.
@@ -2926,9 +3230,11 @@ gui.nc.config.fission_berkelium_efficiency=锫燃料基础效率
 gui.nc.config.fission_berkelium_efficiency.comment=燃料的基础效率。顺序：LEB-248-TRISO, LEB-248-OX, LEB-248-NI, LEB-248-ZA, LEB-248-F4, HEB-248-TRISO, HEB-248-OX, HEB-248-NI, HEB-248-ZA, HEB-248-F4.
 gui.nc.config.fission_berkelium_criticality=锫燃料临界系数
 gui.nc.config.fission_berkelium_criticality.comment=燃料的临界系数。顺序：LEB-248-TRISO, LEB-248-OX, LEB-248-NI, LEB-248-ZA, LEB-248-F4, HEB-248-TRISO, HEB-248-OX, HEB-248-NI, HEB-248-ZA, HEB-248-F4.
+gui.nc.config.fission_berkelium_intrinsic_flux=锫燃料内禀通量
+gui.nc.config.fission_berkelium_intrinsic_flux.comment=燃料的内禀通量。顺序：LEB-248-TRISO, LEB-248-OX, LEB-248-NI, LEB-248-ZA, LEB-248-F4, HEB-248-TRISO, HEB-248-OX, HEB-248-NI, HEB-248-ZA, HEB-248-F4.
 gui.nc.config.fission_berkelium_decay_factor=锫燃料衰变系数
 gui.nc.config.fission_berkelium_decay_factor.comment=燃料的衰变系数。顺序：LEB-248-TRISO, LEB-248-OX, LEB-248-NI, LEB-248-ZA, LEB-248-F4, HEB-248-TRISO, HEB-248-OX, HEB-248-NI, HEB-248-ZA, HEB-248-F4.
-gui.nc.config.fission_berkelium_self_priming=锫燃料强中子射源
+gui.nc.config.fission_berkelium_self_priming=锫燃料自启动
 gui.nc.config.fission_berkelium_self_priming.comment=燃料会不会激发自己？顺序：LEB-248-TRISO, LEB-248-OX, LEB-248-NI, LEB-248-ZA, LEB-248-F4, HEB-248-TRISO, HEB-248-OX, HEB-248-NI, HEB-248-ZA, HEB-248-F4.
 gui.nc.config.fission_berkelium_radiation=锫燃料辐射
 gui.nc.config.fission_berkelium_radiation.comment=处理燃料时产生的辐射。顺序：LEB-248-TRISO, LEB-248-OX, LEB-248-NI, LEB-248-ZA, LEB-248-F4, HEB-248-TRISO, HEB-248-OX, HEB-248-NI, HEB-248-ZA, HEB-248-F4.
@@ -2941,28 +3247,30 @@ gui.nc.config.fission_californium_efficiency=锎燃料基础效率
 gui.nc.config.fission_californium_efficiency.comment=燃料的基础效率。顺序：LECf-249-TRISO, LECf-249-OX, LECf-249-NI, LECf-249-ZA, LECf-249-F4, HECf-249-TRISO, HECf-249-OX, HECf-249-NI, HECf-249-ZA, HECf-249-F4, LECf-251-TRISO, LECf-251-OX, LECf-251-NI, LECf-251-ZA, LECf-251-F4, HECf-251-TRISO, HECf-251-OX, HECf-251-NI, HECf-251-ZA, HECf-251-F4.
 gui.nc.config.fission_californium_criticality=锎燃料临界系数
 gui.nc.config.fission_californium_criticality.comment=燃料的临界系数。顺序：LECf-249-TRISO, LECf-249-OX, LECf-249-NI, LECf-249-ZA, LECf-249-F4, HECf-249-TRISO, HECf-249-OX, HECf-249-NI, HECf-249-ZA, HECf-249-F4, LECf-251-TRISO, LECf-251-OX, LECf-251-NI, LECf-251-ZA, LECf-251-F4, HECf-251-TRISO, HECf-251-OX, HECf-251-NI, HECf-251-ZA, HECf-251-F4.
+gui.nc.config.fission_californium_intrinsic_flux=锎燃料内禀通量
+gui.nc.config.fission_californium_intrinsic_flux.comment=燃料的内禀通量。顺序：LECf-249-TRISO, LECf-249-OX, LECf-249-NI, LECf-249-ZA, LECf-249-F4, HECf-249-TRISO, HECf-249-OX, HECf-249-NI, HECf-249-ZA, HECf-249-F4, LECf-251-TRISO, LECf-251-OX, LECf-251-NI, LECf-251-ZA, LECf-251-F4, HECf-251-TRISO, HECf-251-OX, HECf-251-NI, HECf-251-ZA, HECf-251-F4.
 gui.nc.config.fission_californium_decay_factor=锎燃料衰变系数
 gui.nc.config.fission_californium_decay_factor.comment=燃料的衰变系数。顺序：LECf-249-TRISO, LECf-249-OX, LECf-249-NI, LECf-249-ZA, LECf-249-F4, HECf-249-TRISO, HECf-249-OX, HECf-249-NI, HECf-249-ZA, HECf-249-F4, LECf-251-TRISO, LECf-251-OX, LECf-251-NI, LECf-251-ZA, LECf-251-F4, HECf-251-TRISO, HECf-251-OX, HECf-251-NI, HECf-251-ZA, HECf-251-F4.
-gui.nc.config.fission_californium_self_priming=锎燃料强中子射源
+gui.nc.config.fission_californium_self_priming=锎燃料自启动
 gui.nc.config.fission_californium_self_priming.comment=燃料会不会激发自己？顺序：LECf-249-TRISO, LECf-249-OX, LECf-249-NI, LECf-249-ZA, LECf-249-F4, HECf-249-TRISO, HECf-249-OX, HECf-249-NI, HECf-249-ZA, HECf-249-F4, LECf-251-TRISO, LECf-251-OX, LECf-251-NI, LECf-251-ZA, LECf-251-F4, HECf-251-TRISO, HECf-251-OX, HECf-251-NI, HECf-251-ZA, HECf-251-F4.
 gui.nc.config.fission_californium_radiation=锎燃料辐射
 gui.nc.config.fission_californium_radiation.comment=处理燃料时产生的辐射。顺序：LECf-249-TRISO, LECf-249-OX, LECf-249-NI, LECf-249-ZA, LECf-249-F4, HECf-249-TRISO, HECf-249-OX, HECf-249-NI, HECf-249-ZA, HECf-249-F4, LECf-251-TRISO, LECf-251-OX, LECf-251-NI, LECf-251-ZA, LECf-251-F4, HECf-251-TRISO, HECf-251-OX, HECf-251-NI, HECf-251-ZA, HECf-251-F4.
-##### 燃料
+
 gui.nc.config.category.fusion=聚变配置
 gui.nc.config.category.fusion.tooltip=配置与核聚变相关的内容。
 
 gui.nc.config.fusion_fuel_time_multiplier=燃料使用乘数
 gui.nc.config.fusion_fuel_time_multiplier.comment=调整聚变反应堆消耗燃料的速率。
-gui.nc.config.fusion_fuel_heat_multiplier=产能乘数
+gui.nc.config.fusion_fuel_heat_multiplier=产热乘数
 gui.nc.config.fusion_fuel_heat_multiplier.comment=调整聚变反应堆产热的速率。
 gui.nc.config.fusion_overheat=启用熔毁
 gui.nc.config.fusion_overheat.comment=聚变反应堆会过热吗？
 gui.nc.config.fusion_meltdown_radiation_multiplier=熔毁辐射乘数
 gui.nc.config.fusion_meltdown_radiation_multiplier.comment=熔毁时的辐射。
 gui.nc.config.fusion_active_cooling=启用聚变主动冷却
-gui.nc.config.fusion_active_cooling.comment=聚变反应堆可以被主动冷却吗（请在过于卡顿时关闭）？
+gui.nc.config.fusion_active_cooling.comment=可以主动冷却聚变反应堆吗？（请在过于卡顿时关闭）
 gui.nc.config.fusion_active_cooling_rate=主动冷却速率
-gui.nc.config.fusion_active_cooling_rate.comment=基础热量移除（单位：H/(t/mB)）。顺序：水，红石，石英，金，荧石，青金石，钻石，液氦，末影，凛冰，铁，绿宝石，铜，锡，镁。
+gui.nc.config.fusion_active_cooling_rate.comment=基础热量移除（单位：H/t/mB）。顺序：水，红石，石英，金，荧石，青金石，钻石，液氦，末影，凛冰，铁，绿宝石，铜，锡，镁。
 gui.nc.config.fusion_min_size=最小磁环尺寸
 gui.nc.config.fusion_min_size.comment=聚变磁环的最小尺寸。
 gui.nc.config.fusion_max_size=最大磁环尺寸
@@ -2970,19 +3278,18 @@ gui.nc.config.fusion_max_size.comment=聚变磁环的最大尺寸。
 gui.nc.config.fusion_comparator_max_efficiency=比较器产生红石信号最大效率
 gui.nc.config.fusion_comparator_max_efficiency.comment=会导致与控制器相邻的比较器产生满级红石信号强度的效率（单位：%）。
 gui.nc.config.fusion_plasma_craziness=等离子体产生火
-gui.nc.config.fusion_plasma_craziness.comment=等离子体会产生火吗？如果设定为 (false) 则卡顿情况会在某种情况下改善。
+gui.nc.config.fusion_plasma_craziness.comment=等离子体会产生火吗？如果设定为 (false) 则卡顿会在某种情况下改善。
 gui.nc.config.fusion_sound_volume=聚变音量
 gui.nc.config.fusion_sound_volume.comment=调整聚变音效大小。
 
-# fuel combo 燃料联用 燃料组合
 gui.nc.config.fusion_fuel_time=聚变燃料组合寿命
-gui.nc.config.fusion_fuel_time.comment=燃料组合维持的基本时间（单位：t）。顺序：氢 - 氢，氢 - 氘，氢 - 氚，氢 - 氦-3，氢 - 锂-6，氢 - 锂-7，氢 - 硼-11，氘 - 氘，氘 - 氚，氘 - 氦-3，……，氘 - 硼-11，……，硼-11 - 硼-11。
+gui.nc.config.fusion_fuel_time.comment=燃料组合维持的基本时间（单位：t）。顺序：氢 - 氢，氢 - 氘，氢 - 氚，氢 - 氦-3，氢 - 锂-6，氢 - 锂-7，氢 - 硼-11，氘 - 氘，氘 - 氚，氘 - 氦-3，……，氘 - 硼-11，氚 - 氚，……，氚 - 硼-11，……，硼-11 - 硼-11。
 gui.nc.config.fusion_heat_generation=聚变燃料组合产热
-gui.nc.config.fusion_heat_generation.comment=燃料组合的基本产热（单位：H/t）。顺序：氢 - 氢，氢 - 氘，氢 - 氚，氢 - 氦-3，氢 - 锂-6，氢 - 锂-7，氢 - 硼-11，氘 - 氘，氘 - 氚，氘 - 氦-3，……，氘 - 硼-11，……，硼-11 - 硼-11。
-gui.nc.config.fusion_optimal_temperature=聚变燃料组合可选温度。
-gui.nc.config.fusion_optimal_temperature.comment=燃料组合的可选温度。顺序：氢 - 氢，氢 - 氘，氢 - 氚，氢 - 氦-3，氢 - 锂-6，氢 - 锂-7，氢 - 硼-11，氘 - 氘，氘 - 氚，氘 - 氦-3，……，氘 - 硼-11，……，硼-11 - 硼-11。
+gui.nc.config.fusion_heat_generation.comment=燃料组合的基本产热（单位：H/t）。顺序：氢 - 氢，氢 - 氘，氢 - 氚，氢 - 氦-3，氢 - 锂-6，氢 - 锂-7，氢 - 硼-11，氘 - 氘，氘 - 氚，氘 - 氦-3，……，氘 - 硼-11，氚 - 氚，……，氚 - 硼-11，……，硼-11 - 硼-11。
+gui.nc.config.fusion_optimal_temperature=聚变燃料组合最优温度。
+gui.nc.config.fusion_optimal_temperature.comment=燃料组合的最优温度。顺序：氢 - 氢，氢 - 氘，氢 - 氚，氢 - 氦-3，氢 - 锂-6，氢 - 锂-7，氢 - 硼-11，氘 - 氘，氘 - 氚，氘 - 氦-3，……，氘 - 硼-11，氚 - 氚，……，氚 - 硼-11，……，硼-11 - 硼-11。
 gui.nc.config.fusion_radiation=聚变燃料组合辐射
-gui.nc.config.fusion_radiation.comment=处理时燃料组合的基本辐射。顺序：氢 - 氢，氢 - 氘，氢 - 氚，氢 - 氦-3，氢 - 锂-6，氢 - 锂-7，氢 - 硼-11，氘 - 氘，氘 - 氚，氘 - 氦-3，……，氘 - 硼-11，……，硼-11 - 硼-11。
+gui.nc.config.fusion_radiation.comment=处理时燃料组合的基本辐射。顺序：氢 - 氢，氢 - 氘，氢 - 氚，氢 - 氦-3，氢 - 锂-6，氢 - 锂-7，氢 - 硼-11，氘 - 氘，氘 - 氚，氘 - 氦-3，……，氘 - 硼-11，氚 - 氚，……，氚 - 硼-11，……，硼-11 - 硼-11。
 gui.nc.config.fusion_electromagnet_power=电磁铁功率
 gui.nc.config.fusion_electromagnet_power.comment=电磁铁运行的有效功率（单位：RF/t）。
 
@@ -2993,14 +3300,14 @@ gui.nc.config.heat_exchanger_min_size=最小结构边长
 gui.nc.config.heat_exchanger_min_size.comment=热交换结构的最小边长。
 gui.nc.config.heat_exchanger_max_size=最大结构边长
 gui.nc.config.heat_exchanger_max_size.comment=热交换结构的最大边长。
-gui.nc.config.heat_exchanger_conductivity=管道热导率
-gui.nc.config.heat_exchanger_conductivity.comment=热量进出这种管道传输的乘数。对于热交换管道，加热配方随本系数增长而变快，冷却配方反之；对于冷凝管道，配方皆随本系数增长而变快。顺序：铜，硬碳，导热合金。
 gui.nc.config.heat_exchanger_heat_transfer_coefficient=管道热量传导系数
 gui.nc.config.heat_exchanger_heat_transfer_coefficient.comment=在这种管道中热量传导的速率。顺序：铜，硬碳，导热合金。
 gui.nc.config.heat_exchanger_heat_retention_mult=管道热量保持乘数
 gui.nc.config.heat_exchanger_heat_retention_mult.comment=这种管道对加热速率的影响。顺序：铜，硬碳，导热合金。
-gui.nc.config.heat_exchanger_coolant_heat_mult=冷却剂热量乘数
-gui.nc.config.heat_exchanger_coolant_heat_mult.comment=冷却热冷却剂所需热量消除的乘数。
+gui.nc.config.heat_exchanger_gas_coolant_heat_mult=气体冷却剂热量乘数
+gui.nc.config.heat_exchanger_gas_coolant_heat_mult.comment=冷却气体热冷却剂所需热量消除的乘数。
+gui.nc.config.heat_exchanger_nak_coolant_heat_mult=钠钾冷却剂热量乘数
+gui.nc.config.heat_exchanger_nak_coolant_heat_mult.comment=冷却钠钾热冷却剂所需热量消除的乘数。
 gui.nc.config.heat_exchanger_lmtd=使用对数平均温差
 gui.nc.config.heat_exchanger_lmtd.comment=是否采用对数平均温差取代算术平均温差？
 gui.nc.config.heat_exchanger_alternate_hps_recipe=切换高压蒸汽配方
@@ -3018,55 +3325,58 @@ gui.nc.config.turbine_max_size.comment=涡轮机结构的最大边长。
 gui.nc.config.turbine_blade_efficiency=转子叶片效率
 gui.nc.config.turbine_blade_efficiency.comment=能量经不同种类转子叶片从通过的流体转移出来的乘数。顺序：钢，极限合金，碳化硅陶瓷基复合材料。
 gui.nc.config.turbine_blade_expansion=转子叶片膨胀系数
-gui.nc.config.turbine_blade_expansion.comment=进入的流体经不同种类转子叶片体积增大的系数。顺序：钢，极限合金，碳化硅陶瓷基复合材料。
+gui.nc.config.turbine_blade_expansion.comment=进入的流体经不同种类转子叶片体积变化的系数。顺序：钢，极限合金，碳化硅陶瓷基复合材料。
 gui.nc.config.turbine_stator_expansion=转子定子膨胀系数
-gui.nc.config.turbine_stator_expansion.comment=进入的流体经转子定子体积增大的系数。
+gui.nc.config.turbine_stator_expansion.comment=进入的流体经转子定子体积变化的系数。
 gui.nc.config.turbine_coil_conductivity=发电机线圈导电率
 gui.nc.config.turbine_coil_conductivity.comment=参与效率计算时的乘数。顺序：镁，铍，铝，金，铜，银。
 gui.nc.config.turbine_coil_rule=发电机线圈摆放规则
 gui.nc.config.turbine_coil_rule.comment=供解析的摆放规则，对该种发电机线圈起效。顺序：镁，铍，铝，金，铜，银。
 gui.nc.config.turbine_connector_rule=线圈连接器摆放规则
 gui.nc.config.turbine_connector_rule.comment=供解析的摆放规则，对该种线圈连接器起效。顺序：标准。
-gui.nc.config.turbine_power_per_mb=蒸汽基础能量密度
-gui.nc.config.turbine_power_per_mb.comment=处理不同种类的蒸汽时的基础产能（单位：RF/mB）。顺序：高压蒸汽，低压蒸汽，蒸汽。
-gui.nc.config.turbine_expansion_level=蒸汽膨胀
-gui.nc.config.turbine_expansion_level.comment=不同种类的蒸汽的基础膨胀系数。顺序：高压蒸汽，低压蒸汽，蒸汽。
+gui.nc.config.turbine_power_per_mb=气体基础能量密度
+gui.nc.config.turbine_power_per_mb.comment=处理不同种类的气体时的基础产能（单位：RF/mB）。顺序：高压蒸汽，低压蒸汽，蒸汽，热球床冷却剂。
+gui.nc.config.turbine_expansion_level=气体膨胀
+gui.nc.config.turbine_expansion_level.comment=不同种类的气体的基础膨胀系数。顺序：高压蒸汽，低压蒸汽，蒸汽，热球床冷却剂。
 gui.nc.config.turbine_spin_up_multiplier_global=全局：起转乘数
 gui.nc.config.turbine_spin_up_multiplier_global.comment=涡轮机转子加速到平衡角速度这一速率的全局乘数。
-gui.nc.config.turbine_spin_up_multiplier=蒸汽起转乘数
-gui.nc.config.turbine_spin_up_multiplier.comment=处理不同种类的蒸汽时起转的乘数。顺序：高压蒸汽，低压蒸汽，蒸汽。
+gui.nc.config.turbine_spin_up_multiplier=气体起转乘数
+gui.nc.config.turbine_spin_up_multiplier.comment=处理不同种类的气体时起转的乘数。顺序：高压蒸汽，低压蒸汽，蒸汽，热球床冷却剂。
 gui.nc.config.turbine_spin_down_multiplier=全局：停转乘数
 gui.nc.config.turbine_spin_down_multiplier.comment=涡轮机转子减速的全局乘数。
 gui.nc.config.turbine_mb_per_blade=转子叶片最大处理量
-gui.nc.config.turbine_mb_per_blade.comment=一个转子叶片能处理的最大蒸汽量（单位：mB/t）。
+gui.nc.config.turbine_mb_per_blade.comment=一个转子叶片能处理的最大流体量（单位：mB/t）。
 gui.nc.config.turbine_throughput_leniency_params=通过量容差参数
-gui.nc.config.turbine_throughput_leniency_params.comment=用于通过量效率系数。第一项决定乘数的最小值，决定实际与理想通过量的比例从多少开始不造成负作用。
+gui.nc.config.turbine_throughput_leniency_params.comment=用于通过量效率系数。第一项决定乘数的最小值，第二项决定实际与理想通过量的比例从多少开始不造成负作用。
 gui.nc.config.turbine_tension_throughput_factor=张力通过量系数
 gui.nc.config.turbine_tension_throughput_factor.comment=决定轴承拉力的增长速率从何时开始处于最大值，以实际与理想通过量比例的最大值表示。
 gui.nc.config.turbine_tension_leniency=拉力容差系数
 gui.nc.config.turbine_tension_leniency.comment=决定轴承拉力从何时开始增长，以实际与理想通过量的容差比例表示。
 gui.nc.config.turbine_power_bonus_multiplier=功率加成乘数
 gui.nc.config.turbine_power_bonus_multiplier.comment=对于输入速率，输出功率的加成。
+gui.nc.config.turbine_base_energy_capacity=基础能量容量
+gui.nc.config.turbine_base_energy_capacity.comment=涡轮机多方块结构存储的能量的基础乘数。
 gui.nc.config.turbine_sound_volume=涡轮机音量
 gui.nc.config.turbine_sound_volume.comment=调整涡轮机音效大小。
 gui.nc.config.turbine_particles=粒子效果生成速率
-gui.nc.config.turbine_particles.comment=涡轮机当中蒸汽的粒子效果生成速率的乘数。
+gui.nc.config.turbine_particles.comment=涡轮机当中粒子效果生成速率的乘数。
 gui.nc.config.turbine_render_blade_width=转子叶片宽度
 gui.nc.config.turbine_render_blade_width.comment=渲染出的转子叶片和定子的宽度。
+gui.nc.config.turbine_render_blade_fast=转子叶片高效渲染
+gui.nc.config.turbine_render_blade_fast.comment=如果设置为 (true)，转子叶片会渲染得更简洁也更快。
 gui.nc.config.turbine_render_rotor_expansion=转子扩大渲染
-gui.nc.config.turbine_render_rotor_expansion.comment=蒸汽流向上，涡轮机转子扩大的速率。
+gui.nc.config.turbine_render_rotor_expansion.comment=涡轮机流动方向上，转子变大的速率。
 gui.nc.config.turbine_render_rotor_speed=转子速度乘数
 gui.nc.config.turbine_render_rotor_speed.comment=涡轮机转子渲染出的最高速度的乘数。
 
 gui.nc.config.category.quantum=量子配置
 gui.nc.config.category.quantum.tooltip=配置量子相关的内容。
-
 gui.nc.config.quantum_dedicated_server=在专用服务器上启用
-gui.nc.config.quantum_dedicated_server.comment=量子计算机可以在专用服务器上工作吗？默认为否 (false) ，因为此功能会占用服务器内存，并且生成的代码存储在服务端而非客户端。
+gui.nc.config.quantum_dedicated_server.comment=量子计算机可以在专用服务器上工作吗？默认为否 (false)，因为此功能会占用服务器内存，并且生成的代码存储在服务端而非客户端。
 gui.nc.config.quantum_max_qubits=量子位最大数量
-gui.nc.config.quantum_max_qubits.comment=一个量子计算机多方块结构最多拥有的量子位数量。
+gui.nc.config.quantum_max_qubits.comment=一个量子计算机多方块结构最多拥有的量子位数量。注意，需要的内存空间与量子位数量呈指数关系。
 gui.nc.config.quantum_angle_precision=逻辑门工作角度精度
-gui.nc.config.quantum_angle_precision.comment=通过设定由 0°-360° 均匀分布的角度的数量以控制可以设定逻辑门工作角度的角度。
+gui.nc.config.quantum_angle_precision.comment=通过设定由 0°-360° 均匀分布的角度的数量以控制可以设定逻辑门工作角度的精度。
 
 gui.nc.config.category.tool=工具配置
 gui.nc.config.category.tool.tooltip=配置工具。
@@ -3076,13 +3386,13 @@ gui.nc.config.tool_mining_level.comment=挖掘等级的配置（木=0，石=1，
 gui.nc.config.tool_durability=耐久度
 gui.nc.config.tool_durability.comment=使用次数的上限。顺序：硼，硼镐尖斧，高强合金，高强合金镐尖斧，硬碳，硬碳镐尖斧，氮化硼，氮化硼镐尖斧。
 gui.nc.config.tool_speed=挖掘速度
-gui.nc.config.tool_speed.comment=不同方块的挖掘速度（木=2.0，石=4.0，以此类推）。顺序：硼，硼镐尖斧，高强合金，高强合金镐尖斧，硬碳，硬碳镐尖斧，氮化硼，氮化硼镐尖斧。
+gui.nc.config.tool_speed.comment=挖掘方块的速度（木=2.0，石=4.0，以此类推）。顺序：硼，硼镐尖斧，高强合金，高强合金镐尖斧，硬碳，硬碳镐尖斧，氮化硼，氮化硼镐尖斧。
 gui.nc.config.tool_attack_damage=攻击伤害
 gui.nc.config.tool_attack_damage.comment=每一击造成的伤害（木=0.0，石=1.0，以此类推）。顺序：硼，硼镐尖斧，高强合金，高强合金镐尖斧，硬碳，硬碳镐尖斧，氮化硼，氮化硼镐尖斧。
 gui.nc.config.tool_enchantability=附魔能力
 gui.nc.config.tool_enchantability.comment=附魔的品质。顺序：硼，硼镐尖斧，高强合金，高强合金镐尖斧，硬碳，硬碳镐尖斧，氮化硼，氮化硼镐尖斧。
-gui.nc.config.tool_handle_modifier=[TiC]匠魂材料属性
-gui.nc.config.tool_handle_modifier.comment=材料的材料属性。顺序：硼，高强合金，硬碳，氮化硼。
+gui.nc.config.tool_handle_modifier=[TiC]匠魂手柄系数
+gui.nc.config.tool_handle_modifier.comment=材料的手柄系数。顺序：硼，高强合金，硬碳，氮化硼。
 
 gui.nc.config.category.armor=盔甲配置
 gui.nc.config.category.armor.tooltip=配置盔甲。
@@ -3119,57 +3429,56 @@ gui.nc.config.radiation_enabled.comment=启用核辐射吗？注意：启用后�
 gui.nc.config.radiation_immune_players=玩家辐射免疫
 gui.nc.config.radiation_immune_players.comment=永久免疫辐射的玩家的 UUID 列表。
 
-gui.nc.config.radiation_world_chunks_per_tick=世界每 t 受辐射区块数
+gui.nc.config.radiation_world_chunks_per_tick=世界每 t 更新辐射区块数
 gui.nc.config.radiation_world_chunks_per_tick.comment=世界中每 t 会更新所受辐射的区块的最大数量。
 gui.nc.config.radiation_player_tick_rate=玩家辐射更新速率
 gui.nc.config.radiation_player_tick_rate.comment=玩家更新辐射两次之间的 t 数。
 
 gui.nc.config.radiation_worlds=世界背景辐射
-gui.nc.config.radiation_worlds.comment=各个维度的背景辐射。格式：'维度 ID_辐射'。
+gui.nc.config.radiation_worlds.comment=各个维度的背景辐射。格式：'维度ID_辐射'。
 gui.nc.config.radiation_biomes=生物群系背景辐射
-gui.nc.config.radiation_biomes.comment=各个生物群系的背景辐射。这些值与世界背景辐射叠加。格式：'模组 ID:生物群系名称_辐射'。
+gui.nc.config.radiation_biomes.comment=各个生物群系的背景辐射。这些值与世界背景辐射叠加。格式：'模组ID:生物群系名称_辐射'。
 gui.nc.config.radiation_structures=结构背景辐射
 gui.nc.config.radiation_structures.comment=各个结构的背景辐射。这些值与世界背景辐射或生物群系背景辐射叠加。格式：'结构名称_辐射'。
 gui.nc.config.radiation_world_limits=世界辐射上限
-gui.nc.config.radiation_world_limits.comment=各个维度的辐射等级上限。格式：'维度 ID_辐射上限'.
+gui.nc.config.radiation_world_limits.comment=各个维度的辐射等级上限。格式：'维度ID_辐射上限'.
 gui.nc.config.radiation_biome_limits=生物群系辐射上限
-gui.nc.config.radiation_biome_limits.comment=各个生物群系的辐射等级上限。这些值与世界辐射上限叠加。格式：'模组 ID:生物群系名称_辐射上限'。
+gui.nc.config.radiation_biome_limits.comment=各个生物群系的辐射等级上限。取与世界辐射上限当中的最小值。格式：'模组ID:生物群系名称_辐射上限'。
 gui.nc.config.radiation_from_biomes_dims_blacklist=生物群系辐射维度黑名单
 gui.nc.config.radiation_from_biomes_dims_blacklist.comment=不考虑生物群系背景辐射的维度 ID 列表。
 
 gui.nc.config.radiation_ores=矿石辐射
-gui.nc.config.radiation_ores.comment=各种矿石及其堆叠辐射等级。可用于覆写默认值。矿石名称可使用 Unix 式通配符。格式：'矿石名称_辐射'。
+gui.nc.config.radiation_ores.comment=各种矿词及其堆叠辐射等级。可用于覆写默认值。矿石名称可使用 Unix 式通配符。格式：'矿石名称_辐射'。
 gui.nc.config.radiation_items=物品辐射
-gui.nc.config.radiation_items.comment=各种物品及其辐射等级。可用于覆写默认值。格式：'模组 ID:名称:元数据_辐射'。
+gui.nc.config.radiation_items.comment=各种物品及其辐射等级。可用于覆写默认值。格式：'模组ID:名称:元数据_辐射'。
 gui.nc.config.radiation_blocks=方块辐射
-gui.nc.config.radiation_blocks.comment=各种方块及其辐射等级。可用于覆写默认值。格式：'模组 ID:名称:元数据_辐射'。
+gui.nc.config.radiation_blocks.comment=各种方块及其辐射等级。可用于覆写默认值。格式：'模组ID:名称:元数据_辐射'。
 gui.nc.config.radiation_fluids=流体辐射
 gui.nc.config.radiation_fluids.comment=各种流体及其辐射等级。可用于覆写默认值。如果流体有对应方块，方块也会获得辐射等级。格式：'流体名称_辐射'。
 gui.nc.config.radiation_foods=食物辐射和辐射抗性
-gui.nc.config.radiation_foods.comment=食用时获得辐射或辐射抗性的各种食物。负值表示食用会失去辐射或辐射抗性。可用于覆写默认值。格式：'模组 ID:名称:元数据_辐射_辐射抗性'。
+gui.nc.config.radiation_foods.comment=食用时获得辐射或辐射抗性的各种食物。负值表示食用会失去辐射或辐射抗性。可用于覆写默认值。格式：'模组ID:名称:元数据_辐射_辐射抗性'。
 
 gui.nc.config.radiation_ores_blacklist=矿石辐射黑名单
 gui.nc.config.radiation_ores_blacklist.comment=强制不带辐射等级的矿石列表。矿石名称可使用 Unix 式通配符。格式：'矿石名称'。
-# list of 翻译不统一，无妨
 gui.nc.config.radiation_items_blacklist=物品辐射黑名单
-gui.nc.config.radiation_items_blacklist.comment=强制不带辐射等级的物品列表。格式：'模组 ID:名称:元数据'。
+gui.nc.config.radiation_items_blacklist.comment=强制不带辐射等级的物品列表。格式：'模组ID:名称:元数据'。
 gui.nc.config.radiation_blocks_blacklist=方块辐射黑名单
-gui.nc.config.radiation_blocks_blacklist.comment=强制不带辐射等级的方块列表。格式：'模组 ID:名称:元数据'。
+gui.nc.config.radiation_blocks_blacklist.comment=强制不带辐射等级的方块列表。格式：'模组ID:名称:元数据'。
 gui.nc.config.radiation_fluids_blacklist=流体辐射黑名单
 gui.nc.config.radiation_fluids_blacklist.comment=强制不带辐射等级的流体列表。格式：'流体名称'。
 
 gui.nc.config.max_player_rads=玩家最大辐射值
 gui.nc.config.max_player_rads.comment=玩家受到的辐射致命前最大的辐射值。
-gui.nc.config.radiation_player_decay_rate=玩家辐射速率降低速率
-gui.nc.config.radiation_player_decay_rate.comment=随着时间的流逝，玩家所受的辐射速率会逐渐降低。形式为百分比，表示每 t 剩余的辐射速率所占比例。
+gui.nc.config.radiation_player_decay_rate=玩家辐射降低速率
+gui.nc.config.radiation_player_decay_rate.comment=随着时间的流逝，玩家的辐射会逐渐降低。形式为百分比，表示每 t 消除的辐射所占比例。
 gui.nc.config.max_entity_rads=实体最大辐射值
-gui.nc.config.max_entity_rads.comment=实体及其最大辐射值的列表。会覆盖默认的设定（每 2 点血量 100 Rad）。格式：'模组 ID:名称_最大辐射值'。
-gui.nc.config.radiation_entity_decay_rate=实体辐射速率降低速率
-gui.nc.config.radiation_entity_decay_rate.comment=随着时间的流逝，实体所受的辐射速率会逐渐降低。形式为百分比，表示每 t 剩余的辐射速率所占比例。
+gui.nc.config.max_entity_rads.comment=实体及其最大辐射值的列表。会覆盖默认的设定（每 2 点血量 100 Rad）。格式：'模组ID:名称_最大辐射值'。
+gui.nc.config.radiation_entity_decay_rate=实体辐射降低速率
+gui.nc.config.radiation_entity_decay_rate.comment=随着时间的流逝，实体的速率会逐渐降低。形式为百分比，表示每 t 消除的辐射所占比例。
 gui.nc.config.radiation_spread_rate=区块辐射传播速率
 gui.nc.config.radiation_spread_rate.comment=辐射从一个区块传播到另一个区块的速率。
 gui.nc.config.radiation_spread_gradient=区块辐射传播梯度
-gui.nc.config.radiation_spread_gradient.comment=两区块间辐射传播所需的最小辐射差。
+gui.nc.config.radiation_spread_gradient.comment=区块间传播辐射，需要辐射较高的区块高出的最小比例。
 gui.nc.config.radiation_decay_rate=区块辐射衰减速率
 gui.nc.config.radiation_decay_rate.comment=辐射在一个区块中随时间降低的速率。
 gui.nc.config.radiation_lowest_rate=最低辐射率
@@ -3178,9 +3487,9 @@ gui.nc.config.radiation_chunk_limit=区块辐射上限
 gui.nc.config.radiation_chunk_limit.comment=一个区块最大的辐射率（单位：Rad/t）。值为负时没有上限。
 
 gui.nc.config.radiation_sound_volumes=辐射音量
-gui.nc.config.radiation_sound_volumes.comment=调整辐射音效大小。顺序：盖革计数器：计数，抗辐宁：服用，降辐剂：服用，辐射抗性效果结束，辐射中，辐射徽章损坏，辐射等级警告，狂尸鬼：攻击。
+gui.nc.config.radiation_sound_volumes.comment=调整辐射音效大小。顺序：盖革计数器：计数，消辐宁：服用，抗辐宁：服用，辐射抗性效果结束，辐射中，辐射徽章损坏，辐射等级警告，狂尸鬼：攻击。
 gui.nc.config.radiation_check_blocks=方块辐射产生
-gui.nc.config.radiation_check_blocks.comment=非方块实体会作用于区块辐射吗？
+gui.nc.config.radiation_check_blocks.comment=不具有方块实体的方块会作用于区块辐射吗？
 gui.nc.config.radiation_block_effect_max_rate=辐射转化方块最大速率
 gui.nc.config.radiation_block_effect_max_rate.comment=区块辐射每次更新时，辐射尝试转变方块的最大次数。
 gui.nc.config.radiation_rain_mult=下雨时辐射乘数
@@ -3192,33 +3501,35 @@ gui.nc.config.radiation_ic2_reactor_mult.comment=[IC2] 反应堆辐射等级的�
 
 gui.nc.config.radiation_feral_ghoul_attack=狂尸鬼攻击辐射
 gui.nc.config.radiation_feral_ghoul_attack.comment=狂尸鬼每次攻击造成的辐射。
+gui.nc.config.radiation_glowing_ghoul_attack=发光尸鬼攻击辐射
+gui.nc.config.radiation_glowing_ghoul_attack.comment=发光尸鬼每次攻击造成的辐射。
 
-gui.nc.config.radiation_radaway_amount=抗辐宁辐射消除
-gui.nc.config.radiation_radaway_amount.comment=抗辐宁消除的辐射。
-gui.nc.config.radiation_radaway_slow_amount=缓效抗辐宁辐射消除
-gui.nc.config.radiation_radaway_slow_amount.comment=缓效抗辐宁消除的辐射。
-gui.nc.config.radiation_radaway_rate=抗辐宁辐射消除速率
-gui.nc.config.radiation_radaway_rate.comment=抗辐宁消除辐射的速率（单位：Rad/t）。
-gui.nc.config.radiation_radaway_slow_rate=缓效抗辐宁辐射消除速率
-gui.nc.config.radiation_radaway_slow_rate.comment=缓效抗辐宁消除辐射的速率（单位：Rad/t）。
+gui.nc.config.radiation_radaway_amount=消辐宁辐射消除
+gui.nc.config.radiation_radaway_amount.comment=消辐宁消除的辐射。
+gui.nc.config.radiation_radaway_slow_amount=缓效消辐宁辐射消除
+gui.nc.config.radiation_radaway_slow_amount.comment=缓效消辐宁消除的辐射。
+gui.nc.config.radiation_radaway_rate=消辐宁辐射消除速率
+gui.nc.config.radiation_radaway_rate.comment=消辐宁消除辐射的速率（单位：Rad/t）。
+gui.nc.config.radiation_radaway_slow_rate=缓效消辐宁辐射消除速率
+gui.nc.config.radiation_radaway_slow_rate.comment=缓效消辐宁消除辐射的速率（单位：Rad/t）。
 gui.nc.config.radiation_poison_time=辐射生效时间
-gui.nc.config.radiation_poison_time.comment=辐射效果在玩家所受辐射量上显现的时间间隔（单位：t）。
-gui.nc.config.radiation_radaway_cooldown=抗辐宁冷却时间
-gui.nc.config.radiation_radaway_cooldown.comment=两次服用抗辐宁之间必须等待的时间（单位：t）。
-gui.nc.config.radiation_rad_x_amount=降辐剂辐射抗性
-gui.nc.config.radiation_rad_x_amount.comment=服用降辐剂后的辐射抗性。
-gui.nc.config.radiation_rad_x_lifetime=降辐剂效果持续时间
-gui.nc.config.radiation_rad_x_lifetime.comment=一剂降辐剂的效果持续时间（单位：t）。
-gui.nc.config.radiation_rad_x_cooldown=降辐剂冷却时间
-gui.nc.config.radiation_rad_x_cooldown.comment=两次服用降辐剂之间必须等待的时间（单位：t）。
+gui.nc.config.radiation_poison_time.comment=辐射效果在玩家所受辐射量上显现的时间（单位：t）。
+gui.nc.config.radiation_radaway_cooldown=消辐宁冷却时间
+gui.nc.config.radiation_radaway_cooldown.comment=两次服用消辐宁之间必须等待的时间（单位：t）。
+gui.nc.config.radiation_rad_x_amount=抗辐宁辐射抗性
+gui.nc.config.radiation_rad_x_amount.comment=服用抗辐宁后的辐射抗性。
+gui.nc.config.radiation_rad_x_lifetime=抗辐宁效果持续时间
+gui.nc.config.radiation_rad_x_lifetime.comment=一剂抗辐宁的效果持续时间（单位：t）。
+gui.nc.config.radiation_rad_x_cooldown=抗辐宁冷却时间
+gui.nc.config.radiation_rad_x_cooldown.comment=两次服用抗辐宁之间必须等待的时间（单位：t）。
 gui.nc.config.radiation_shielding_level=辐射防护板抗性
 gui.nc.config.radiation_shielding_level.comment=辐射防护板提供的辐射抗性。顺序：轻，中，重。
 gui.nc.config.radiation_tile_shielding=辐射容器防护
-gui.nc.config.radiation_tile_shielding.comment=如果与硬核容器选项共同设定为 (true) ，则可在容器上安装辐射防护板。
+gui.nc.config.radiation_tile_shielding.comment=如果与硬核容器选项共同设定为 (true)，则可在容器上安装辐射防护板。
 gui.nc.config.radiation_hazmat_shielding=辐射防护服防护
 gui.nc.config.radiation_hazmat_shielding.comment=防护服不同部位提供的辐射抗性。顺序：头罩，上衣，护腿，靴子。
-gui.nc.config.radiation_scrubber_fraction=净化仪最大辐射消除速率
-gui.nc.config.radiation_scrubber_fraction.comment=效率达 100% 的净化仪消除辐射的效率，用所在区块辐射等级的分数表示。仅在线性净化仪机制下起效。
+gui.nc.config.radiation_scrubber_fraction=净化仪辐射最大清除速率
+gui.nc.config.radiation_scrubber_fraction.comment=效率达 100% 的净化仪清除辐射的最大速率，用所在区块辐射等级的分数表示。仅在线性净化仪机制下起效。
 gui.nc.config.radiation_scrubber_radius=净化仪搜寻半径
 gui.nc.config.radiation_scrubber_radius.comment=净化仪搜寻占用方块的范围。
 gui.nc.config.radiation_scrubber_non_linear=非线性净化仪机制
@@ -3226,22 +3537,22 @@ gui.nc.config.radiation_scrubber_non_linear.comment=要用非线性净化方程�
 gui.nc.config.radiation_scrubber_param=非线性净化仪参数
 gui.nc.config.radiation_scrubber_param.comment=方程 'F = a^[-(S/b)^(1 + S/c)^(1/d)]' 中的 a、b、c、d 四项参数，其中 'F' 是消除后区块更新缓冲中剩余的辐射分数，而 'S' 是计算效率后区块中净化仪的有效数量。最好了解机制后更改。
 gui.nc.config.radiation_scrubber_time=净化仪配方寿命
-gui.nc.config.radiation_scrubber_time.comment=起效的净化仪中，每 1 个物品或 250 mB 流体净化的时间（单位：t）。顺序：硼砂粉，抗辐宁，缓效抗辐宁。
+gui.nc.config.radiation_scrubber_time.comment=起效的净化仪中，每 1 个物品或 250 mB 流体净化的时间（单位：t）。顺序：硼砂粉，消辐宁，缓效消辐宁。
 gui.nc.config.radiation_scrubber_power=净化仪配方功率
-gui.nc.config.radiation_scrubber_power.comment=用这些物品净化，净化仪运行需要的功率（单位：RF/t）。顺序：硼砂粉，抗辐宁，缓效抗辐宁。
+gui.nc.config.radiation_scrubber_power.comment=用这些物品净化，净化仪运行需要的功率（单位：RF/t）。顺序：硼砂粉，消辐宁，缓效消辐宁。
 gui.nc.config.radiation_scrubber_efficiency=净化仪配方效率
-gui.nc.config.radiation_scrubber_efficiency.comment=用这些物品净化，净化仪的效率乘数。顺序：硼砂粉，抗辐宁，缓效抗辐宁。
+gui.nc.config.radiation_scrubber_efficiency.comment=用这些物品净化，净化仪的效率乘数。顺序：硼砂粉，消辐宁，缓效消辐宁。
 gui.nc.config.radiation_geiger_block_redstone=盖革计数器方块比较器信号级别
 gui.nc.config.radiation_geiger_block_redstone.comment=盖革计数器方块使相邻的比较器产生满级红石信号强度的辐射等级（按 10 的幂计；即其常用对数）。
 
 gui.nc.config.radiation_shielding_default_recipes=辐射防护板默认合成
-gui.nc.config.radiation_shielding_default_recipes.comment=如果设定为 (true) ，那么所有的盔甲都可以与辐射防护板组装在一起。
+gui.nc.config.radiation_shielding_default_recipes.comment=如果设定为 (true)，那么所有的盔甲都可以与辐射防护板组装在一起。
 gui.nc.config.radiation_shielding_item_blacklist=辐射防护板黑名单
-gui.nc.config.radiation_shielding_item_blacklist.comment=默认情况下不能与辐射防护板组装在一起的盔甲列表。格式：'模组 ID:盔甲名称:元数据'。
+gui.nc.config.radiation_shielding_item_blacklist.comment=默认情况下不能与辐射防护板组装在一起的盔甲列表。格式：'模组ID:盔甲名称:元数据'。
 gui.nc.config.radiation_shielding_custom_stacks=辐射防护板白名单
-gui.nc.config.radiation_shielding_custom_stacks.comment=默认情况下可以与辐射防护板组装在一起的盔甲列表。一般情况下仅在默认的配方禁用时使用。格式：'模组 ID:盔甲名称:元数据'。
+gui.nc.config.radiation_shielding_custom_stacks.comment=默认情况下可以与辐射防护板组装在一起的盔甲列表。一般情况下仅在默认的配方禁用时使用。格式：'模组ID:盔甲名称:元数据'。
 gui.nc.config.radiation_shielding_default_levels=盔甲默认辐射抗性
-gui.nc.config.radiation_shielding_default_levels.comment=盔甲默认的辐射抗性值的列表。格式：'模组 ID:盔甲名称:元数据_抗性'。注意：这并不是添加该设定的唯一方法，如果你安装了 CrT，你可以通过修改 NBT“ncRadiationResistance”来实现对盔甲辐射抗性的修改。
+gui.nc.config.radiation_shielding_default_levels.comment=盔甲默认的辐射抗性值的列表。格式：'模组ID:盔甲名称:元数据_抗性'。注意：这并不是添加该设定的唯一方法，如果你安装了 CrT，你可以通过修改 NBT“ncRadiationResistance”来实现对盔甲辐射抗性的修改。
 
 gui.nc.config.radiation_hud_size=辐射 HUD 尺寸
 gui.nc.config.radiation_hud_size.comment=辐射信息在 HUD 上的尺寸。
@@ -3250,34 +3561,34 @@ gui.nc.config.radiation_hud_position.comment=辐射 HUD 自以屏幕中心为原
 gui.nc.config.radiation_hud_position_cartesian=辐射 HUD 笛卡尔位置
 gui.nc.config.radiation_hud_position_cartesian.comment=可选配置，如果不希望辐射 HUD 位于屏幕边缘或角落则可以启用，效果会覆盖以角度计算的配置。配置需要包含两个双精度浮点数 [x,y] 以表示辐射 HUD 自屏幕左上角计算靠右（x）和靠下（y）的程度。
 gui.nc.config.radiation_hud_text_outline=辐射 HUD 信息边框
-gui.nc.config.radiation_hud_text_outline.comment=如果设定为 (true) ，HUD 下部的信息将会拥有一个边框。
+gui.nc.config.radiation_hud_text_outline.comment=如果设定为 (true)，HUD 下部计数器的文本将会拥有黑色边框。
 
 gui.nc.config.radiation_require_counter=相关信息显示对计数器的需求
-gui.nc.config.radiation_require_counter.comment=如果设定为 (false) ，即使并未持有盖革计数器，辐射 HUD 也仍然会显示，并且计数器发出的声音也仍然能听到。
+gui.nc.config.radiation_require_counter.comment=如果设定为 (false)，即使并未持有盖革计数器，辐射 HUD 也仍然会显示，并且计数器发出的声音也仍然能听到。
 gui.nc.config.radiation_chunk_boundaries=计数器/净化仪区块边界
-gui.nc.config.radiation_chunk_boundaries.comment=如果设定为 (true) ，手持或看向盖革计数器方块或辐射净化仪时会显示其所在区块的边界。
+gui.nc.config.radiation_chunk_boundaries.comment=如果设定为 (true)，手持或看向盖革计数器方块或辐射净化仪时会显示其所在区块的边界。
 gui.nc.config.radiation_unit_prefixes=辐射单位前缀
-gui.nc.config.radiation_unit_prefixes.comment=如果设定为正整数，到这个数的辐射等级不会包含单位前缀。
+gui.nc.config.radiation_unit_prefixes.comment=如果设定为正整数，辐射等级不会包含单位前缀，并且按指定有效位数显示。
 
 gui.nc.config.radiation_badge_durability=辐射徽章耐久
 gui.nc.config.radiation_badge_durability.comment=在损坏前一个辐射徽章能受到的辐射量。
 gui.nc.config.radiation_badge_info_rate=辐射徽章信息显示间隔
-gui.nc.config.radiation_badge_info_rate.comment=辐射徽章两次警示玩家之间受到的辐射量。
+gui.nc.config.radiation_badge_info_rate.comment=辐射徽章两次警示玩家之间受到的辐射量，以耐久度的比例设置。
 
 gui.nc.config.radiation_tile_entities=方块实体辐射
-gui.nc.config.radiation_tile_entities.comment=如果设定为 (true) ，方块实体可以辐射所在的区块。
+gui.nc.config.radiation_tile_entities.comment=如果设定为 (true)，方块实体可以辐射所在的区块。
 gui.nc.config.radiation_hardcore_stacks=硬核辐射
-gui.nc.config.radiation_hardcore_stacks.comment=如果设定为 (true) ，玩家物品栏中的物品堆产生辐射时，除了辐射玩家以外也会一并辐射玩家所在的区块。实体物品栏中的物品堆亦同。
+gui.nc.config.radiation_hardcore_stacks.comment=如果设定为 (true)，玩家物品栏中的物品堆产生辐射时，除了辐射玩家以外也会一并辐射玩家所在的区块。实体物品栏中的物品堆亦同。
 gui.nc.config.radiation_hardcore_containers=硬核容器
 gui.nc.config.radiation_hardcore_containers.comment=容器中的物品产生辐射时，会以此项乘以自身辐射率的辐射率辐射方块实体所在的区块。
 gui.nc.config.radiation_dropped_items=掉落物辐射
 gui.nc.config.radiation_dropped_items.comment=掉落物产生辐射时，会辐射其所在的区块。
 gui.nc.config.radiation_death_persist=辐射死亡保留
-gui.nc.config.radiation_death_persist.comment=如果设定为 (true) ，玩家死亡后自身的一定辐射不会消除。
+gui.nc.config.radiation_death_persist.comment=如果设定为 (true)，玩家死亡后自身的一定辐射不会消除。
 gui.nc.config.radiation_death_persist_fraction=辐射死亡保留比例
 gui.nc.config.radiation_death_persist_fraction.comment=辐射死亡保留设定为 (true) 时玩家辐射保留的比例。
 gui.nc.config.radiation_death_immunity_time=死亡免疫
-gui.nc.config.radiation_death_immunity_time.comment=死亡后对辐射免疫的时间（单位：秒）。
+gui.nc.config.radiation_death_immunity_time.comment=死于辐射后对辐射免疫的时间（单位：秒）。
 
 gui.nc.config.radiation_player_debuff_lists=玩家辐射效果
 gui.nc.config.radiation_player_debuff_lists.comment=对于玩家，不同辐射等级下会获得的效果列表。格式：'辐射百分等级_效果,效果,……,效果'，其中每个 '效果' 实际上是一个药水效果 '药水名称@等级' 或者属性修饰 '属性名称@修饰值@运算模式'。
@@ -3286,14 +3597,14 @@ gui.nc.config.radiation_passive_debuff_lists.comment=对于被动生物，不同
 gui.nc.config.radiation_mob_buff_lists=生物辐射效果
 gui.nc.config.radiation_mob_buff_lists.comment=对于生物，不同辐射等级下会获得的效果列表。格式：'辐射百分等级_效果,效果,……,效果'，其中每个 '效果' 实际上是一个药水效果 '药水名称@等级' 或者属性修饰 '属性名称@修饰值@运算模式'。
 gui.nc.config.radiation_player_rads_fatal=玩家最大辐射致命
-gui.nc.config.radiation_player_rads_fatal.comment=如果设定为 (true) ，玩家达到自身辐射值上限时将死亡。
+gui.nc.config.radiation_player_rads_fatal.comment=如果设定为 (true)，玩家达到自身辐射值上限时将死亡。
 gui.nc.config.radiation_passive_rads_fatal=被动生物最大辐射致命
-gui.nc.config.radiation_passive_rads_fatal.comment=如果设定为 (true) ，被动生物达到自身辐射值上限时将死亡。
+gui.nc.config.radiation_passive_rads_fatal.comment=如果设定为 (true)，被动生物达到自身辐射值上限时将死亡。
 gui.nc.config.radiation_mob_rads_fatal=生物最大辐射致命
-gui.nc.config.radiation_mob_rads_fatal.comment=如果设定为 (true) ，生物达到自身辐射值上限时将死亡。
+gui.nc.config.radiation_mob_rads_fatal.comment=如果设定为 (true)，生物达到自身辐射值上限时将死亡。
 
 gui.nc.config.radiation_horse_armor=马铠
-gui.nc.config.radiation_horse_armor.comment=如果设定为 (true) ，那么马铠也可以组装辐射防护板。
+gui.nc.config.radiation_horse_armor.comment=如果设定为 (true)，那么马铠也可以组装辐射防护板。
 
 gui.nc.config.category.registration=注册配置
 gui.nc.config.category.registration.tooltip=配置对内容的添加。
@@ -3315,11 +3626,11 @@ gui.nc.config.register_armor.comment=添加盔甲到游戏中吗？顺序：硼�
 gui.nc.config.register_conarm_armor=注册[ConArm]匠魂盔甲材料
 gui.nc.config.register_conarm_armor.comment=下列材料会注册为[ConArm]匠魂盔甲的材料吗？顺序：硼，高强合金，硬碳，氮化硼，钍，铀，镁，巧克力。
 gui.nc.config.register_entity=注册实体生成
-gui.nc.config.register_entity.comment=下列实体会生成吗？顺序：狂尸鬼。
+gui.nc.config.register_entity.comment=下列实体会生成吗？顺序：狂尸鬼，发光尸鬼。
 gui.nc.config.register_fluid_blocks=注册可放置的流体
-gui.nc.config.register_fluid_blocks.comment=添加可放置的流体吗？请在方块 ID 不多时尽可能设定为 (false) 。
+gui.nc.config.register_fluid_blocks.comment=添加可放置的流体吗？请在方块 ID 不多时尽可能设定为 (false)。
 gui.nc.config.register_cofh_fluids=注册 CoFH 相关流体
-gui.nc.config.register_cofh_fluids.comment=添加[TF]热力基础中的个别流体吗？建议在没有安装任何有关 CoFH 的模组时设定为 (true) 。
+gui.nc.config.register_cofh_fluids.comment=添加[TF]热力基础中的个别流体吗？建议在没有安装任何有关 CoFH 的模组时设定为 (true)。
 gui.nc.config.register_tic_recipes=注册[TiC]匠魂配方
 gui.nc.config.register_tic_recipes.comment=额外注册一些[TiC]匠魂的配方吗？主要补充来自冶炼炉的配方。
 gui.nc.config.register_projecte_emc=注册基础 EMC 值
@@ -3341,54 +3652,62 @@ gui.nc.config.dungeon_loot.comment=核电工艺的物品会生成在箱子中吗
 gui.nc.config.corium_solidification=堆芯熔融物凝固维度列表
 gui.nc.config.corium_solidification.comment=堆芯熔融物凝固维度的 ID 白名单/黑名单。
 gui.nc.config.corium_solidification_list_type=堆芯熔融物凝固维度列表白名单/黑名单
-gui.nc.config.corium_solidification_list_type.comment=这个维度列表是一个白名单 (false) 还是一个黑名单 (true) ？
+gui.nc.config.corium_solidification_list_type.comment=这个维度列表是一个白名单 (false) 还是一个黑名单 (true)？
 gui.nc.config.ore_dict_raw_material_recipes=启用材料矿词配方
-gui.nc.config.ore_dict_raw_material_recipes.comment=矿词输入是否会用于“锭 <-> 块”在工作台内的转换和“粉 -> 锭”在熔炉内的配方？如果设定为 (false) ，将会采用核电工艺的配方。
+gui.nc.config.ore_dict_raw_material_recipes.comment=“锭 <-> 块”在工作台内的转换、“粉 -> 锭”在熔炉内的配方，材料是否由矿词提供？如果设定为 (false)，将会采用核电工艺的物品作为配方。
 gui.nc.config.ore_dict_priority_bool=启用输出矿词模组优先
-gui.nc.config.ore_dict_priority_bool.comment=会用下方的模组列表来控制输出优先级吗？如果设定为 (false) ，将会输出同矿词默认的物品。
+gui.nc.config.ore_dict_priority_bool.comment=会用下方的模组列表来控制输出优先级吗？如果设定为 (false)，将会输出同矿词默认的物品。
 gui.nc.config.ore_dict_priority=矿词模组优先
 gui.nc.config.ore_dict_priority.comment=决定输出的优先级：靠前的模组优先级更高。用于配置矿词相同模组不同时的输出。如果没有找到合适的模组，将会输出同矿词默认的物品。
 gui.nc.config.hwyla_enabled=启用 HWYLA 集成
-gui.nc.config.hwyla_enabled.comment=如果设定为 (true) ，核电工艺对 HWYLA 的集成就会在界面中显示更多信息。
+gui.nc.config.hwyla_enabled.comment=如果设定为 (true)，核电工艺对 HWYLA 的集成就会在界面中显示更多信息。
 
-gui.nc.computer.method_not_found=“这个方法不在我手头的星图里……”“找不着方法了啊，你这……没事的……没事的。来 GitHub 库，清空思绪，寻得你找不到的方法，我们一定。”
+gui.nc.computer.method_not_found=“这个方法不在我手头的星图里……”“找不着方法了啊，你这……没事的……没事的。来 GitHub 库，清空思绪，我们一定，能找到，你找不到的方法。”
 gui.nc.computer.invalid_method_number=无效方法值
 gui.nc.computer.number_of_arguments_error=已使用参数共 %s 个，预计 %s 个
-gui.nc.computer.invalid_argument_error=无效参数共 %s 个，预计 %s 个
-gui.nc.computer.integer_too_small_error=参数数量 %s 过小，预计需要至少 %s 个
-gui.nc.computer.integer_too_large_error=参数数量 %s 过大，预计需要最多 %s 个
+gui.nc.computer.invalid_argument_error=参数 %s 无效，预期为 %s
+gui.nc.computer.integer_too_small_error=参数 %s 过小，预期至少为 %s
+gui.nc.computer.integer_too_large_error=参数 %s 过大，预期最多为 %s
 
 # Localization for ZeroCore multiblock API
 zerocore.api.nc.multiblock.validation.success=多方块结构有效
 zerocore.api.nc.multiblock.validation.too_few_parts=多方块结构过小
 zerocore.api.nc.multiblock.validation.machine_too_large=多方块结构过大，它在 %2$s 轴最长 %1$d 个方块
 zerocore.api.nc.multiblock.validation.machine_too_small=多方块结构过小，它在 %2$s 轴最短 %1$d 个方块
-zerocore.api.nc.multiblock.validation.invalid_axial_symmetry=位于 [%1$d, %2$d, %3$d] 的方块破坏了多方块内部 %4$s 轴的均等性
-zerocore.api.nc.multiblock.validation.invalid_planar_symmetry=位于 [%1$d, %2$d, %3$d] 的方块破坏了多方块内部 %4$s 平面的均等性
+zerocore.api.nc.multiblock.validation.invalid_axial_symmetry=位于 [%1$d, %2$d, %3$d] 的方块破坏了多方块内部 %4$s 的轴对称性
+zerocore.api.nc.multiblock.validation.invalid_planar_symmetry=位于 [%1$d, %2$d, %3$d] 的方块破坏了多方块内部 %4$s 的面对称性
 zerocore.api.nc.multiblock.validation.invalid_part=位于 [%1$d, %2$d, %3$d] 的部分与这个机器不兼容
 zerocore.api.nc.multiblock.validation.invalid_part_disconnected=位于 [%1$d, %2$d, %3$d] 的方块并未连接到多方块结构
 zerocore.api.nc.multiblock.validation.invalid_part_for_frame=位于 [%1$d, %2$d, %3$d] 的方块不能作为机器的框架
 zerocore.api.nc.multiblock.validation.invalid_part_for_bottom=位于 [%1$d, %2$d, %3$d] 的方块不能作为机器底面的一部分
 zerocore.api.nc.multiblock.validation.invalid_part_for_top=位于 [%1$d, %2$d, %3$d] 的方块不能作为机器顶层的一部分
-zerocore.api.nc.multiblock.validation.invalid_part_for_sides=位于 [%1$d, %2$d, %3$d] 的方块不能作为机器边缘的一部分
+zerocore.api.nc.multiblock.validation.invalid_part_for_sides=位于 [%1$d, %2$d, %3$d] 的方块不能作为机器侧面的一部分
 zerocore.api.nc.multiblock.validation.invalid_part_for_interior=位于 [%1$d, %2$d, %3$d] 的方块不能作为机器内部的一部分
-zerocore.api.nc.multiblock.validation.invalid_logic=“这个多方块结构不在我手头的星图里……”“没有逻辑核心啊，你这……没事的……没事的。来 GitHub 库，清空思绪，寻得你找不到的多方块，我们一定。”
+zerocore.api.nc.multiblock.validation.invalid_logic=“这个多方块结构不在我手头的星图里……”“没有逻辑核心啊，你这……没事的……没事的。来 GitHub 库，清空思绪，我们一定，能找到，你找不到的多方块结构。”
 
 nuclearcraft.multiblock_validation.invalid_block=位于 [%1$d, %2$d, %3$d] 的方块%4$s无效
 nuclearcraft.multiblock_validation.no_controller=完成多方块结构必须要有一个控制器
 nuclearcraft.multiblock_validation.too_many_controllers=完成多方块结构必须要有且仅有一个控制器
 
-nuclearcraft.multiblock_validation.electrolyzer.invalid_cathode_terminal=阳极端子必须分别位于电解池顶层和底层并且正对
-nuclearcraft.multiblock_validation.electrolyzer.invalid_anode_terminal=阴极端子必须分别位于电解池顶层和底层并且正对
-nuclearcraft.multiblock_validation.electrolyzer.invalid_cathode_recipe=相对的阳极端子必须由有效的阳极方块连接
-nuclearcraft.multiblock_validation.electrolyzer.invalid_anode_recipe=相对的阴极端子必须由有效的阳极方块连接
-nuclearcraft.multiblock_validation.electrolyzer.short_circuit=阳极和阴极必须设在由不同的由隔膜分开的区域
+nuclearcraft.multiblock_validation.sorption.missing_input=至少要有一个§9输入§r模式的%s —— 使用§n多功能工具§r右击调整设置
+nuclearcraft.multiblock_validation.sorption.missing_output=至少要有一个§6输出§r模式的%s —— 使用§n多功能工具§r右击调整设置
+nuclearcraft.multiblock_validation.sorption.missing_both=至少要有一个§9输入§r模式的%1$s和一个§6输出§r模式的%1$s —— 使用§n多功能工具§r右击调整设置
 
-nuclearcraft.multiblock_validation.distiller.invalid_sieve_recipe=筛盘上方必须有有效的筛网组件方块
-nuclearcraft.multiblock_validation.distiller.invalid_reflux_unit=回流器必须设在蒸馏器顶层
+nuclearcraft.multiblock_validation.machine.invalid_reservoir_port=不能有贮液端口
+
+nuclearcraft.multiblock_validation.electrolyzer.invalid_cathode_terminal=阴极端子必须分别位于电解池顶层和底层并且正对
+nuclearcraft.multiblock_validation.electrolyzer.invalid_anode_terminal=阳极端子必须分别位于电解池顶层和底层并且正对
+nuclearcraft.multiblock_validation.electrolyzer.invalid_cathode_recipe=相对的阴极端子必须由有效的阴极方块连接
+nuclearcraft.multiblock_validation.electrolyzer.invalid_anode_recipe=相对的阳极端子必须由有效的阴极方块连接
+nuclearcraft.multiblock_validation.electrolyzer.short_circuit=阴极和阳极必须设在由隔膜分开的不同区域
+
+nuclearcraft.multiblock_validation.distiller.invalid_sieve_recipe=筛板上方必须有有效的筛网组件方块
+nuclearcraft.multiblock_validation.distiller.invalid_reflux_unit=回流装置必须设在蒸馏器顶层
 nuclearcraft.multiblock_validation.distiller.invalid_reboiling_unit=重沸装置必须设在蒸馏器底层
 nuclearcraft.multiblock_validation.distiller.invalid_liquid_distributor=布液器必须设在蒸馏器顶层
 
+nuclearcraft.multiblock_validation.fission_reactor.prohibit_chambers=这不是球床反应堆——这里不应当有燃料室
+nuclearcraft.multiblock_validation.fission_reactor.prohibit_coolers=这不是球床反应堆——这里不应该有冷却器
 nuclearcraft.multiblock_validation.fission_reactor.prohibit_cells=这不是固态燃料反应堆——这里不应当有单元
 nuclearcraft.multiblock_validation.fission_reactor.prohibit_sinks=这不是固态燃料反应堆——这里不应当有散热器
 nuclearcraft.multiblock_validation.fission_reactor.prohibit_vessels=这不是熔盐反应堆——这里不应当有容器
@@ -3405,15 +3724,14 @@ nuclearcraft.multiblock_validation.condenser.dangling_tube=管道连接不能悬
 nuclearcraft.multiblock_validation.condenser.invalid_network=管程网络必须含有输入口和输出口至少各一个
 nuclearcraft.multiblock_validation.condenser.blocked_shell=壳程内部必须连接完整
 
-
 nuclearcraft.multiblock_validation.turbine.need_bearings=需要两组相对的转子轴承
-nuclearcraft.multiblock_validation.turbine.bearings_side_square=转子轴承所在的墙壁必须是矩形的
+nuclearcraft.multiblock_validation.turbine.bearings_side_square=转子轴承所在的墙壁必须是正方形的
 nuclearcraft.multiblock_validation.turbine.valve_wrong_wall=输入口和输出口必须相对且位于转子轴承所在的墙壁上
 nuclearcraft.multiblock_validation.turbine.bearings_center_and_square=转子轴承组必须是正方形的并且位于相对的两面墙的正中央
 nuclearcraft.multiblock_validation.turbine.shaft_center=转子轴必须完全连接到转子轴承
-nuclearcraft.multiblock_validation.turbine.space_between_blades=转子叶片和定子以外的部分必须空着
-nuclearcraft.multiblock_validation.turbine.different_type_blades=每个转子轴上四个面所对应的转子叶片和定子必须完全相同
-nuclearcraft.multiblock_validation.turbine.missing_blades=每个转子轴上四个面所对应的转子叶片和定子必须完全搭建到墙壁
+nuclearcraft.multiblock_validation.turbine.space_between_blades=各组转子叶片和定子之外的空间必须空着
+nuclearcraft.multiblock_validation.turbine.different_type_blades=每个转子轴上四个面所对应的转子叶片或定子必须完全相同
+nuclearcraft.multiblock_validation.turbine.missing_blades=每个转子轴上四个面所对应的转子叶片或定子必须完全搭建到墙壁
 
 nuclearcraft.multiblock_validation.quantum_computer.server_disabled=服务端配置文件允许时，量子计算机才能正常工作
 nuclearcraft.multiblock_validation.quantum_computer.too_many_qubits=现在有 %s 个量子位连接到了这个量子计算机上——最多只能有 %s 个
@@ -3447,7 +3765,7 @@ nc.block.port_mode.output=输出
 
 nc.block.port_mode.item_input=物品输入
 nc.block.port_mode.fluid_input=流体输入
-nc.block.port_mode.item_output=物体输出
+nc.block.port_mode.item_output=物品输出
 nc.block.port_mode.fluid_output=流体输出
 
 nc.block.exchanger_tube_fluid_side.closed=关闭
@@ -3475,7 +3793,7 @@ nuclearcraft.container.chemical_reactor=化学反应器
 nuclearcraft.container.salt_mixer=流体混合器
 nuclearcraft.container.crystallizer=结晶器
 nuclearcraft.container.enricher=溶解器
-nuclearcraft.container.extractor=流体提取器
+nuclearcraft.container.extractor=流体提取机
 nuclearcraft.container.centrifuge=离心机
 nuclearcraft.container.rock_crusher=岩石粉碎机
 nuclearcraft.container.electric_furnace=电熔炉
@@ -3512,6 +3830,11 @@ gui.nc.container.infiltrator_controller.infiltrator=渗透器
 gui.nc.container.infiltrator_controller.pressure_chamber_efficiency=高压室效率：
 gui.nc.container.infiltrator_controller.pressure_fluid_efficiency=流体效率：
 
+gui.nc.container.decay_pool_controller.decay_pool=衰变池
+gui.nc.container.decay_pool_controller.containers=贮存器数量：
+gui.nc.container.decay_pool_controller.heating_rate=加热速率：
+gui.nc.container.decay_pool_controller.total_decay_rate=总衰变速率：
+
 gui.nc.container.no_cluster=无集群！
 
 gui.nc.container.fission_controller.clusters=集群数量：
@@ -3531,10 +3854,13 @@ gui.nc.container.fission_component.heat_stored=集群热量等级：
 
 gui.nc.container.fission_irradiator.irradiator=裂变辐照器
 
-gui.nc.container.solid_fission_controller.reactor=裂变燃料反应堆
+gui.nc.container.pebble_fission_controller.reactor=球床反应堆
+gui.nc.container.pebble_fission_controller.heating_speed_multiplier=平均加热速度：
+
+gui.nc.container.solid_fission_controller.reactor=固态燃料反应堆
 gui.nc.container.solid_fission_controller.output_rate=产出速率：
 
-gui.nc.container.solid_fission_cell.cell=裂变燃料单元：
+gui.nc.container.solid_fission_cell.cell=裂变燃料单元
 
 gui.nc.container.salt_fission_controller.reactor=熔盐反应堆
 gui.nc.container.salt_fission_controller.heating_speed_multiplier=平均加热速率：
@@ -3589,8 +3915,8 @@ gui.nc.container.power_gen=产能：
 gui.nc.container.speed_multiplier=速度提升乘数：
 gui.nc.container.power_multiplier=能量消耗乘数：
 gui.nc.container.no_energy=无需能量供应！
-gui.nc.container.shift_clear_tank=按住 Shift 单击以清空
-gui.nc.container.shift_clear_filter=按住 Shift 单击以清空
+gui.nc.container.shift_clear_tank=按住 Shift 单击以清空流体格
+gui.nc.container.shift_clear_filter=按住 Shift 单击以清空筛选器
 gui.nc.container.change_tanks_mode=阻止输入溢出
 gui.nc.container.void_leftover_fluid=清空遗留流体
 gui.nc.container.void_outputs=清空输出溢出
@@ -3598,14 +3924,14 @@ gui.nc.container.comparator_mode=效率/热量比较器
 
 gui.nc.container.machine_side_config=各面配置
 gui.nc.container.redstone_control=红石控制
-gui.nc.container.input_item_config=输入格配置
-gui.nc.container.input_tank_config=输入液体配置
-gui.nc.container.output_item_config=输出格配置
-gui.nc.container.output_tank_config=输出液体配置
+gui.nc.container.input_item_config=输入物品格配置
+gui.nc.container.input_tank_config=输入流体格配置
+gui.nc.container.output_item_config=输出物品格配置
+gui.nc.container.output_tank_config=输出流体格配置
 gui.nc.container.upgrade_config=升级格配置
 
 gui.nc.container.slot_setting_config=物品格配置：
-gui.nc.container.tank_setting_config=液体格配置：
+gui.nc.container.tank_setting_config=流体格配置：
 gui.nc.container.default_setting_config=默认
 gui.nc.container.void_excess_setting_config=清空溢出
 gui.nc.container.void_setting_config=清空全部
@@ -3626,33 +3952,36 @@ gui.nc.container.non_config=无
 info.nuclearcraft.item_energy.energy_stored=储能：
 info.nuclearcraft.item_energy.power_tier=EU 能量等级：
 
-gui.nc.container.shift_clear_multiblock=按住 Shift 单击以 彻底 清除所有材料
+gui.nc.container.shift_clear_multiblock=按住 Shift 单击以【彻底】清除所有部件中的物品和流体
 
 nuclearcraft.collector.jei_name=收集器
 nuclearcraft.machine_diaphragm.jei_name=隔膜
 nuclearcraft.machine_sieve_assembly.jei_name=筛网组件
 nuclearcraft.multiblock_electrolyzer.jei_name=多方块电解池
-nuclearcraft.electrolyzer_cathode.jei_name=电解池阳极
-nuclearcraft.electrolyzer_anode.jei_name=电解池阴极
+nuclearcraft.electrolyzer_cathode.jei_name=电解池阴极
+nuclearcraft.electrolyzer_anode.jei_name=电解池阳极
 nuclearcraft.multiblock_distiller.jei_name=多方块蒸馏器
 nuclearcraft.multiblock_infiltrator.jei_name=多方块渗透器
 nuclearcraft.infiltrator_pressure_fluid.jei_name=渗透器加压流体
+nuclearcraft.multiblock_decay_pool.jei_name=多方块衰变池
+nuclearcraft.decay_pool_heat_source.jei_name=衰变池热源
 nuclearcraft.fission_moderator.jei_name=裂变减速剂
 nuclearcraft.fission_reflector.jei_name=裂变反射器
 nuclearcraft.fission_irradiator.jei_name=裂变辐照器
 nuclearcraft.pebble_fission.jei_name=球床裂变
+nuclearcraft.gas_cooler.jei_name=球床冷却
 nuclearcraft.solid_fission.jei_name=固态燃料裂变
 nuclearcraft.fission_heating.jei_name=裂变出入口加热
 nuclearcraft.salt_fission.jei_name=熔盐裂变
-nuclearcraft.fission_emergency_cooling.jei_name=裂变应急冷却
 nuclearcraft.coolant_heater.jei_name=熔盐冷却
+nuclearcraft.fission_emergency_cooling.jei_name=裂变应急冷却
 nuclearcraft.heat_exchanger.jei_name=热交换器
 nuclearcraft.condenser.jei_name=冷凝器
 nuclearcraft.condenser_dissipation_fluid.jei_name=冷凝器耗散流体
 nuclearcraft.turbine.jei_name=涡轮机
 
 advancement.nuclearcraft.root.name=核电工艺
-advancement.nuclearcraft.root.desc=核子物理系，我的世界风
+advancement.nuclearcraft.root.desc=核子物理，我的世界
 
 advancement.nuclearcraft.manufactory.name=工业化进程
 advancement.nuclearcraft.manufactory.desc=制作一个小制造机
@@ -3663,13 +3992,13 @@ advancement.nuclearcraft.separator.desc=制作一个分离器
 advancement.nuclearcraft.voltaic_pile_basic.name=电力大街
 advancement.nuclearcraft.voltaic_pile_basic.desc=制作一个基础伏打电堆
 
-advancement.nuclearcraft.electrolyzer.name=Gift of Fizzacles
+advancement.nuclearcraft.electrolyzer.name=晴天霹雳
 advancement.nuclearcraft.electrolyzer.desc=制作一个电解机
 
-advancement.nuclearcraft.decay_generator.name=一等能量
+advancement.nuclearcraft.decay_generator.name=阿尔法能量
 advancement.nuclearcraft.decay_generator.desc=制作一个衰变产能器
 
-advancement.nuclearcraft.bin.name=Mr. Dilkington
+advancement.nuclearcraft.bin.name=一封错字连篇的推销信
 advancement.nuclearcraft.bin.desc=制作一个通用垃圾桶
 
 advancement.nuclearcraft.portable_ender_chest.name=欢乐满人间
@@ -3678,25 +4007,22 @@ advancement.nuclearcraft.portable_ender_chest.desc=制作一个便携末影箱
 advancement.nuclearcraft.speed_upgrade.name=工作超频
 advancement.nuclearcraft.speed_upgrade.desc=制作一个速度升级
 
-advancement.nuclearcraft.energy_upgrade.name=多项抑合
+advancement.nuclearcraft.energy_upgrade.name=多项式省电
 advancement.nuclearcraft.energy_upgrade.desc=制作一个能量升级
 
-advancement.nuclearcraft.machine_interface.name=三维延展
+advancement.nuclearcraft.machine_interface.name=三维延伸
 advancement.nuclearcraft.machine_interface.desc=制作一个机器控制界面
 
-advancement.nuclearcraft.alloy_furnace.name=真能熔
-# pun or meme
+advancement.nuclearcraft.alloy_furnace.name=胡闹熔炼
 advancement.nuclearcraft.alloy_furnace.desc=制作一个合金炉
 
-advancement.nuclearcraft.fuel_reprocessor.name=收拾残局
-# pun or meme
+advancement.nuclearcraft.fuel_reprocessor.name=收拾残锔
 advancement.nuclearcraft.fuel_reprocessor.desc=制作一个燃料再处理机
 
 advancement.nuclearcraft.decay_hastener.name=极限辐射
 advancement.nuclearcraft.decay_hastener.desc=制作一个衰变加速器
 
-advancement.nuclearcraft.lithium_ion_battery_basic.name=埃隆的脚印
-# pun or meme
+advancement.nuclearcraft.lithium_ion_battery_basic.name=追随埃隆的脚步
 advancement.nuclearcraft.lithium_ion_battery_basic.desc=制作一个基础锂离子电池块
 
 advancement.nuclearcraft.assembler.name=流水线
@@ -3708,19 +4034,19 @@ advancement.nuclearcraft.solar_panel_basic.desc=制作一个基础太阳能电�
 advancement.nuclearcraft.rtg_uranium.name=温暖绿光
 advancement.nuclearcraft.rtg_uranium.desc=制作一个铀放射性热电发电机
 
-advancement.nuclearcraft.infuser.name=把它注进去
+advancement.nuclearcraft.infuser.name=大肚能容
 advancement.nuclearcraft.infuser.desc=制作一个流体注入器
 
 advancement.nuclearcraft.melter.name=热辣
 advancement.nuclearcraft.melter.desc=制作一个熔化机
 
-advancement.nuclearcraft.chemical_reactor.name=完整波利亚科夫产线
+advancement.nuclearcraft.chemical_reactor.name=波利亚科夫的完整产线
 advancement.nuclearcraft.chemical_reactor.desc=制作一个化学反应器
 
-advancement.nuclearcraft.supercooler.name=霍斯星球机器
+advancement.nuclearcraft.supercooler.name=霍斯星的机器
 advancement.nuclearcraft.supercooler.desc=制作一个超冷却机
 
-advancement.nuclearcraft.extractor.name=挤压海绵
+advancement.nuclearcraft.extractor.name=挤挤海绵
 advancement.nuclearcraft.extractor.desc=制作一个流体提取机
 
 advancement.nuclearcraft.enricher.name=化工酿造
@@ -3729,16 +4055,16 @@ advancement.nuclearcraft.enricher.desc=制作一个溶解器
 advancement.nuclearcraft.nuclear_furnace.name=厨房噩梦
 advancement.nuclearcraft.nuclear_furnace.desc=制作一个核熔炉
 
-advancement.nuclearcraft.neptunium.name=甜蜜“镎”普顿
+advancement.nuclearcraft.neptunium.name=天镎！
 advancement.nuclearcraft.neptunium.desc=得到镎
 
-advancement.nuclearcraft.rtg_plutonium.name=恶魔之核
+advancement.nuclearcraft.rtg_plutonium.name=恶魔核心
 advancement.nuclearcraft.rtg_plutonium.desc=制作一个钚放射性热电发电机
 
 advancement.nuclearcraft.ingot_former.name=陶瓷模子
 advancement.nuclearcraft.ingot_former.desc=制作一个冷却器
 
-advancement.nuclearcraft.salt_mixer.name=混合并叠合
+advancement.nuclearcraft.salt_mixer.name=水乳交融
 advancement.nuclearcraft.salt_mixer.desc=制作一个流体混合器
 
 advancement.nuclearcraft.crystallizer.name=绝命毒师
@@ -3750,104 +4076,107 @@ advancement.nuclearcraft.centrifuge.desc=制作一个离心机
 advancement.nuclearcraft.rock_crusher.name=滚石
 advancement.nuclearcraft.rock_crusher.desc=制作一个岩石粉碎机
 
-advancement.nuclearcraft.electric_furnace.name=电磁归纳法
-# pun or meme
+advancement.nuclearcraft.electric_furnace.name=磁炉下电
 advancement.nuclearcraft.electric_furnace.desc=制作一个电熔炉
 
 advancement.nuclearcraft.plutonium.name=临界
 advancement.nuclearcraft.plutonium.desc=得到钚
 
-advancement.nuclearcraft.rtg_americium.name=辐饰
+advancement.nuclearcraft.rtg_americium.name=镅条旗永不落
 advancement.nuclearcraft.rtg_americium.desc=制作一个镅放射性热电发电机
 
-advancement.nuclearcraft.pressurizer.name=得知真相之恐怖
-# pun or meme
+advancement.nuclearcraft.pressurizer.name=知晓世事之恐惧
 advancement.nuclearcraft.pressurizer.desc=制作一个压缩机
 
 advancement.nuclearcraft.americium.name=我们信仰物理
-# pun or meme
 advancement.nuclearcraft.americium.desc=得到镅
 
-advancement.nuclearcraft.rtg_californium.name=穷途末路
-# pun or meme
+advancement.nuclearcraft.rtg_californium.name=终点站
 advancement.nuclearcraft.rtg_californium.desc=制作一个锎放射性热电发电机
 
-advancement.nuclearcraft.curium.name=好奇的“锔”里
+advancement.nuclearcraft.curium.name=好奇的“锔”里夫人
 advancement.nuclearcraft.curium.desc=得到锔
 
-advancement.nuclearcraft.berkelium.name=阿拉米达货
+advancement.nuclearcraft.berkelium.name=阿拉米达生产
 advancement.nuclearcraft.berkelium.desc=得到锫
 
 advancement.nuclearcraft.californium.name=加州梦
 advancement.nuclearcraft.californium.desc=得到锎
 
+advancement.nuclearcraft.pebble_fission_controller.name=燃料款《当心，滚石》 [1/2]
+advancement.nuclearcraft.pebble_fission_controller.desc=制作一个球床裂变控制器
+
 advancement.nuclearcraft.solid_fission_controller.name=原子分裂 [1/2]
 advancement.nuclearcraft.solid_fission_controller.desc=制作一个固态燃料裂变控制器
 
-advancement.nuclearcraft.salt_fission_controller.name=下一代核电 [1/2]
+advancement.nuclearcraft.salt_fission_controller.name=下一代核能 [1/2]
 advancement.nuclearcraft.salt_fission_controller.desc=制作一个熔盐裂变控制器
 
-advancement.nuclearcraft.heat_exchanger_controller.name=热力连接 [1/2]
+advancement.nuclearcraft.heat_exchanger_controller.name=热接触 [1/2]
 advancement.nuclearcraft.heat_exchanger_controller.desc=制作一个热交换器控制器
 
-advancement.nuclearcraft.condenser_controller.name=路德维希潜热 [1/2]
+advancement.nuclearcraft.condenser_controller.name=潜热 [1/2]
 advancement.nuclearcraft.condenser_controller.desc=制作一个冷凝器控制器
 
-advancement.nuclearcraft.turbine_controller.name=敬爱的朗肯 [1/2]
+advancement.nuclearcraft.turbine_controller.name=礼赞朗肯 [1/2]
 advancement.nuclearcraft.turbine_controller.desc=制作一个涡轮机控制器
 
 advancement.nuclearcraft.electrolyzer_assembled.name=电极嘶嘶作响
-advancement.nuclearcraft.electrolyzer_assembled.desc=建造一个多方块电解池
+advancement.nuclearcraft.electrolyzer_assembled.desc=建造一台多方块电解池
 
-advancement.nuclearcraft.distiller_assembled.name=Gertcha Cowson
-# 
-advancement.nuclearcraft.distiller_assembled.desc=建造一个多方块蒸馏器
+advancement.nuclearcraft.distiller_assembled.name=可不要贪杯哟
+advancement.nuclearcraft.distiller_assembled.desc=建造一台多方块蒸馏器
 
-advancement.nuclearcraft.infiltrator_assembled.name=Hola Pablo (Paul 你好)
-advancement.nuclearcraft.infiltrator_assembled.desc=建造一个多方块渗透器
+advancement.nuclearcraft.infiltrator_assembled.name=Pablo，你好啊
+advancement.nuclearcraft.infiltrator_assembled.desc=建造一台多方块渗透器
+
+advancement.nuclearcraft.decay_pool_assembled.name=你考深水证了么？
+advancement.nuclearcraft.decay_pool_assembled.desc=建造一座多方块衰变池
+
+advancement.nuclearcraft.pebble_fission_reactor_assembled.name=燃料款《当心，滚石》 [2/2]
+advancement.nuclearcraft.pebble_fission_reactor_assembled.desc=建造一座球床裂变反应堆
 
 advancement.nuclearcraft.solid_fission_reactor_assembled.name=原子分裂 [2/2]
-advancement.nuclearcraft.solid_fission_reactor_assembled.desc=建造一个固态燃料裂变反应堆
+advancement.nuclearcraft.solid_fission_reactor_assembled.desc=建造一座固态燃料裂变反应堆
 
-advancement.nuclearcraft.salt_fission_reactor_assembled.name=下一代核电 [2/2]
-advancement.nuclearcraft.salt_fission_reactor_assembled.desc=建造一个熔盐裂变反应堆
+advancement.nuclearcraft.salt_fission_reactor_assembled.name=下一代核能 [2/2]
+advancement.nuclearcraft.salt_fission_reactor_assembled.desc=建造一座熔盐裂变反应堆
 
-advancement.nuclearcraft.heat_exchanger_assembled.name=热力连接 [2/2]
-advancement.nuclearcraft.heat_exchanger_assembled.desc=建造一个热交换器
+advancement.nuclearcraft.heat_exchanger_assembled.name=热接触 [2/2]
+advancement.nuclearcraft.heat_exchanger_assembled.desc=建造一台热交换器
 
-advancement.nuclearcraft.condenser_assembled.name=路德维希潜热 [2/2]
-advancement.nuclearcraft.condenser_assembled.desc=建造一个冷凝器
+advancement.nuclearcraft.condenser_assembled.name=潜热 [2/2]
+advancement.nuclearcraft.condenser_assembled.desc=建造一台冷凝器
 
-advancement.nuclearcraft.turbine_assembled.name=敬爱的朗肯 [2/2]
-advancement.nuclearcraft.turbine_assembled.desc=建造一个涡轮机
+advancement.nuclearcraft.turbine_assembled.name=礼赞朗肯 [2/2]
+advancement.nuclearcraft.turbine_assembled.desc=建造一台涡轮机
 
-advancement.nuclearcraft.geiger_counter.name=进入普里皮亚季前的准备
+advancement.nuclearcraft.geiger_counter.name=噼里啪啦，普里皮亚季
 advancement.nuclearcraft.geiger_counter.desc=制作一个盖革计数器
 
-advancement.nuclearcraft.radaway.name=摆脱辐射
-advancement.nuclearcraft.radaway.desc=做一些抗辐宁
+advancement.nuclearcraft.radaway.name=请辐射走开
+advancement.nuclearcraft.radaway.desc=做一些消辐宁
 
-advancement.nuclearcraft.rad_x.name=趋向免疫
-advancement.nuclearcraft.rad_x.desc=做一些降辐剂
+advancement.nuclearcraft.rad_x.name=迷你免疫
+advancement.nuclearcraft.rad_x.desc=做一些抗辐宁
 
-advancement.nuclearcraft.rad_shielding.name=Brave Sir Robin
-# pun or meme
+advancement.nuclearcraft.rad_shielding.name=罗宾爵士真是太勇敢了
 advancement.nuclearcraft.rad_shielding.desc=做一些重型辐射防护板
 
 advancement.nuclearcraft.radiation_scrubber.name=污染控制
 advancement.nuclearcraft.radiation_scrubber.desc=制作一个辐射净化仪
 
-advancement.nuclearcraft.marshmallow.name=Lansdell 的捭阖之术
+advancement.nuclearcraft.marshmallow.name=Lansdell 规程
 advancement.nuclearcraft.marshmallow.desc=制作一个棉花糖
 
-advancement.nuclearcraft.smore.name=快来到篝火边！
-advancement.nuclearcraft.smore.desc=制作一块棉花糖巧克力夹心饼干
+advancement.nuclearcraft.smore.name=我们围坐在篝火旁
+advancement.nuclearcraft.smore.desc=制作一块棉花糖巧克力夹心饼干锭
 
-advancement.nuclearcraft.moresmore.name=更多一些
-advancement.nuclearcraft.moresmore.desc=制作一块双层棉花糖巧克力夹心饼干
+advancement.nuclearcraft.moresmore.name=再来一层
+advancement.nuclearcraft.moresmore.desc=制作一块双层棉花糖巧克力夹心饼干锭
 
-advancement.nuclearcraft.foursmore.name=再多一些
-advancement.nuclearcraft.foursmore.desc=制作一块四层棉花糖巧克力夹心饼干
+advancement.nuclearcraft.foursmore.name=层出不穷
+advancement.nuclearcraft.foursmore.desc=制作一块四层棉花糖巧克力夹心饼干锭
 
 block.nc.electrolyzer_run=电解池：运行
 block.nc.distiller_run=蒸馏器：运行
@@ -3856,8 +4185,8 @@ block.nc.turbine_run=涡轮机：运行
 block.nc.fusion_run=聚变反应堆：运行
 
 player.nc.geiger_tick=盖革计数器：计数
-player.nc.radaway=抗辐宁：服用
-player.nc.rad_x=降辐剂：服用
+player.nc.radaway=消辐宁：服用
+player.nc.rad_x=抗辐宁：服用
 player.nc.chems_wear_off=辐射抗性效果结束
 player.nc.rad_poisoning=辐射中
 
@@ -3873,6 +4202,17 @@ music.nc.end_of_the_world=End of the World
 music.nc.money_for_nothing=Money For Nothing
 music.nc.hyperspace=Hyperspace
 
+music.nc.wasteland_ambience_1=辐射废土环境音效
+music.nc.wasteland_ambience_2=辐射废土环境音效
+music.nc.wasteland_ambience_3=辐射废土环境音效
+music.nc.wasteland_ambience_4=辐射废土环境音效
+music.nc.wasteland_ambience_5=辐射废土环境音效
+music.nc.wasteland_ambience_6=辐射废土环境音效
+music.nc.wasteland_ambience_7=辐射废土环境音效
+music.nc.wasteland_ambience_8=辐射废土环境音效
+music.nc.wasteland_ambience_9=辐射废土环境音效
+# 1~9
+
 material.boron.name=硼
 material.tough.name=高强合金
 material.hard_carbon.name=硬碳
@@ -3883,36 +4223,29 @@ material.magnesium.name=镁
 material.chocolate.name=巧克力
 
 modifier.moldable.name=可塑
-modifier.moldable.desc=§o瑞士莲。§r\n为你的工具增加额外的材料属性槽。
-# Lindt
+modifier.moldable.desc=§o巧克力大师。§r\n为你的工具增加额外的强化槽。
 modifier.uplifting.name=振奋
 modifier.uplifting.desc=§o今天我们奋战！§r\n在你使用你的工具时偶尔恢复生命值。
-# LotR Movies, not Megadeth
 modifier.withering.name=凋零
-modifier.withering.desc=§o死亡将我们变成“恶魔”。§r\n凋零目标。
-# Patti Lather's Book or Hannibal
+modifier.withering.desc=§o死亡将我们变成“恶魔”。§r\n攻击时凋零敌人。
 
 modifier.moldable_armor.name=可塑
-modifier.moldable_armor.desc=§o瑞士莲。§r\n为你的护甲增加额外的材料属性槽。
+modifier.moldable_armor.desc=§o巧克力大师。§r\n为你的护甲增加额外的强化槽。
 modifier.poisonous_armor.name=毒性
-modifier.poisonous_armor.desc=§o这么多人要杀，没多少时间了！§r\n令目标中毒。
-# Batman & Robin
+modifier.poisonous_armor.desc=§o这么多人要杀，没多少时间了！§r\n接触时令敌人中毒。
 modifier.uplifting_armor.name=振奋
 modifier.uplifting_armor.desc=§o我命令你们抗敌，西方的人类！§r\n在你受伤时偶尔恢复生命值。
-# 我命令你们坚持住，西方的人类！
-# LotR Movies
 modifier.withering_armor.name=凋零
-modifier.withering_armor.desc=§o不论还能活几年，或者几个小时……§r\n凋零目标。
-# Grim Fandango
+modifier.withering_armor.desc=§o不论还能活几年，或者几个小时……§r\n接触时凋零敌人。
 
-message.nuclearcraft.filter=设定筛选器：
+message.nuclearcraft.filter=筛选器设为：
 
 message.nuclearcraft.qubit_id=量子位 ID：
 
-message.nuclearcraft.rad_x_wore_off=你降辐剂的效果结束了……
-message.nuclearcraft.rad_warning=伴随着剧烈的头痛，一种金属恶臭在你嘴里蔓延……你正受到可怕的辐射！最好使用盖革计数器查看当前的辐射有多严重……
-message.nuclearcraft.radaway_cooling_down=你抗辐宁的效果剩余的冷却时间：
-message.nuclearcraft.rad_x_cooling_down=你降辐剂的效果剩余的冷却时间：
+message.nuclearcraft.rad_x_wore_off=你抗辐宁的效果结束了……
+message.nuclearcraft.rad_warning=伴随着剧烈的头痛，一种金属恶臭在你嘴里蔓延……你已经辐射中毒了！最好使用盖革计数器查看当前的辐射有多严重……
+message.nuclearcraft.radaway_cooling_down=你使用消辐宁的冷却时间：
+message.nuclearcraft.rad_x_cooling_down=你使用抗辐宁的冷却时间：
 message.nuclearcraft.scrubber_removal_rate=主动背景辐射消除速率：
 
 hud.nuclearcraft.rad_immune_for=免疫时间剩余：
@@ -3923,12 +4256,14 @@ commands.nuclearcraft.set_chunk_radius_radiation.usage=/nc_set_chunk_radius_radi
 commands.nuclearcraft.set_world_radiation.usage=/nc_set_world_radiation <辐射量>
 commands.nuclearcraft.set_player_radiation.usage=/nc_set_player_radiation <辐射量> [玩家]
 
-commands.nuclearcraft.reconstruct_script_addons.usage=/nc_reload_script_addons ["句法"]
+commands.nuclearcraft.generate_vault.usage=/nc_generate_vault
+
+commands.nuclearcraft.reconstruct_script_addons.usage=/nc_reconstruct_script_addons [syntax]
 commands.nuclearcraft.reconstruct_script_addons.success=重新构建脚本插件成功！
 commands.nuclearcraft.reconstruct_script_addons.fail=尝试重新构建脚本插件时出现了一个错误……
 
 message.nuclearcraft.radiation_config_info=服务端启用了关于辐射的设定！
-message.nuclearcraft.radiation_config_info_jei=服务端启用了关于辐射的设定！建议客户端一并启用，以查看与辐射相关的全部内容！
+message.nuclearcraft.radiation_config_info_jei=服务端启用了关于辐射的设定！建议客户端一并启用（并重启），以在 JEI 中查看与辐射相关的全部内容！
 
 death.attack.superfluid_freeze=%s 进入了玻色-爱因斯坦凝聚态
 death.attack.plasma_burn=%s 进入了等离子态
@@ -3940,7 +4275,7 @@ death.attack.hot_coolant_burn=%s 在热冷却剂中“冷却”了
 death.attack.acid_burn=%s 终于发现了自己身处强碱中
 death.attack.fluid_burn=%s 被煎了
 death.attack.hypothermia=%s 在超低温中冻死了
-death.attack.fission_burn=%s 在裂变反应堆中被烤了
+death.attack.fission_burn=%s 在裂变反应堆中油炸自己
 death.attack.fatal_rads=%s 受到了致命剂量的辐射
 
 # Guide Book
@@ -3993,8 +4328,9 @@ nc.sf.placement_rule.adjacent.ambiguity0last=同一条线||同几条线||同一�
 nc.sf.placement_rule.adjacent.ambiguity1prev=在同一||在同几
 
 nc.sf.reactor_casing0=%s反应堆外壳
-nc.sf.conductor0=%s反应堆连接器
+nc.sf.conductor0=%s反应堆导体
 
+nc.sf.chamber0=%s起效的燃料室
 nc.sf.cell0=%s起效的燃料单元
 nc.sf.vessel0=%s起效的燃料容器
 
@@ -4002,7 +4338,25 @@ nc.sf.moderator0=%s运行的减速剂
 nc.sf.reflector0=%s运行的反射器
 
 nc.sf.irradiator0=%s起效的中子辐照器
-nc.sf.shield0=%s有效的中子防护屏
+nc.sf.shield0=%s有效、开启的中子防护屏
+
+nc.sf.any_cooler0=%s任意种类的冷却器
+nc.sf.oxygen_cooler0=%s有效的氧冷却器
+nc.sf.hydrogen_cooler0=%s有效的氢冷却器
+nc.sf.helium_cooler0=%s有效的氦冷却器
+nc.sf.nitrogen_cooler0=%s有效的氮冷却器
+nc.sf.fluorine_cooler0=%s有效的氟冷却器
+nc.sf.methane_cooler0=%s有效的甲烷冷却器
+nc.sf.carbon_dioxide_cooler0=%s有效的二氧化碳冷却器
+nc.sf.carbon_monoxide_cooler0=%s有效的一氧化碳冷却器
+nc.sf.ethene_cooler0=%s有效的乙烯冷却器
+nc.sf.ethyne_cooler0=%s有效的乙炔冷却器
+nc.sf.fluoromethane_cooler0=%s有效的氟甲烷冷却器
+nc.sf.ammonia_cooler0=%s有效的氨冷却器
+nc.sf.diborane_cooler0=%s有效的乙硼烷冷却器
+nc.sf.sulfur_dioxide_cooler0=%s有效的二氧化硫冷却器
+nc.sf.sulfur_trioxide_cooler0=%s有效的三氧化硫冷却器
+nc.sf.sulfur_hexafluoride_cooler0=%s有效的六氟化硫冷却器
 
 nc.sf.any_sink0=%s任意种类的散热器
 nc.sf.water_sink0=%s有效的水散热器
@@ -4073,16 +4427,16 @@ nc.sf.enderium_heater0=%s起效的末影加热器
 nc.sf.cryotheum_heater0=%s起效的凛冰加热器
 
 nc.sf.turbine_casing0=%s涡轮机外壳
-nc.sf.bearing0=%s有效的转子轴承
+nc.sf.bearing0=%s转子轴承
 nc.sf.connector0=%s有效的线圈连接器
 
-nc.sf.any_coil0=%s任意种类的发电机线圈
-nc.sf.magnesium_coil0=%s镁发电机线圈
-nc.sf.beryllium_coil0=%s铍发电机线圈
-nc.sf.aluminum_coil0=%s铝发电机线圈
-nc.sf.gold_coil0=%s金发电机线圈
-nc.sf.copper_coil0=%s铜发电机线圈
-nc.sf.silver_coil0=%s银发电机线圈
+nc.sf.any_coil0=%s有效的任意种类发电机线圈
+nc.sf.magnesium_coil0=%s有效的镁发电机线圈
+nc.sf.beryllium_coil0=%s有效的铍发电机线圈
+nc.sf.aluminum_coil0=%s有效的铝发电机线圈
+nc.sf.gold_coil0=%s有效的金发电机线圈
+nc.sf.copper_coil0=%s有效的铜发电机线圈
+nc.sf.silver_coil0=%s有效的银发电机线圈
 
 nc.sf.power_adverb0=保持恒定
 nc.sf.power_adverb1=线性地%s
@@ -4127,115 +4481,56 @@ nc.sf.ordinal16=第十六
 
 #=================================================================================================================#
 # https://www.curseforge.com/minecraft/customization/nuclearcraft-extra-ingot-blocks
-# NCEIB-Overhaul-v1.8.1
+# https://discord.com/channels/425461908712325130/764788524737495051/1347482565505978409！！！
+# NCEIB-Overhaul-v1.9
 # 核电锭块丨NuclearCraft Extra Ingot Blocks
 #-----------------------------------------------------------------------------------------------------------------#
-//锫ase NCO ingot blocks
-tile.contenttweaker.ferroboronBlock.name=硼铁合金块
-tile.contenttweaker.toughBlock.name=高强合金块
-tile.contenttweaker.hardCarbonBlock.name=硬碳块
-tile.contenttweaker.thermoconductingBlock.name=导热合金块
-tile.contenttweaker.extremeBlock.name=极限合金块
-tile.contenttweaker.hslaSteelBlock.name=高强度低合金钢块
-tile.contenttweaker.sicBlock.name=碳化硅块
-tile.contenttweaker.sicsiccmcBlock.name=碳化硅陶瓷基复合材料块
-tile.contenttweaker.zircaloyBlock.name=锆锡合金块
-tile.contenttweaker.leadplatinumBlock.name=铅铂合金块
-tile.contenttweaker.tinsilverBlock.name=锡银合金块
-tile.contenttweaker.shibuichiBlock.name=胧银合金块
-tile.contenttweaker.steelBlock.name=钢块
-tile.contenttweaker.limno2Block.name=锂二氧化锰合金块
-tile.contenttweaker.mgb2Block.name=二硼化镁块
-tile.contenttweaker.bronzeBlock.name=青铜块
-tile.contenttweaker.zrmoBlock.name=锆钼合金块
-tile.contenttweaker.cmnblock.name=碳-锰块
-item.contenttweaker.cmningot.name=碳-锰锭
-
-//FissionDuststuff
-item.contenttweaker.moingot.name=钼锭
-tile.contenttweaker.moBlock.name=钼块
-tile.contenttweaker.sr90block.name=锶-90 块
-tile.contenttweaker.biblock.name=铋块
-item.contenttweaker.biingot.name=铋锭
-tile.contenttweaker.tbpblock.name=镤-浓缩钍块
-item.contenttweaker.tbpingot.name=镤-浓缩钍锭
-tile.contenttweaker.ru106block.name=钌-106 块
-item.contenttweaker.ru106ingot.name=钌-106 锭
-tile.contenttweaker.rablock.name=镭块
-item.contenttweaker.raingot.name=镭锭
-tile.contenttweaker.pa233block.name=镤-233 块
-item.contenttweaker.pa233ingot.name=镤-233 锭
-tile.contenttweaker.pm147block.name=镨-147 块
-item.contenttweaker.pm147ingot.name=镨-147 锭
-tile.contenttweaker.poblock.name=钷块
-item.contenttweaker.poingot.name=钷锭
-tile.contenttweaker.eu155block.name=铕-155 块
-item.contenttweaker.eu155ingot.name=铕-155 锭
-tile.contenttweaker.cs137block.name=铯-137 块
-item.contenttweaker.cs137ingot.name=铯-137 锭
-
-
-//BaseNCOGemblocks
-tile.contenttweaker.basblock.name=砷化硼块
-tile.contenttweaker.bnblock.name=氮化硼块
-tile.contenttweaker.carobblock.name=方氟钾石块
-tile.contenttweaker.fluorblock.name=氟石块
-tile.contenttweaker.siblock.name=硅块
-tile.contenttweaker.rhodoblock.name=菱锰块
-tile.contenttweaker.villiblock.name=氟盐块
-
-//QMD块s
-tile.contenttweaker.cablock.name=钙块
-tile.contenttweaker.crblock.name=铬块
-tile.contenttweaker.hfblock.name=铪块
-tile.contenttweaker.ndblock.name=钕块
-tile.contenttweaker.nbblock.name=铌块
-tile.contenttweaker.kblock.name=钾块
-tile.contenttweaker.nablock.name=钠块
-tile.contenttweaker.wblock.name=钨块
-tile.contenttweaker.yblock.name=钇块
-tile.contenttweaker.cfecrblock.name=不锈钢块
-tile.contenttweaker.coblock.name=钴块
-tile.contenttweaker.irblock.name=铱块
-tile.contenttweaker.niblock.name=镍块
-tile.contenttweaker.nbsnblock.name=铌-锡块
-tile.contenttweaker.nbtiblock.name=铌-钛块
-tile.contenttweaker.osblock.name=锇块
-tile.contenttweaker.osirblock.name=铱锇合金块
-tile.contenttweaker.ptblock.name=铂块
-item.contenttweaker.sr90ingot.name=锶-90 锭
-tile.contenttweaker.tiblock.name=钛块
-tile.contenttweaker.wcblock.name=碳化钨块
-tile.contenttweaker.znblock.name=锌块
-tile.contenttweaker.nicrblock.name=镍铬合金块
-tile.contenttweaker.superalloyblock.name=超级合金块
-tile.contenttweaker.erblock.name=铒块
-tile.contenttweaker.iblock.name=碘块
-tile.contenttweaker.smblock.name=钐块
-tile.contenttweaker.tbblock.name=铽块
-tile.contenttweaker.ybblock.name=镱块
-item.contenttweaker.eringot.name=铒锭
-item.contenttweaker.iingot.name=碘锭
-item.contenttweaker.smingot.name=钐锭
-item.contenttweaker.tbingot.name=铽锭
-item.contenttweaker.ybingot.name=镱锭
-
-//Trinity块s
-tile.contenttweaker.bablock.name=钡块
-item.contenttweaker.baingot.name=钡锭
-tile.contenttweaker.baoblock.name=氧化钡块
-item.contenttweaker.baoingot.name=氧化钡锭
-
-itemGroup.nceib=核电锭块
+contenttweaker.material.tungsten_carbide.name=Tungsten Carbide
+contenttweaker.material.niobium_tin.name=Niobium-Tin
+contenttweaker.material.stainless_steel.name=Stainless Steel
+contenttweaker.material.niobium_titanium.name=Niobium-Titanium
+contenttweaker.material.superalloy.name=Super Alloy
+contenttweaker.material.extreme.name=Extreme Alloy
+contenttweaker.material.hard_carbon.name=Hard Carbon Alloy
+contenttweaker.material.lithium_manganese_dioxide.name=Lithium Manganese Dioxide
+contenttweaker.material.h_s_l_a_steel.name=HSLA Steel
+contenttweaker.material.magnesium_diboride.name=Magnesium Diboride Alloy
+contenttweaker.material.si_c_si_c_c_m_c.name=SiC-SiC Ceramic Matrix Composite
+contenttweaker.material.lead_platinum.name=Lead-Platinum Alloy
+contenttweaker.material.thermoconducting.name=Thermoconducting Alloy
+contenttweaker.material.silicon_carbide.name=Silicon Carbide
+contenttweaker.material.zirconium_molybdenum.name=Zirconium-Molybdenum Alloy
+contenttweaker.material.tough.name=Tough Alloy
+contenttweaker.material.tin_silver.name=Tin-Silver Alloy
+contenttweaker.material.shibuichi.name=Shibuichi Alloy
+contenttweaker.material.boron_arsenide.name=Boron Arsenide
+contenttweaker.material.boron_nitride.name=Cubic Boron Nitride
+contenttweaker.material.caesium137.name=Caesium-137
+contenttweaker.material.europium155.name=Europium-155
+contenttweaker.material.promethium147.name=Promethium-147
+contenttweaker.material.protactinium233.name=Protactinium-233
+contenttweaker.material.ruthenium106.name=Ruthenium-106
+contenttweaker.part.block.name=%s Block
 #=================================================================================================================#
 
 #=================================================================================================================#
 # https://www.curseforge.com/minecraft/customization/binarys-extra-stuff-bes
-# BES+0.2.1
+# BES 1.0.1
 # Binary 的额外内容丨Binary's Extra Stuff
 #-----------------------------------------------------------------------------------------------------------------#
 //fluids
 fluid.liquidmercury=汞
+fluid.fpepto_bismol=液态碱式水杨酸铋
+fluid.bismuth_nitrate=硝酸铋
+fluid.bismuth_hydroxide=氢氧化铋
+fluid.n2o4=四氧化二氮
+fluid.hot_n2o4=热四氧化二氮
+fluid.polymer=液态聚合物
+fluid.liquidcadmium=熔融镉
+fluid.liquidthallium=熔融铊
+fluid.liquidpalladium=熔融钯
+fluid.liquidruthenium=熔融钌
+fluid.liquidndfeb=熔融钕铁硼
 
 //dusts
 item.contenttweaker.dust_thallium.name=铊粉
@@ -4245,24 +4540,74 @@ item.contenttweaker.dust_silver107.name=银-107
 item.contenttweaker.dust_silver109.name=银-109
 item.contenttweaker.dust_uox.name=氧化铀粉
 item.contenttweaker.dust_palladium.name=钯粉
+item.contenttweaker.molybdenum_activated.name=Activated Molybdenum Dust
+item.contenttweaker.calcium_phosphate.name=Calcium Phosphate Dust
+item.contenttweaker.calcium_chloride.name=Calcium Chloride Dust
+item.contenttweaker.silver_chloride.name=Silver Chloride Dust
+item.contenttweaker.dust_ndfeb.name=NdFeB Dust
+item.contenttweaker.dust_k40.name=Potassium-40 Dust
+item.contenttweaker.polymer_reactant.name=Polymer Reactant
+item.contenttweaker.niobiumwaste.name=Niobium Waste
+item.contenttweaker.halfdust_zirconium.name=Zirconium Half Dust
+item.contenttweaker.halfdust_yttrium.name=Yttrium Half Dust
+item.contenttweaker.dust_technetium.name=Technetium Dust
+item.contenttweaker.dust_ruthenium.name=Ruthenium Dust
+item.contenttweaker.organic_green_precursor.name=Raw Organic Green Dye
+item.contenttweaker.dust_phosphorus_w.name=White Phosphorus Dust
+item.contenttweaker.dust_phosphorus_r.name=Red Phosphorus Dust
+item.contenttweaker.dust_phosphorus_b.name=Black Phosphorus Dust
+item.contenttweaker.dust_phosphorus_v.name=Violet Phosphorus Dust
+item.contenttweaker.dust_tantalum.name=Tantalum Dust
+item.contenttweaker.dust_rhenium.name=Rhenium Dust
+item.contenttweaker.irradiated_tungsten.name=Irradiated Tungsten Dust
+item.contenttweaker.tungsten_decayed.name=Decayed Tungsten Dust
 
 //ingots
 item.contenttweaker.ingot_thallium.name=铊锭
 item.contenttweaker.ingot_gadolinium.name=钆锭
 item.contenttweaker.ingot_cadmium.name=镉锭
 item.contenttweaker.ingot_palladium.name=钯锭
+item.contenttweaker.ingot_iodine.name=Iodine Ingot
+item.contenttweaker.ingot_astatine.name=Astatine Ingot
+item.contenttweaker.ingot_plutonium244.name=Plutonium-244
+item.contenttweaker.ingot_plutonium240.name=Plutonium-240
+item.contenttweaker.ingot_thorium230.name=Thorium-230 Ingot
+item.contenttweaker.ingot_technetium.name=Technetium Ingot
+item.contenttweaker.ingot_ndfeb.name=NdFeB Ingot
+item.contenttweaker.ingot_k40.name=Potassium-40 Ingot
+item.contenttweaker.ingot_uranium237.name=Uranium-237 Ingot
+item.contenttweaker.ingot_ruthenium.name=Ruthenium Ingot
+item.contenttweaker.ingot_fe55.name=Iron-55 Ingot
+item.contenttweaker.ingot_tantalum.name=Tantalum Ingot
+item.contenttweaker.ingot_rhenium.name=Rhenium Ingot
 
 //blocks
 tile.contenttweaker.HgArcLamp.name=汞放电灯
 tile.contenttweaker.UranGlass.name=铀玻璃块
+tile.contenttweaker.LeadGlass.name=Lead Glass Block
 tile.contenttweaker.block_palladium.name=钯块
 tile.contenttweaker.block_gadolinium.name=钆块
 tile.contenttweaker.block_cadmium.name=镉块
 tile.contenttweaker.block_thallium.name=铊块
 tile.contenttweaker.graphite_brick.name=石墨砖块
 
+item.contenttweaker.cm245_breeding_rod.name=Curium-245 Breeding Rod
+item.contenttweaker.cm245_bred_rod.name=Bred Curium-245 Rod
 item.contenttweaker.battery_nicd_comp.name=镍-镉电池
 tile.nuclearcraft.battery_nicd_block.name=镍-镉电池库
+tile.nuclearcraft.rtg_polonium.name=Polonium RTG
+
+//others
+item.contenttweaker.waste_cf249.name=Californium-249 Waste
+item.contenttweaker.waste_cf250.name=Californium-250 Waste
+item.contenttweaker.waste_cf251.name=Californium-251 Waste
+item.contenttweaker.waste_cf252.name=Californium-252 Waste
+
+tile.qmd.accelerator_magnet_magnet_ndfeb.name=NdFeB Magnet
+
+item.contenttweaker.pepto_bismol.name=Pepto-Bismol
+
+item.qmd.source_alpha.name=Alpha Particle Source
 
 item.contenttweaker.supersecretthing=？？？
 #=================================================================================================================#
@@ -6619,7 +6964,7 @@ tile.nuclearcraft.turbine_dynamo_coil_ferroboron.name=硼铁合金涡轮机发�
 tile.nuclearcraft.turbine_dynamo_coil_tough.name=高强合金涡轮机发电机线圈
 tile.nuclearcraft.turbine_dynamo_coil_extreme.name=极限合金涡轮机发电机线圈
 tile.nuclearcraft.turbine_dynamo_coil_mgb2.name=二硼化镁涡轮机发电机线圈
-tile.nuclearcraft.turbine_dynamo_coil_limno2.name=锂二氧化锰涡轮机发电机线圈
+tile.nuclearcraft.turbine_dynamo_coil_limno2.name=锰酸锂涡轮机发电机线圈
 tile.nuclearcraft.turbine_dynamo_coil_hsla.name=高强度低合金钢涡轮机发电机线圈
 tile.nuclearcraft.turbine_dynamo_coil_sicsic.name=碳化硅陶瓷基复合材料涡轮机发电机线圈
 tile.nuclearcraft.turbine_dynamo_coil_steel.name=钢涡轮机发电机线圈
@@ -6666,7 +7011,7 @@ nc.sf.ferroboron_coil0=%s硼铁合金发电机线圈
 nc.sf.tough_coil0=%s高强合金发电机线圈
 nc.sf.extreme_coil0=%s极限合金发电机线圈
 nc.sf.mgb2_coil0=%s二硼化镁发电机线圈
-nc.sf.limno2_coil0=%s锂二氧化锰发电机线圈
+nc.sf.limno2_coil0=%s锰酸锂发电机线圈
 nc.sf.hsla_coil0=%s高强度低合金钢发电机线圈
 nc.sf.sicsic_coil0=%s碳化硅陶瓷基复合材料发电机线圈
 nc.sf.steel_coil0=%s钢发电机线圈
@@ -6858,7 +7203,7 @@ item.nuclearcraft.thoriumfuels.depleted_cfat251_za.name=枯竭活化钍锎-251-�
 tile.nuclearcraft.solid_fission_sink_steel.name=钢裂变散热器
 tile.nuclearcraft.solid_fission_sink_ferroboron.name=硼铁合金裂变散热器
 tile.nuclearcraft.solid_fission_sink_tough_alloy.name=高强合金裂变散热器
-tile.nuclearcraft.solid_fission_sink_limno2.name=锂二氧化锰裂变散热器
+tile.nuclearcraft.solid_fission_sink_limno2.name=锰酸锂裂变散热器
 tile.nuclearcraft.solid_fission_sink_mgb2.name=二硼化镁裂变散热器
 tile.nuclearcraft.solid_fission_sink_boron_arsenide.name=砷化硼裂变散热器
 tile.nuclearcraft.solid_fission_sink_boron_nitride.name=氮化硼裂变散热器
@@ -6880,8 +7225,8 @@ nc.sf.ferroboron_sink0=%s硼铁合金裂变散热器
 nc.sf.ferroboron_sink1=%s硼铁合金裂变散热器
 nc.sf.tough_alloy_sink0=%s高强合金裂变散热器
 nc.sf.tough_alloy_sink1=%s高强合金裂变散热器
-nc.sf.limno2_sink0=%s锂二氧化锰裂变散热器
-nc.sf.limno2_sink1=%s锂二氧化锰裂变散热器
+nc.sf.limno2_sink0=%s锰酸锂裂变散热器
+nc.sf.limno2_sink1=%s锰酸锂裂变散热器
 nc.sf.mgb2_sink0=%s二硼化镁裂变散热器
 nc.sf.mgb2_sink1=%s二硼化镁裂变散热器
 nc.sf.boron_arsenide_sink0=%s砷化硼裂变散热器
@@ -7074,12 +7419,12 @@ nc.sf.tough_alloy_heater1=%s高强合金裂变冷却液加热器
 fluid.tough_alloy_nak=共晶钠钾-高强合金混合物
 fluid.tough_alloy_nak_hot=热共晶钠钾-高强合金混合物
 
-tile.nuclearcraft.fission_heater_port_limno2.name=锂二氧化锰裂变冷却液加热器端口
-tile.nuclearcraft.salt_fission_heater_limno2.name=锂二氧化锰裂变冷却液加热器
-nc.sf.limno2_heater0=%s锂二氧化锰裂变冷却液加热器
-nc.sf.limno2_heater1=%s锂二氧化锰裂变冷却液加热器
-fluid.limno2_nak=共晶钠钾-锂二氧化锰混合物
-fluid.limno2_nak_hot=热共晶钠钾-锂二氧化锰混合物
+tile.nuclearcraft.fission_heater_port_limno2.name=锰酸锂裂变冷却液加热器端口
+tile.nuclearcraft.salt_fission_heater_limno2.name=锰酸锂裂变冷却液加热器
+nc.sf.limno2_heater0=%s锰酸锂裂变冷却液加热器
+nc.sf.limno2_heater1=%s锰酸锂裂变冷却液加热器
+fluid.limno2_nak=共晶钠钾-锰酸锂混合物
+fluid.limno2_nak_hot=热共晶钠钾-锰酸锂混合物
 
 tile.nuclearcraft.fission_heater_port_mgb2.name=二硼化镁裂变冷却液加热器端口
 tile.nuclearcraft.salt_fission_heater_mgb2.name=二硼化镁裂变冷却液加热器
@@ -7180,7 +7525,7 @@ fluid.corium_nak=共晶钠钾-堆芯熔融物混合物
 fluid.corium_nak_hot=冷共晶钠钾-堆芯熔融物混合物
 
 
-fluid.limno2=熔融锂二氧化锰
+fluid.limno2=熔融锰酸锂
 fluid.mgb2=熔融二硼化镁
 fluid.rhodochrosite=熔融菱锰
 fluid.extreme_alloy=熔融极限合金
